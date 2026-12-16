@@ -69,7 +69,7 @@ export default function Mocks() {
 
       <SectionHeading>Mains mocks</SectionHeading>
       <p className="text-[13px] text-ink-2">
-        English, Quant and Reasoning at the current mains pattern (IBPS Clerk: 40 + 40 + 40 in 35 min each; SBI Clerk: 40 + 50 + 50). General/Financial Awareness is not included.
+        Full mains pattern, GA first. IBPS Clerk: GA 40 (20 min) + English 40 + Reasoning 40 + Quant 40 (35 min each), 160 Qs / 200 marks. SBI Clerk: GA 50 (35 min) + English 40 (35 min) + Quant 50 + Reasoning 50 (45 min each).
       </p>
       <Divided>
         {(['ibps-clerk', 'sbi-clerk'] as ExamId[]).flatMap((ex) => [
