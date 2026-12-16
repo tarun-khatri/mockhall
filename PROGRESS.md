@@ -56,7 +56,7 @@ Live: https://tarun-khatri.github.io/mockhall/ (GitHub Pages via CI) · Vercel: 
   second arrangement (asked answers agree); a hard circular-mixed odd-one-out (seed t-24) reads two ways.
 
 ## Known limitations
-- General/Financial Awareness and Computer Aptitude (mains) are not covered — they need current-affairs content.
-- The quant "data sufficiency" and "quantity comparison" mains topics are filled with arithmetic/quadratic.
+- GA (mains): 623 items with sourced facts as of mid-Dec 2026 (research/ca-2026.md, static-ga.md); current affairs rest mostly on coaching-site monthly compilations.
+- Quant mains: quantity comparison and data sufficiency generators (independent exact verifiers).
 - Earliest 60 seating sets per cell keep older (longer) worked-solution wording; keys are verified.
 - iPhone e2e runs on Chromium with iPhone 13 geometry (WebKit not installed locally).
