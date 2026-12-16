@@ -4401,6 +4401,846 @@
       "tags": [
         "connector:contrast"
       ]
+    },
+    {
+      "key": "cn-161",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The engineers declared the bridge safe.\n**2.** Commuters continued to avoid it.\n\n(i) Notwithstanding\n(ii) Even though\n(iii) Owing to",
+      "options": [
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "The link between the sentences is contrast.",
+          "(i) Notwithstanding: works – *Notwithstanding the engineers' declaration that the bridge was safe, commuters continued to avoid it.*",
+          "(ii) Even though: works – *Even though the engineers declared the bridge safe, commuters continued to avoid it.*",
+          "(iii) Owing to: does not work – 'Owing to the declaration, commuters avoided it' makes the safety certificate the reason for avoiding the bridge.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "trap": "'Owing to' fits the grammar of a noun phrase, but it signals cause, and the link here is contrast."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-162",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The vendor failed to deliver on time.\n**2.** The bank cancelled the contract.\n\n(i) Lest\n(ii) In the wake of\n(iii) Consequent upon",
+      "options": [
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The link between the sentences is cause and effect.",
+          "(i) Lest: does not work – 'Lest' means 'for fear that' and introduces something to be avoided, not a cause.",
+          "(ii) In the wake of: works – *In the wake of the vendor's failure to deliver on time, the bank cancelled the contract.*",
+          "(iii) Consequent upon: works – *Consequent upon the vendor's failure to deliver on time, the bank cancelled the contract.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'Lest' looks formal and exam-like, but it expresses purpose (to prevent something), not cause."
+      },
+      "tags": [
+        "connector:cause",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-163",
+      "subtype": "joiners",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible connectors. Which of the connectors can be used in the middle to join the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The officer double-checked the figures.\n**2.** She did not want any error to slip into the report.\n\n(i) for fear that\n(ii) lest\n(iii) so that",
+      "options": [
+        "Only (i)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The link between the sentences is purpose (to prevent an error).",
+          "(i) for fear that: works – *The officer double-checked the figures for fear that an error might slip into the report.*",
+          "(ii) lest: works – *The officer double-checked the figures lest any error (should) slip into the report.*",
+          "(iii) so that: works – *The officer double-checked the figures so that no error would slip into the report.*",
+          "So the answer is 'All of these'."
+        ],
+        "trap": "After 'lest', do not add 'not': 'lest any error slip', never 'lest no error slip'."
+      },
+      "tags": [
+        "connector:purpose",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-164",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** Customers must update their KYC by Friday.\n**2.** Otherwise their accounts will be frozen.\n\n(i) Unless\n(ii) Provided\n(iii) Failing",
+      "options": [
+        "Only (i)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The link between the sentences is a negative condition.",
+          "(i) Unless: works – *Unless customers update their KYC by Friday, their accounts will be frozen.*",
+          "(ii) Provided: does not work – 'Provided customers update their KYC, their accounts will be frozen' reverses the meaning.",
+          "(iii) Failing: works – *Failing an update of their KYC by Friday, customers will have their accounts frozen.* (\"failing\" = in the absence of)",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "trap": "'Provided' expresses a condition too, but a positive one: it would freeze the accounts of customers who comply."
+      },
+      "tags": [
+        "connector:condition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-165",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The new scheme reduced costs.\n**2.** It improved service quality as well.\n\n(i) Besides\n(ii) Apart from\n(iii) Not only",
+      "options": [
+        "Only (i)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The link between the sentences is addition.",
+          "(i) Besides: works – *Besides reducing costs, the new scheme improved service quality.*",
+          "(ii) Apart from: works – *Apart from reducing costs, the new scheme improved service quality.*",
+          "(iii) Not only: works – *Not only did the new scheme reduce costs, but it also improved service quality.*",
+          "So the answer is 'All of these'."
+        ],
+        "trap": "'Besides' and 'apart from' are followed by the -ing form here, not by a full clause."
+      },
+      "tags": [
+        "connector:addition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-166",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The results were announced.\n**2.** Immediately afterwards the website crashed.\n\n(i) Hardly\n(ii) No sooner\n(iii) Until",
+      "options": [
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "The link between the sentences is one event immediately after another.",
+          "(i) Hardly: works – *Hardly had the results been announced when the website crashed.*",
+          "(ii) No sooner: works – *No sooner had the results been announced than the website crashed.*",
+          "(iii) Until: does not work – 'Until the results were announced, the website crashed' makes no sense.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "trap": "'No sooner' pairs with 'than'; 'Hardly' pairs with 'when'. Both need the inverted 'had + subject'."
+      },
+      "tags": [
+        "connector:time",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-167",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The bank's profits rose sharply.\n**2.** Its share price rose too.\n\n(i) Despite\n(ii) Although\n(iii) Nevertheless",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "None of these"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The link between the sentences is addition (both rose).",
+          "(i) Despite: does not work – Rising profits and a rising share price do not contrast, so a concession word is wrong.",
+          "(ii) Although: does not work – 'Although profits rose, its share price rose too' sets up a contrast that does not exist.",
+          "(iii) Nevertheless: does not work – 'Nevertheless' is a contrast adverb and cannot start the combined sentence either.",
+          "So the answer is 'None of these'."
+        ],
+        "trap": "Do not choose a connector just because it is common; first decide whether the two facts agree or contrast."
+      },
+      "tags": [
+        "connector:addition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-168",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The monsoon was deficient.\n**2.** Food inflation spiked.\n\n(i) Unless\n(ii) Since\n(iii) Owing to",
+      "options": [
+        "Only (ii)",
+        "Only (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The link between the sentences is cause and effect.",
+          "(i) Unless: does not work – 'Unless the monsoon was deficient, food inflation spiked' is illogical.",
+          "(ii) Since: works – *Since the monsoon was deficient, food inflation spiked.*",
+          "(iii) Owing to: works – *Owing to the deficient monsoon, food inflation spiked.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'Owing to' takes a noun phrase ('the deficient monsoon'), while 'Since' takes a clause."
+      },
+      "tags": [
+        "connector:cause",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-169",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The firm will raise salaries.\n**2.** It will do so only if targets are met.\n\n(i) Unless\n(ii) Provided\n(iii) Only if",
+      "options": [
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The link between the sentences is condition.",
+          "(i) Unless: does not work – 'Unless targets are met, the firm will raise salaries' reverses the condition.",
+          "(ii) Provided: works – *Provided targets are met, the firm will raise salaries.*",
+          "(iii) Only if: works – *Only if targets are met will the firm raise salaries.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'Only if' at the start of a sentence needs inversion: 'will the firm raise'."
+      },
+      "tags": [
+        "connector:condition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-170",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The drug was approved.\n**2.** Trials had shown no serious side effects.\n\n(i) Lest\n(ii) After\n(iii) Because",
+      "options": [
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The link between the sentences is reason and sequence.",
+          "(i) Lest: does not work – 'Lest' expresses fear of something; it cannot give a reason.",
+          "(ii) After: works – *After trials had shown no serious side effects, the drug was approved.*",
+          "(iii) Because: works – *Because trials had shown no serious side effects, the drug was approved.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'After' also works: the trials came first and the approval followed, which keeps the meaning."
+      },
+      "tags": [
+        "connector:cause",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-171",
+      "subtype": "starters",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** Meena missed the train.\n**2.** She reached the interview on time.\n\n(i) Thanks to\n(ii) Though\n(iii) In spite of",
+      "options": [
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The link between the sentences is contrast.",
+          "(i) Thanks to: does not work – 'Thanks to missing the train, Meena reached on time' makes missing the train the reason she was on time.",
+          "(ii) Though: works – *Though Meena missed the train, she reached the interview on time.*",
+          "(iii) In spite of: works – *In spite of missing the train, Meena reached the interview on time.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'Thanks to' fits grammatically but gives credit to the missed train."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-172",
+      "subtype": "joiners",
+      "difficulty": "hard",
+      "prompt": "Two sentences are given below, followed by three possible connectors. Which of the connectors can be used in the middle to join the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The firm met all its targets.\n**2.** Bonuses were paid on time.\n\n(i) unless\n(ii) lest\n(iii) notwithstanding",
+      "options": [
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The link between the sentences is cause and effect (targets met, so bonuses paid).",
+          "(i) unless: does not work – 'unless' sets up a condition that reverses the meaning.",
+          "(ii) lest: does not work – '…targets lest bonuses were paid on time' is meaningless.",
+          "(iii) notwithstanding: does not work – 'notwithstanding' signals contrast; meeting targets and paying bonuses do not contrast.",
+          "So the answer is 'None of these'."
+        ],
+        "trap": "The right joiners here would be 'so' or 'and therefore'; none is offered."
+      },
+      "tags": [
+        "connector:cause",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-173",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The policy has flaws.\n**2.** It is better than having no policy at all.\n\n(i) Granted that\n(ii) Be that as it may\n(iii) While",
+      "options": [
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The link between the sentences is concession.",
+          "(i) Granted that: works – *Granted that the policy has flaws, it is better than having no policy at all.*",
+          "(ii) Be that as it may: does not work – 'Be that as it may' refers back to something already said; it cannot open the combined sentence: it needs the flaws mentioned first.",
+          "(iii) While: works – *While the policy has flaws, it is better than having no policy at all.*",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "trap": "'Be that as it may' is a concession phrase, which is tempting, but it only works between two sentences, not as a starter."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-174",
+      "subtype": "joiners",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible connectors. Which of the connectors can be used in the middle to join the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The project was delayed by two years.\n**2.** Its cost doubled.\n\n(i) as a consequence of which\n(ii) whereas\n(iii) with the result that",
+      "options": [
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The link between the sentences is cause and effect.",
+          "(i) as a consequence of which: works – *The project was delayed by two years, as a consequence of which its cost doubled.*",
+          "(ii) whereas: does not work – 'whereas' sets up a contrast between two facts; here one causes the other.",
+          "(iii) with the result that: works – *The project was delayed by two years, with the result that its cost doubled.*",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "trap": "'as a consequence of which' is long but correct: 'which' refers to the delay."
+      },
+      "tags": [
+        "connector:cause",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-175",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The bridge might collapse.\n**2.** In that case thousands would be stranded.\n\n(i) Lest\n(ii) Should\n(iii) Were",
+      "options": [
+        "Only (ii)",
+        "Only (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The link between the sentences is condition (inverted).",
+          "(i) Lest: does not work – 'Lest the bridge collapse, thousands would be stranded' does not express a condition.",
+          "(ii) Should: works – *Should the bridge collapse, thousands would be stranded.*",
+          "(iii) Were: works – *Were the bridge to collapse, thousands would be stranded.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'Were' needs 'to + verb' here: 'Were the bridge to collapse'."
+      },
+      "tags": [
+        "connector:condition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-176",
+      "subtype": "joiners",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible connectors. Which of the connectors can be used in the middle to join the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The village has no primary school.\n**2.** It certainly has no college.\n\n(i) let alone\n(ii) much less\n(iii) except",
+      "options": [
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "The link between the sentences is emphasis after a negative.",
+          "(i) let alone: works – *The village has no primary school, let alone a college.*",
+          "(ii) much less: works – *The village has no primary school, much less a college.*",
+          "(iii) except: does not work – '…no primary school except a college' says the village does have a college.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "trap": "'let alone' and 'much less' both follow a negative statement and add something even less likely."
+      },
+      "tags": [
+        "connector:addition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-177",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** Inflation is easing.\n**2.** The RBI may cut rates.\n\n(i) Inasmuch as\n(ii) Notwithstanding\n(iii) Given that",
+      "options": [
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The link between the sentences is reason.",
+          "(i) Inasmuch as: works – *Inasmuch as inflation is easing, the RBI may cut rates.* (\"inasmuch as\" = since)",
+          "(ii) Notwithstanding: does not work – 'Notwithstanding' signals contrast; easing inflation is a reason for a rate cut.",
+          "(iii) Given that: works – *Given that inflation is easing, the RBI may cut rates.*",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "trap": "'Inasmuch as' looks archaic but means 'since / because'."
+      },
+      "tags": [
+        "connector:cause",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-178",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** Only one candidate cleared the interview.\n**2.** All the others failed.\n\n(i) Except for\n(ii) Barring\n(iii) Save for",
+      "options": [
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The link between the sentences is exception.",
+          "(i) Except for: works – *Except for one candidate, all failed the interview.*",
+          "(ii) Barring: works – *Barring one candidate, all failed the interview.*",
+          "(iii) Save for: works – *Save for one candidate, all failed the interview.*",
+          "So the answer is 'All of these'."
+        ],
+        "trap": "'Barring' and 'save for' are formal but mean the same as 'except for'."
+      },
+      "tags": [
+        "connector:exception",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-179",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** He did not admit his mistake.\n**2.** He certainly did not apologise.\n\n(i) Far from\n(ii) Let alone\n(iii) Since",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Both (i) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "The link between the sentences is emphasis after a negative.",
+          "(i) Far from: works – *Far from apologising, he did not even admit his mistake.*",
+          "(ii) Let alone: does not work – 'let alone' cannot begin the sentence; it must follow the first negative: '…did not admit his mistake, let alone apologise'.",
+          "(iii) Since: does not work – 'Since' would make one failure the cause of the other, which is not what the sentences say.",
+          "So the answer is 'Only (i)'."
+        ],
+        "trap": "'Let alone' fits the meaning but only in the middle of the sentence, never as a starter."
+      },
+      "tags": [
+        "connector:addition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-180",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The chairperson was unwell.\n**2.** The meeting was postponed.\n\n(i) Owing to\n(ii) Inasmuch as\n(iii) The chairperson being",
+      "options": [
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The link between the sentences is cause.",
+          "(i) Owing to: works – *Owing to the chairperson's illness, the meeting was postponed.*",
+          "(ii) Inasmuch as: works – *Inasmuch as the chairperson was unwell, the meeting was postponed.*",
+          "(iii) The chairperson being: works – *The chairperson being unwell, the meeting was postponed.* (absolute phrase)",
+          "So the answer is 'All of these'."
+        ],
+        "trap": "The absolute phrase 'The chairperson being unwell' has its own subject, so it does not dangle."
+      },
+      "tags": [
+        "connector:cause",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-181",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** Some economists predicted a recession.\n**2.** Growth in fact accelerated.\n\n(i) Because of\n(ii) Contrary to\n(iii) Whereas",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The link between the sentences is contrast.",
+          "(i) Because of: does not work – 'Because of the prediction, growth accelerated' turns a forecast into a cause.",
+          "(ii) Contrary to: works – *Contrary to the prediction of some economists, growth in fact accelerated.*",
+          "(iii) Whereas: works – *Whereas some economists predicted a recession, growth in fact accelerated.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'Because of' fits the grammar but invents a causal link."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-182",
+      "subtype": "joiners",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible connectors. Which of the connectors can be used in the middle to join the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The audit found no fraud.\n**2.** Procedures were not followed in some branches.\n\n(i) although\n(ii) but\n(iii) albeit",
+      "options": [
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "The link between the sentences is contrast.",
+          "(i) although: works – *The audit found no fraud, although procedures were not followed in some branches.*",
+          "(ii) but: works – *The audit found no fraud, but procedures were not followed in some branches.*",
+          "(iii) albeit: does not work – 'albeit' introduces a phrase ('albeit with lapses'), not a full clause with its own subject and verb.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "trap": "'albeit' means 'although', but it cannot be followed by a full clause such as 'procedures were not followed'."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-183",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** Rohit did not know about the traffic jam.\n**2.** That is why he did not leave earlier.\n\n(i) If\n(ii) Unless\n(iii) Had",
+      "options": [
+        "Only (i)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The link between the sentences is unreal past condition.",
+          "(i) If: works – *If Rohit had known about the traffic jam, he would have left earlier.*",
+          "(ii) Unless: does not work – 'Unless Rohit knew about the jam, he would have left earlier' reverses the meaning.",
+          "(iii) Had: works – *Had Rohit known about the traffic jam, he would have left earlier.*",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "trap": "'Had Rohit known' is the inverted form of 'If Rohit had known'."
+      },
+      "tags": [
+        "connector:condition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-184",
+      "subtype": "joiners",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible connectors. Which of the connectors can be used in the middle to join the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** Prices rose sharply.\n**2.** Demand fell.\n\n(i) lest\n(ii) whereupon\n(iii) and consequently",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The link between the sentences is cause and effect.",
+          "(i) lest: does not work – 'lest' expresses fear or purpose, not result.",
+          "(ii) whereupon: works – *Prices rose sharply, whereupon demand fell.* (\"whereupon\" = immediately after which)",
+          "(iii) and consequently: works – *Prices rose sharply, and consequently demand fell.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'whereupon' is uncommon but correct for an immediate consequence."
+      },
+      "tags": [
+        "connector:cause",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-185",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The new rule is strict.\n**2.** It is necessary.\n\n(i) Strict though\n(ii) However strict\n(iii) Strict as",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The link between the sentences is concession.",
+          "(i) Strict though: works – *Strict though the new rule is, it is necessary.*",
+          "(ii) However strict: works – *However strict the new rule is, it is necessary.*",
+          "(iii) Strict as: works – *Strict as the new rule is, it is necessary.* (adjective + as + subject + verb = although)",
+          "So the answer is 'All of these'."
+        ],
+        "trap": "'Strict as it is' in this inverted pattern means 'although it is strict', not 'because'."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-186",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The doctors had given up hope.\n**2.** The patient recovered.\n\n(i) As\n(ii) Even after\n(iii) Although",
+      "options": [
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The link between the sentences is contrast.",
+          "(i) As: does not work – 'As the doctors had given up hope, the patient recovered' makes the loss of hope the reason for recovery.",
+          "(ii) Even after: works – *Even after the doctors had given up hope, the patient recovered.*",
+          "(iii) Although: works – *Although the doctors had given up hope, the patient recovered.*",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "trap": "'As' can mean 'because' or 'while'; neither gives the needed contrast."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-187",
+      "subtype": "joiners",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible connectors. Which of the connectors can be used in the middle to join the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The power failed.\n**2.** The generator started at once.\n\n(i) so as\n(ii) lest\n(iii) whereas",
+      "options": [
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "None of these"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The link between the sentences is sequence (one event right after another).",
+          "(i) so as: does not work – 'so as' must be followed by 'to + verb' and expresses purpose.",
+          "(ii) lest: does not work – 'lest' expresses fear, not sequence.",
+          "(iii) whereas: does not work – 'whereas' contrasts two facts; here one follows the other.",
+          "So the answer is 'None of these'."
+        ],
+        "trap": "The fitting joiner would be 'whereupon' or 'and', which is not offered."
+      },
+      "tags": [
+        "connector:time",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-188",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The documents are verified.\n**2.** Only then is the loan approved.\n\n(i) Only after\n(ii) Not until\n(iii) Unless",
+      "options": [
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The link between the sentences is condition.",
+          "(i) Only after: works – *Only after the documents are verified is the loan approved.*",
+          "(ii) Not until: works – *Not until the documents are verified is the loan approved.*",
+          "(iii) Unless: works – *Unless the documents are verified, the loan is not approved.*",
+          "So the answer is 'All of these'."
+        ],
+        "trap": "'Unless' works if the main clause becomes negative: '…the loan is not approved'."
+      },
+      "tags": [
+        "connector:condition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-189",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** The team practised hard.\n**2.** They lost in the first round.\n\n(i) Notwithstanding\n(ii) Since\n(iii) For all",
+      "options": [
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The link between the sentences is contrast.",
+          "(i) Notwithstanding: works – *Notwithstanding their hard practice, the team lost in the first round.*",
+          "(ii) Since: does not work – 'Since they practised hard, they lost' makes practice the cause of defeat.",
+          "(iii) For all: works – *For all their hard practice, the team lost in the first round.* ('for all' = despite)",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "trap": "'For all' here means 'in spite of', not 'for every'."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "cn-190",
+      "subtype": "starters",
+      "difficulty": "extreme",
+      "prompt": "Two sentences are given below, followed by three possible starters. Which of the starters can combine the two sentences into one meaningful sentence without changing the meaning?\n\n**1.** Ananya loves her hometown.\n**2.** She has to move to Mumbai for work.\n\n(i) Fond as\n(ii) Much as\n(iii) Inasmuch as",
+      "options": [
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "All of these",
+        "None of these"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "The link between the sentences is concession.",
+          "(i) Fond as: works – *Fond as Ananya is of her hometown, she has to move to Mumbai for work.*",
+          "(ii) Much as: works – *Much as Ananya loves her hometown, she has to move to Mumbai for work.* (\"much as\" = although)",
+          "(iii) Inasmuch as: does not work – 'Inasmuch as' means 'because'; loving her hometown is not the reason she must move.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "trap": "'Much as' and 'Inasmuch as' look alike, but the first means 'although' and the second 'because'."
+      },
+      "tags": [
+        "connector:contrast",
+        "level:mains"
+      ]
     }
   ]
 }

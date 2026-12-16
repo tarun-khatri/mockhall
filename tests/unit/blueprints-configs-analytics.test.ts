@@ -12,7 +12,7 @@ describe('blueprints', () => {
   it('every blueprint sums to its section total', () => {
     for (const bp of BLUEPRINTS) {
       expect(bp.slots.reduce((s, x) => s + x.count, 0), bp.id).toBe(bp.total);
-      if (!bp.variant.endsWith('-M')) expect(bp.total).toBe(bp.subject === 'english' ? 30 : 35);
+      if (!bp.variant.endsWith('-M')) expect(bp.total).toBe(bp.subject === 'english' ? 30 : bp.subject === 'awareness' ? 40 : 35);
       else expect(bp.total).toBe(MAINS[bp.variant === 'SBI-M' ? 'sbi-clerk' : 'ibps-clerk'].sections[bp.subject].count);
     }
   });

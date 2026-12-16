@@ -95,19 +95,19 @@ export default function Home() {
 
       <SectionHeading action={<Link to="/mocks" className="text-[14px] font-semibold text-pen">All mocks</Link>}>Sectional mocks</SectionHeading>
       <Divided>
-        {(['english', 'quant', 'reasoning'] as Subject[]).map((s) => (
+        {(['english', 'quant', 'reasoning', 'awareness'] as Subject[]).map((s) => (
           <ListRow
             key={s}
             to={`/start?c=${encodeConfig(sectionalConfig(s, settings.sectionOrder, settings.mockPreset, settings.strictMocks))}`}
             title={SUBJECT_TITLE[s]}
-            detail={`${s === 'english' ? 30 : 35} questions · 20 minutes`}
+            detail={`${s === 'english' ? 30 : s === 'awareness' ? 40 : 35} questions · 20 minutes`}
           />
         ))}
       </Divided>
 
       <SectionHeading>Practice by subject</SectionHeading>
       <Divided>
-        {(['quant', 'reasoning', 'english'] as Subject[]).map((s) => {
+        {(['quant', 'reasoning', 'english', 'awareness'] as Subject[]).map((s) => {
           const sum = data ? subjectSummary(data.log, s) : null;
           return (
             <ListRow

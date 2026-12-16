@@ -3726,6 +3726,531 @@
         "cr:punitive-action",
         "cr:extreme-action"
       ]
+    },
+    {
+      "key": "ca-151",
+      "subtype": "two-actions",
+      "difficulty": "hard",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Several customers of a bank lost money after receiving fake calls asking them to share the OTPs sent to their phones.\n\n**Courses of action:**\nI. The bank should alert all its customers by SMS and email never to share OTPs with anyone.\nII. The bank should stop using OTPs.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "I follows: an alert directly targets the way the fraud works.",
+          "II does not follow: removing OTPs weakens security for everyone; it is extreme.",
+          "Answer: Only I follows."
+        ],
+        "trap": "Removing a safeguard because it is misused is not a remedy."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-152",
+      "subtype": "two-actions",
+      "difficulty": "hard",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** The water level in a city's main reservoir has fallen to 15 per cent a month before the monsoon is expected.\n\n**Courses of action:**\nI. The municipal corporation should ration water supply until the monsoon arrives.\nII. The corporation should ask residents and industries to cut water use and should repair leaking pipelines.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I follows: rationing stretches the remaining water till the monsoon.",
+          "II follows: saving water and fixing leaks work alongside rationing.",
+          "Answer: Both I and II follow."
+        ],
+        "trap": "The two steps complement each other; nothing rules out doing both."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:complementary"
+      ]
+    },
+    {
+      "key": "ca-153",
+      "subtype": "two-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Many loans given by one branch of a bank turned bad within a year; an audit found that the branch manager had sanctioned many of them without proper checks.\n\n**Courses of action:**\nI. The bank should inquire into the branch manager's role and act on the findings.\nII. The bank should stop all lending from all its branches.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "I follows: an inquiry fixes responsibility for a specific lapse.",
+          "II does not follow: a lapse at one branch does not justify halting lending across the bank.",
+          "Answer: Only I follows."
+        ],
+        "trap": "Punishment follows inquiry; the remedy must match the scale of the problem."
+      },
+      "tags": [
+        "cr:follow-up",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-154",
+      "subtype": "two-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Many students in a district's government schools drop out after Class 8 because the nearest high school is more than 10 km away.\n\n**Courses of action:**\nI. Parents of children who drop out should be fined.\nII. The government should arrange transport to high schools or open high schools closer to these villages.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I does not follow: the cause is distance, which fines on parents do not cure.",
+          "II follows: it removes the stated cause.",
+          "Answer: Only II follows."
+        ],
+        "trap": "A course of action should address the cause stated in the problem."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:punitive-not-remedial"
+      ]
+    },
+    {
+      "key": "ca-155",
+      "subtype": "two-actions",
+      "difficulty": "hard",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** A popular film released yesterday, and tickets for its first week are sold out at most cinemas in the city.\n\n**Courses of action:**\nI. The government should order cinemas to cut ticket prices.\nII. Cinemas should be told to stop online bookings.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The statement describes high demand, not a problem that needs official action.",
+          "I and II are both uncalled for: neither remedies anything.",
+          "Answer: Neither I nor II follows."
+        ],
+        "trap": "Where there is no problem, no course of action follows."
+      },
+      "tags": [
+        "cr:no-problem"
+      ]
+    },
+    {
+      "key": "ca-156",
+      "subtype": "two-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** A flyover opened in the city three months ago has already developed cracks.\n\n**Courses of action:**\nI. The authorities should close the flyover to traffic until engineers certify that it is safe.\nII. The authorities should investigate the contractor and engineers responsible and act against those found at fault.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I follows: public safety comes first until the structure is checked.",
+          "II follows: an inquiry is the right follow-up to a possible lapse.",
+          "Answer: Both I and II follow."
+        ],
+        "trap": "One step protects people now; the other fixes responsibility."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:follow-up"
+      ]
+    },
+    {
+      "key": "ca-157",
+      "subtype": "two-actions",
+      "difficulty": "hard",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** The server that runs all of a bank's branches in a district has failed. A replacement can either be flown in from the head office by tomorrow or bought locally today at a higher price; only one replacement is needed.\n\n**Courses of action:**\nI. The bank should fly in the replacement from its head office.\nII. The bank should buy the replacement locally.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Each step restores the server by itself; the bank must weigh one day's delay against the higher price.",
+          "Only one replacement is needed, so doing both would be wasteful.",
+          "Answer: Either I or II follows."
+        ],
+        "trap": "Two alternative remedies for the same need give \"either-or\"."
+      },
+      "tags": [
+        "cr:either-or"
+      ]
+    },
+    {
+      "key": "ca-158",
+      "subtype": "two-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Many first-time voters in a city did not find their names on the electoral roll on polling day.\n\n**Courses of action:**\nI. The election office should hold special enrolment drives in colleges well before the next election.\nII. The election office should let citizens check and correct their entries online well before each election.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I follows: enrolment drives reach first-time voters where they are.",
+          "II follows: an online check lets voters catch errors in time.",
+          "Answer: Both I and II follow."
+        ],
+        "trap": "Both steps prevent a repeat without being extreme."
+      },
+      "tags": [
+        "cr:preventive",
+        "cr:complementary"
+      ]
+    },
+    {
+      "key": "ca-159",
+      "subtype": "two-actions",
+      "difficulty": "hard",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** A survey found that most account holders of a bank in a district do not know how to use its mobile banking app.\n\n**Courses of action:**\nI. The bank should hold demonstrations on using the app at its branches and in village camps.\nII. The bank should withdraw the app.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "I follows: training addresses the lack of know-how.",
+          "II does not follow: withdrawing the app punishes those who could learn to use it.",
+          "Answer: Only I follows."
+        ],
+        "trap": "Remedy the gap; do not remove the facility."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-160",
+      "subtype": "two-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** A bank's quarterly profit fell by 2 per cent compared with the same quarter last year, mainly because it set aside more money for possible bad loans.\n\n**Courses of action:**\nI. The bank should dismiss its senior management.\nII. The bank should stop setting aside money for bad loans.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "I does not follow: a small fall due to prudent provisioning does not call for dismissals.",
+          "II does not follow: provisioning protects the bank; stopping it would be imprudent and against the rules.",
+          "Answer: Neither I nor II follows."
+        ],
+        "trap": "Setting money aside for bad loans is prudent, not a problem to be solved."
+      },
+      "tags": [
+        "cr:extreme-action",
+        "cr:no-problem"
+      ]
+    },
+    {
+      "key": "ca-161",
+      "subtype": "two-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Landslides after heavy rain have blocked the only highway to a hill town, cutting off supplies.\n\n**Courses of action:**\nI. All the residents of the town should be shifted permanently to the plains.\nII. The authorities should clear the highway on priority and airlift essential supplies in the meantime.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I does not follow: permanent relocation is an extreme reaction to a temporary blockage.",
+          "II follows: it restores access and meets immediate needs.",
+          "Answer: Only II follows."
+        ],
+        "trap": "A temporary problem calls for an immediate and practical remedy."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-162",
+      "subtype": "two-actions",
+      "difficulty": "hard",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Complaints about long queues at a city's passport office have doubled since the city's population grew.\n\n**Courses of action:**\nI. The passport office should stop accepting new applications for some months.\nII. The passport office should add counters and introduce an online appointment system.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I does not follow: refusing applications denies a public service.",
+          "II follows: more counters and appointments directly reduce queues.",
+          "Answer: Only II follows."
+        ],
+        "trap": "Cutting off the service is not a remedy for overcrowding."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-163",
+      "subtype": "two-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by two courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** A study found that a widely sold brand of cough syrup contains a harmful chemical above safe limits.\n\n**Courses of action:**\nI. The drug regulator should order the syrup to be withdrawn from the market and tested further.\nII. The regulator should warn the public through the media not to use the syrup until the tests are complete.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I follows: removing a possibly harmful product protects consumers.",
+          "II follows: bottles already sold remain in homes; a public warning covers them.",
+          "Answer: Both I and II follow."
+        ],
+        "trap": "Withdrawal does not reach stock already bought; the warning does."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:complementary"
+      ]
+    },
+    {
+      "key": "ca-164",
+      "subtype": "three-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by three courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Skimming devices that copy card details were found fitted on several ATMs in a city.\n\n**Courses of action:**\nI. Banks should inspect all their ATMs in the city for such devices at once.\nII. Banks should warn customers to check ATMs before use and report anything suspicious.\nIII. Banks should permanently shut down all ATMs in the country.",
+      "options": [
+        "Only I follows",
+        "Only I and II follow",
+        "Only II and III follow",
+        "Only I and III follow",
+        "All I, II and III follow"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I follows: an immediate check finds other compromised machines.",
+          "II follows: alert customers are a second line of defence.",
+          "III does not follow: shutting every ATM in the country permanently is extreme.",
+          "Answer: Only I and II follow."
+        ],
+        "trap": "Scale: a city problem does not call for a national, permanent shutdown."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-165",
+      "subtype": "three-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by three courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Cases of dengue have been reported from several wards of a city.\n\n**Courses of action:**\nI. The corporation should carry out fogging and remove stagnant water in the affected wards.\nII. Hospitals should be told to keep beds and testing kits ready.\nIII. The corporation should run an awareness campaign on preventing mosquito breeding at home.",
+      "options": [
+        "Only I follows",
+        "Only I and II follow",
+        "Only II and III follow",
+        "Only I and III follow",
+        "All I, II and III follow"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I follows: it attacks the mosquitoes that spread the disease.",
+          "II follows: it prepares for patients.",
+          "III follows: prevention at home supports I.",
+          "Answer: All I, II and III follow."
+        ],
+        "trap": "All three are proportionate and work together."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:preventive"
+      ]
+    },
+    {
+      "key": "ca-166",
+      "subtype": "three-actions",
+      "difficulty": "hard",
+      "prompt": "In the question below, a statement is followed by three courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Many senior-citizen pensioners of a bank stand in long queues every November to submit their annual life certificates.\n\n**Courses of action:**\nI. The bank should accept life certificates at any of its branches or through a doorstep service.\nII. The bank should stop the pensions of those who do not come to the branch.\nIII. The bank should promote the digital life certificate and help pensioners use it.",
+      "options": [
+        "Only I follows",
+        "Only I and II follow",
+        "Only II and III follow",
+        "Only I and III follow",
+        "All I, II and III follow"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "I follows: more ways to submit reduce the crowding.",
+          "III follows: a digital option removes the need to queue.",
+          "II does not follow: it is punitive and harms the very people affected.",
+          "Answer: Only I and III follow."
+        ],
+        "trap": "A course of action must ease the problem, not penalise the sufferers."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:punitive-not-remedial"
+      ]
+    },
+    {
+      "key": "ca-167",
+      "subtype": "three-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by three courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Farmers in a district cannot sell their tomatoes at a fair price because a bumper harvest has crashed wholesale prices.\n\n**Courses of action:**\nI. The government should help set up cold storage and processing units in the district.\nII. Farmers should be banned from growing tomatoes.\nIII. The government should help transport surplus produce to markets in other states where prices are higher.",
+      "options": [
+        "Only I follows",
+        "Only I and II follow",
+        "Only II and III follow",
+        "Only I and III follow",
+        "All I, II and III follow"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "I follows: storage and processing absorb surplus and steady prices.",
+          "III follows: moving produce to better markets raises farmers' returns.",
+          "II does not follow: a ban is extreme and hurts farmers further.",
+          "Answer: Only I and III follow."
+        ],
+        "trap": "A bumper crop is a marketing problem, not a reason to ban the crop."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-168",
+      "subtype": "three-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by three courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** An internal audit at a bank found that staff at several branches were sharing their system passwords with one another.\n\n**Courses of action:**\nI. The bank should dismiss every employee at these branches.\nII. The bank should introduce biometric or two-factor log-in for its core systems.\nIII. The bank should train its staff in information-security rules and take action against repeat offenders.",
+      "options": [
+        "Only I follows",
+        "Only I and II follow",
+        "Only II and III follow",
+        "Only I and III follow",
+        "All I, II and III follow"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "II follows: stronger log-in makes shared passwords useless.",
+          "III follows: training plus enforcement changes behaviour.",
+          "I does not follow: dismissing every employee without fixing individual responsibility is extreme.",
+          "Answer: Only II and III follow."
+        ],
+        "trap": "Blanket punishment is not a practical course of action."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-169",
+      "subtype": "three-actions",
+      "difficulty": "hard",
+      "prompt": "In the question below, a statement is followed by three courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** Traffic jams near a large school in the city have become severe at its opening and closing times.\n\n**Courses of action:**\nI. The traffic police should post personnel near the school during these hours.\nII. The school should stagger opening and closing times for different classes.\nIII. The school should be shut down.",
+      "options": [
+        "Only I follows",
+        "Only I and II follow",
+        "Only II and III follow",
+        "Only I and III follow",
+        "All I, II and III follow"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I follows: on-site control eases the jam at peak times.",
+          "II follows: staggering spreads the traffic over a longer period.",
+          "III does not follow: closing a school is extreme.",
+          "Answer: Only I and II follow."
+        ],
+        "trap": "Spread or manage the load; do not remove the service."
+      },
+      "tags": [
+        "cr:remedial",
+        "cr:extreme-action"
+      ]
+    },
+    {
+      "key": "ca-170",
+      "subtype": "three-actions",
+      "difficulty": "extreme",
+      "prompt": "In the question below, a statement is followed by three courses of action. A course of action is a step that improves, remedies or follows up the problem in the statement; it must be practical and must not be extreme. Decide which of the courses of action logically follow.\n\n**Statement:** A large number of bank accounts opened under a government inclusion scheme have had no transactions for over two years.\n\n**Courses of action:**\nI. Banks should close all such accounts immediately.\nII. Banks should find out why these accounts are not being used.\nIII. Banks should encourage use by routing benefit payments into these accounts and offering small overdraft facilities.",
+      "options": [
+        "Only I follows",
+        "Only I and II follow",
+        "Only II and III follow",
+        "Only I and III follow",
+        "All I, II and III follow"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "II follows: finding the reasons is the first step to fixing them.",
+          "III follows: real reasons to use the account revive it.",
+          "I does not follow: closing them defeats the purpose of inclusion.",
+          "Answer: Only II and III follow."
+        ],
+        "trap": "The goal is inclusion; closing accounts reverses it."
+      },
+      "tags": [
+        "cr:follow-up",
+        "cr:remedial"
+      ]
     }
   ]
 }

@@ -4966,6 +4966,816 @@
         "rearrange:fragments",
         "grammar:sentence-structure"
       ]
+    },
+    {
+      "key": "ws-191",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **ledger (A)** flagged several **discrepancies (B)** in the **auditor (C)** that the manager had **hastily (D)** approved.",
+      "options": [
+        "B–C",
+        "A–C",
+        "A–C and B–D",
+        "B–D",
+        "No interchange required"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Interchange 'ledger' (A) and 'auditor' (C). An auditor flags discrepancies; a ledger is the book in which they are found.",
+          "Correct: *The auditor flagged several discrepancies in the ledger that the manager had hastily approved.*"
+        ],
+        "trap": "B–D gives 'hastily … discrepancies', which breaks the grammar; only the two nouns of the right kind trade places.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-192",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nDespite the **subsidy (A)** in input costs, the **surge (B)** offered by the government kept the farmers' **margins (C)** from **collapsing (D)**.",
+      "options": [
+        "B–C",
+        "A–B",
+        "A–C",
+        "A–B and C–D",
+        "No interchange required"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Interchange 'subsidy' (A) and 'surge' (B). Costs show a surge; the government offers a subsidy. 'Despite the surge … the subsidy kept margins from collapsing' is the logical contrast.",
+          "Correct: *Despite the surge in input costs, the subsidy offered by the government kept the farmers' margins from collapsing.*"
+        ],
+        "trap": "C–D ('collapsing … margins') wrecks the grammar; the error is in the first two nouns.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-193",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **accused (A)** was **acquitted (B)** for lack of **evidence (C)**, although the police remained **convinced (D)** of his guilt.",
+      "options": [
+        "B–D",
+        "A–C",
+        "A–D",
+        "C–D",
+        "No interchange required"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The sentence already makes sense: the accused was acquitted for lack of evidence, though the police still believed he was guilty.",
+          "Correct: *The accused was acquitted for lack of evidence, although the police remained convinced of his guilt.*"
+        ],
+        "trap": "'Although' may suggest something is reversed, but acquittal versus the police's belief in guilt is exactly the intended contrast.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:none",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-194",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **inflation (A)** raised interest rates to **curb (B)** the **regulator (C)** that had **eroded (D)** household savings.",
+      "options": [
+        "A–C and B–D",
+        "A–C",
+        "A–D",
+        "A–B",
+        "No interchange required"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Interchange 'inflation' (A) and 'regulator' (C). A regulator raises interest rates; inflation is what is curbed and what erodes savings.",
+          "Correct: *The regulator raised interest rates to curb the inflation that had eroded household savings.*"
+        ],
+        "trap": "B–D puts 'eroded' after 'to', which is ungrammatical.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-195",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **pilot (A)** reassured the passengers that the **armrests (B)** was harmless, yet many **nervously (C)** gripped their **turbulence (D)**.",
+      "options": [
+        "A–C",
+        "B–D",
+        "B–C",
+        "B–D and A–C",
+        "No interchange required"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Interchange 'armrests' (B) and 'turbulence' (D). Turbulence is what 'was harmless' (singular verb); nervous passengers grip their armrests.",
+          "Correct: *The pilot reassured the passengers that the turbulence was harmless, yet many nervously gripped their armrests.*"
+        ],
+        "trap": "A–B ('The armrests reassured …') does not repair the last word: nobody grips turbulence.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-196",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nRising **demand (A)** for electric scooters has **prompted (B)** several **battery (C)** to set up **manufacturers (D)** plants in the state.",
+      "options": [
+        "C–D",
+        "C–D and A–B",
+        "A–B",
+        "A–D",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'battery' (C) and 'manufacturers' (D). Demand prompts manufacturers to set up battery plants; 'several battery' is ungrammatical.",
+          "Correct: *Rising demand for electric scooters has prompted several manufacturers to set up battery plants in the state.*"
+        ],
+        "trap": "A–C ('Rising battery … several demand') is nonsense; the swap is between the last two words.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-197",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe missing **reward (A)** was finally **found (B)** by a **shopkeeper (C)**, who refused to accept the **child (D)** offered by the family.",
+      "options": [
+        "B–D",
+        "A–B",
+        "A–D and B–C",
+        "A–D",
+        "No interchange required"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Interchange 'reward' (A) and 'child' (D). It is the missing child who is found; the shopkeeper refuses the reward offered by the family.",
+          "Correct: *The missing child was finally found by a shopkeeper, who refused to accept the reward offered by the family.*"
+        ],
+        "trap": "A–C ('The missing shopkeeper was found by a reward') makes the reward the finder.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-198",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe farmers **delayed (A)** the **rains (B)** of paddy because the **sowing (C)** had **arrived (D)** late.",
+      "options": [
+        "A–B",
+        "B–C and A–D",
+        "C–D",
+        "B–C",
+        "No interchange required"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Interchange 'rains' (B) and 'sowing' (C). Farmers delay the sowing of paddy because the rains arrived late.",
+          "Correct: *The farmers delayed the sowing of paddy because the rains had arrived late.*"
+        ],
+        "trap": "A–D ('The farmers arrived the rains') is ungrammatical.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-199",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **chef (A)** tasted the **salt (B)** and added a pinch more **curry (C)** before **serving (D)** it.",
+      "options": [
+        "B–C",
+        "A–C",
+        "B–C and A–D",
+        "B–D",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'salt' (B) and 'curry' (C). The chef tastes the curry and adds a pinch more salt; a 'pinch' goes with salt, not curry.",
+          "Correct: *The chef tasted the curry and added a pinch more salt before serving it.*"
+        ],
+        "trap": "No interchange looks tempting because the grammar is fine, but 'a pinch more curry' is illogical.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-200",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nExports **fell (A)** sharply last quarter as a stronger **demand (B)** made Indian goods **costlier (C)** abroad and weakened overseas **rupee (D)**.",
+      "options": [
+        "B–D",
+        "B–D and A–C",
+        "C–D",
+        "A–D",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'demand' (B) and 'rupee' (D). A stronger rupee makes Indian goods costlier abroad and weakens overseas demand.",
+          "Correct: *Exports fell sharply last quarter as a stronger rupee made Indian goods costlier abroad and weakened overseas demand.*"
+        ],
+        "trap": "'A stronger demand made goods costlier' sounds possible, but demand cannot be 'weakened overseas rupee'.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-201",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **audit (A)** **revealed (B)** that the **loans (C)** had been **sanctioned (D)** without collateral.",
+      "options": [
+        "B–D",
+        "A–C",
+        "A–B",
+        "B–C",
+        "No interchange required"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The sentence is correct as it stands: the audit revealed that the loans had been sanctioned without collateral.",
+          "Correct: *The audit revealed that the loans had been sanctioned without collateral.*"
+        ],
+        "trap": "B–D ('The audit sanctioned that the loans had been revealed') breaks the meaning.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:none",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-202",
+      "subtype": "bold-pairs",
+      "difficulty": "hard",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **apologised (A)** **conductor (B)** for the delay and **assured (C)** passengers of a full **refund (D)**.",
+      "options": [
+        "A–B",
+        "C–D",
+        "A–D",
+        "A–B and C–D",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'apologised' (A) and 'conductor' (B). The subject must come before the verb: 'The conductor apologised'.",
+          "Correct: *The conductor apologised for the delay and assured passengers of a full refund.*"
+        ],
+        "trap": "C–D ('refund passengers of a full assured') makes things worse.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-203",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe regulator's **depositors (A)** came too late; the cooperative bank had already been **forced (B)** to **liquidate (C)** its **assets (D)** to repay **reprieve (E)**.",
+      "options": [
+        "A–E",
+        "B–E",
+        "A–E and B–C",
+        "B–C",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'depositors' (A) and 'reprieve' (E). A reprieve comes too late; a bank repays depositors.",
+          "Correct: *The regulator's reprieve came too late; the cooperative bank had already been forced to liquidate its assets to repay depositors.*"
+        ],
+        "trap": "C–D ('to assets its liquidate') is ungrammatical; only the first and last nouns are misplaced.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-204",
+      "subtype": "bold-pairs",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, four words are given in bold and labelled (A), (B), (C) and (D). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe minister's candid admission that the scheme had **accused (A)** won him **evasion (B)** respect from critics who had long **faltered (C)** him of **grudging (D)**.",
+      "options": [
+        "A–C",
+        "A–D",
+        "B–D",
+        "A–C and B–D",
+        "No interchange required"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Interchange 'accused' (A) and 'faltered' (C), and also 'evasion' (B) and 'grudging' (D). A scheme falters; critics accuse someone of evasion; respect can be grudging.",
+          "Correct: *The minister's candid admission that the scheme had faltered won him grudging respect from critics who had long accused him of evasion.*"
+        ],
+        "trap": "Fixing only the verbs (A–C) still leaves 'won him evasion respect' and 'accused him of grudging'.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:double",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-205",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nInvestors **shunned (A)** the bond issue because the **risk (B)** on offer was too **meagre (C)** to compensate for the **yield (D)** of **default (E)**.",
+      "options": [
+        "B–D",
+        "D–E",
+        "B–E",
+        "B–D and A–C",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'risk' (B) and 'yield' (D). A yield is 'on offer' and can be too meagre; the risk of default is what it fails to compensate for.",
+          "Correct: *Investors shunned the bond issue because the yield on offer was too meagre to compensate for the risk of default.*"
+        ],
+        "trap": "D–E ('the default of yield') does not help; the yield and the risk must trade places.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-206",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **crippled (A)** **embargo (B)** the island's economy, and the **shortages (C)** it caused **unrest (D)** widespread **triggered (E)**.",
+      "options": [
+        "A–B and D–E",
+        "A–C",
+        "A–B",
+        "D–E",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'crippled' (A) and 'embargo' (B), and also 'unrest' (D) and 'triggered' (E). The embargo crippled the economy; the shortages triggered widespread unrest.",
+          "Correct: *The embargo crippled the island's economy, and the shortages it caused triggered widespread unrest.*"
+        ],
+        "trap": "A–B alone leaves 'caused unrest widespread triggered'; both pairs need fixing.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:double",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-207",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nFar from **dampening (A)** enthusiasm, the **curiosity (B)** only **heightened (C)** the public's **delay (D)** about the **launch (E)**.",
+      "options": [
+        "B–D and A–C",
+        "B–C",
+        "C–E",
+        "B–D",
+        "No interchange required"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Interchange 'curiosity' (B) and 'delay' (D). The delay heightened the public's curiosity about the launch: 'far from dampening enthusiasm'.",
+          "Correct: *Far from dampening enthusiasm, the delay only heightened the public's curiosity about the launch.*"
+        ],
+        "trap": "A–C ('Far from heightened … only dampening') is ungrammatical and does not fix 'the public's delay'.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-208",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **management (A)** **conceal (B)** irregularities that the **auditor (C)** had tried hard to **unearthed (D)** from **shareholders (E)**.",
+      "options": [
+        "A–B",
+        "A–C and B–D",
+        "A–C",
+        "B–D",
+        "No interchange required"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Interchange 'management' (A) and 'auditor' (C), and also 'conceal' (B) and 'unearthed' (D). The auditor unearthed irregularities that the management had tried to conceal from shareholders.",
+          "Correct: *The auditor unearthed irregularities that the management had tried hard to conceal from shareholders.*"
+        ],
+        "trap": "Swapping only A–C gives 'The auditor conceal … had tried to unearthed', still ungrammatical.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:double",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-209",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **dissenting (A)** judge argued that the law, though **well-intentioned (B)**, was so **vaguely (C)** worded that it invited **arbitrary (D)** **enforcement (E)**.",
+      "options": [
+        "D–E",
+        "A–B",
+        "B–E",
+        "B–C",
+        "No interchange required"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The sentence is correct: a well-meant law, vaguely worded, invites arbitrary enforcement.",
+          "Correct: *The dissenting judge argued that the law, though well-intentioned, was so vaguely worded that it invited arbitrary enforcement.*"
+        ],
+        "trap": "B–D ('though arbitrary … invited well-intentioned enforcement') reverses the meaning.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:none",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-210",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **borrower (A)** **waived (B)** the **penalty (C)** because the **lender (D)** had **defaulted (E)** only after losing his job.",
+      "options": [
+        "D–E",
+        "C–D",
+        "A–D and B–C",
+        "A–D",
+        "No interchange required"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Interchange 'borrower' (A) and 'lender' (D). The lender waives the penalty; the borrower defaults after losing his job.",
+          "Correct: *The lender waived the penalty because the borrower had defaulted only after losing his job.*"
+        ],
+        "trap": "No other swap helps: the roles of lender and borrower are reversed.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-211",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\n**Unfazed (A)** by the **faith (B)**, the coach **persisted (C)** with the young **squad (D)**, and his **criticism (E)** was vindicated in the final.",
+      "options": [
+        "B–C",
+        "A–E",
+        "B–E and A–C",
+        "B–E",
+        "No interchange required"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Interchange 'faith' (B) and 'criticism' (E). Unfazed by the criticism; his faith was vindicated.",
+          "Correct: *Unfazed by the criticism, the coach persisted with the young squad, and his faith was vindicated in the final.*"
+        ],
+        "trap": "B–D ('Unfazed by the squad … young faith') is nonsense.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-212",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **weather (A)** household **saved (B)** enough to **frugal (C)** the **borrowing (D)** without **recession (E)**.",
+      "options": [
+        "D–E",
+        "A–C",
+        "A–C and D–E",
+        "C–E",
+        "No interchange required"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Interchange 'weather' (A) and 'frugal' (C), and also 'borrowing' (D) and 'recession' (E). The frugal household saved enough to weather the recession without borrowing.",
+          "Correct: *The frugal household saved enough to weather the recession without borrowing.*"
+        ],
+        "trap": "A–C alone leaves 'weather the borrowing without recession'.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:double",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-213",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **panel (A)** found that the **flood (B)** of the bridge was **caused (C)** not by the **collapse (D)** but by **corrosion (E)** that inspectors had overlooked.",
+      "options": [
+        "B–D and A–C",
+        "D–E",
+        "B–D",
+        "A–E",
+        "No interchange required"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Interchange 'flood' (B) and 'collapse' (D). The collapse of the bridge was caused not by the flood but by corrosion.",
+          "Correct: *The panel found that the collapse of the bridge was caused not by the flood but by corrosion that inspectors had overlooked.*"
+        ],
+        "trap": "D–E ('not by the corrosion but by collapse') still leaves 'the flood of the bridge'.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-214",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe tribunal **quashed (A)** the **order (B)**, calling it **arbitrary (C)** and **reasoning (D)** of **devoid (E)**.",
+      "options": [
+        "A–D",
+        "D–E",
+        "D–E and A–B",
+        "C–D",
+        "No interchange required"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Interchange 'reasoning' (D) and 'devoid' (E). 'Devoid of reasoning' is the idiom: devoid always takes 'of'.",
+          "Correct: *The tribunal quashed the order, calling it arbitrary and devoid of reasoning.*"
+        ],
+        "trap": "C–D ('reasoning and arbitrary of devoid') makes it worse.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-215",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **hindsight (A)** from the land sale was **poorer (B)** within a year, leaving the family **squandered (C)** than before and **wiser (D)** only in **windfall (E)**.",
+      "options": [
+        "A–D",
+        "A–E and B–C",
+        "A–E",
+        "B–C",
+        "No interchange required"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Interchange 'hindsight' (A) and 'windfall' (E), and also 'poorer' (B) and 'squandered' (C). A windfall is squandered; the family is left poorer and wiser only in hindsight.",
+          "Correct: *The windfall from the land sale was squandered within a year, leaving the family poorer than before and wiser only in hindsight.*"
+        ],
+        "trap": "A–E alone still leaves 'was poorer within a year, leaving the family squandered than before'.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:double",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-216",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe new tax regime is **simpler (A)** on paper, but **critics (B)** argue that the **salaried (C)** it **withdraws (D)** will hurt **exemptions (E)** taxpayers.",
+      "options": [
+        "C–E",
+        "A–B",
+        "C–D",
+        "C–E and A–B",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'salaried' (C) and 'exemptions' (E). The exemptions it withdraws will hurt salaried taxpayers.",
+          "Correct: *The new tax regime is simpler on paper, but critics argue that the exemptions it withdraws will hurt salaried taxpayers.*"
+        ],
+        "trap": "B–C ('salaried argue … the critics it withdraws') does not work.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-217",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nHer **judgement (A)** at meetings was often **mistaken (B)** for **indifference (C)**, though colleagues who knew her well **valued (D)** her **reticence (E)**.",
+      "options": [
+        "A–E and B–C",
+        "A–E",
+        "A–C",
+        "A–B",
+        "No interchange required"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Interchange 'judgement' (A) and 'reticence' (E). Her reticence (quietness) was mistaken for indifference, though colleagues valued her judgement.",
+          "Correct: *Her reticence at meetings was often mistaken for indifference, though colleagues who knew her well valued her judgement.*"
+        ],
+        "trap": "Swapping A–C ('Her indifference … mistaken for judgement') makes no sense.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-218",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **competition (A)** **stifled (B)** innovation for decades until **deregulation (C)** **unleashed (D)** a wave of **monopoly (E)**.",
+      "options": [
+        "A–E",
+        "B–E",
+        "A–E and B–C",
+        "A–D",
+        "No interchange required"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Interchange 'competition' (A) and 'monopoly' (E). A monopoly stifles innovation; deregulation unleashes competition.",
+          "Correct: *The monopoly stifled innovation for decades until deregulation unleashed a wave of competition.*"
+        ],
+        "trap": "B–D ('competition unleashed … deregulation stifled a wave of monopoly') is still illogical.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-219",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nThe **pandemic (A)** **mine (B)** the shift to digital **payments (C)**, which **lenders (D)** now **accelerated (E)** for credit data.",
+      "options": [
+        "B–D",
+        "A–C",
+        "B–E",
+        "B–E and A–C",
+        "No interchange required"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Interchange 'mine' (B) and 'accelerated' (E). The pandemic accelerated the shift; lenders now mine payments for credit data.",
+          "Correct: *The pandemic accelerated the shift to digital payments, which lenders now mine for credit data.*"
+        ],
+        "trap": "C–D ('digital lenders, which payments now…') is nonsense.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "ws-220",
+      "subtype": "bold-five",
+      "difficulty": "extreme",
+      "prompt": "In the sentence below, five words are given in bold and labelled (A), (B), (C), (D) and (E). Which pair(s) of words should be interchanged to make the sentence grammatically and contextually correct? If no interchange is required, choose 'No interchange required'.\n\nRather than **trimming (A)** its workforce, the firm **retrained (B)** staff whose **automated (C)** had been **roles (D)**, earning **praise (E)** from unions.",
+      "options": [
+        "B–D",
+        "C–D and A–B",
+        "C–D",
+        "A–D",
+        "No interchange required"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Interchange 'automated' (C) and 'roles' (D). Staff whose roles had been automated.",
+          "Correct: *Rather than trimming its workforce, the firm retrained staff whose roles had been automated, earning praise from unions.*"
+        ],
+        "trap": "A–B ('Rather than retrained … the firm trimming') is ungrammatical.",
+        "shortcut": "Check each bold word against its slot: part of speech first, then whether it makes sense with the words around it."
+      },
+      "tags": [
+        "swap:single",
+        "vocab:context",
+        "level:mains"
+      ]
     }
   ]
 }

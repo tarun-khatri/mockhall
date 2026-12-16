@@ -21,12 +21,14 @@ export const SUBJECT_TITLE: Record<Subject, string> = {
   english: 'English Language',
   quant: 'Numerical Ability',
   reasoning: 'Reasoning Ability',
+  awareness: 'General / Financial Awareness',
 };
 
 export const SUBJECT_SHORT: Record<Subject, string> = {
   english: 'English',
   quant: 'Numerical',
   reasoning: 'Reasoning',
+  awareness: 'GA',
 };
 
 export const CHAPTERS: readonly ChapterMeta[] = [
@@ -48,6 +50,8 @@ export const CHAPTERS: readonly ChapterMeta[] = [
   { id: 'number-series', subject: 'quant', title: 'Number series', priority: 'P2', method: 'GEN', itemKind: 'single', examWeight: 2.5, phase: 1 },
   { id: 'pipes-cisterns', subject: 'quant', title: 'Pipes & cisterns', priority: 'P2', method: 'GEN', itemKind: 'single', examWeight: 0.5, phase: 1 },
   { id: 'mensuration', subject: 'quant', title: 'Mensuration', priority: 'P2', method: 'GEN', itemKind: 'single', examWeight: 0.5, phase: 1 },
+  { id: 'quantity-comparison', subject: 'quant', title: 'Quantity comparison (mains)', priority: 'P3', method: 'GEN', itemKind: 'single', examWeight: 0, phase: 3 },
+  { id: 'quant-data-sufficiency', subject: 'quant', title: 'Data sufficiency (mains)', priority: 'P3', method: 'GEN', itemKind: 'single', examWeight: 0, phase: 3 },
   { id: 'quadratic', subject: 'quant', title: 'Quadratic equations', priority: 'P2', method: 'GEN', itemKind: 'single', examWeight: 0.5, phase: 1 },
 
   // Reasoning Ability
@@ -84,6 +88,13 @@ export const CHAPTERS: readonly ChapterMeta[] = [
   { id: 'grammar', subject: 'english', title: 'Basic grammar', priority: 'P2', method: 'AUTH', itemKind: 'single', examWeight: 0, phase: 2 },
   { id: 'para-filler', subject: 'english', title: 'Para filler', priority: 'P3', method: 'AUTH', itemKind: 'single', examWeight: 0, phase: 3 },
   { id: 'para-summary', subject: 'english', title: 'Para summary', priority: 'P3', method: 'AUTH', itemKind: 'single', examWeight: 0, phase: 3 },
+
+  // General / Financial Awareness (mains)
+  { id: 'current-affairs', subject: 'awareness', title: 'Current affairs 2026', priority: 'P3', method: 'AUTH', itemKind: 'single', examWeight: 0, phase: 3 },
+  { id: 'banking-awareness', subject: 'awareness', title: 'Banking & RBI', priority: 'P3', method: 'AUTH', itemKind: 'single', examWeight: 0, phase: 3 },
+  { id: 'economy-schemes', subject: 'awareness', title: 'Economy, budget & schemes', priority: 'P3', method: 'AUTH', itemKind: 'single', examWeight: 0, phase: 3 },
+  { id: 'static-gk', subject: 'awareness', title: 'Static GK', priority: 'P3', method: 'AUTH', itemKind: 'single', examWeight: 0, phase: 3 },
+  { id: 'computer-awareness', subject: 'awareness', title: 'Computer awareness', priority: 'P3', method: 'AUTH', itemKind: 'single', examWeight: 0, phase: 3 },
 ];
 
 const BY_ID = new Map(CHAPTERS.map((c) => [c.id, c]));

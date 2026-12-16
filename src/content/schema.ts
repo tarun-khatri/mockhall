@@ -6,7 +6,7 @@ import { z } from 'zod';
  */
 
 export const difficultySchema = z.enum(['easy', 'medium', 'hard', 'extreme']);
-export const subjectSchema = z.enum(['english', 'quant', 'reasoning']);
+export const subjectSchema = z.enum(['english', 'quant', 'reasoning', 'awareness']);
 
 /** Rich text: non-empty, no raw HTML, balanced `$` math delimiters (escaped `\$` ignored). */
 export const richSchema = z

@@ -1,0 +1,1392 @@
+{
+  "chapter": "computer-awareness",
+  "version": 1,
+  "items": [
+    {
+      "key": "cp-001",
+      "subtype": "basics",
+      "difficulty": "easy",
+      "prompt": "Who is known as the father of the computer?",
+      "options": [
+        "Alan Turing",
+        "Charles Babbage",
+        "Herman Hollerith",
+        "John von Neumann",
+        "Blaise Pascal"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Charles Babbage designed the Analytical Engine."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-002",
+      "subtype": "basics",
+      "difficulty": "medium",
+      "prompt": "Who is regarded as the first computer programmer?",
+      "options": [
+        "Charles Babbage",
+        "Ada Lovelace",
+        "Alan Turing",
+        "Grace Hopper",
+        "Dennis Ritchie"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Ada Lovelace wrote an algorithm for the Analytical Engine."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-003",
+      "subtype": "basics",
+      "difficulty": "medium",
+      "prompt": "ENIAC, the first general-purpose electronic computer, was completed in:",
+      "options": [
+        "1971",
+        "1946",
+        "1936",
+        "1958",
+        "1951"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "ENIAC, 1946."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-004",
+      "subtype": "basics",
+      "difficulty": "hard",
+      "prompt": "India's first supercomputer PARAM 8000 (1991) was developed by:",
+      "options": [
+        "IIT Bombay",
+        "C-DAC",
+        "ISRO",
+        "BARC",
+        "DRDO"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "C-DAC built PARAM 8000."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-005",
+      "subtype": "basics",
+      "difficulty": "medium",
+      "prompt": "Second-generation computers used which technology?",
+      "options": [
+        "Vacuum tubes",
+        "Microprocessors",
+        "Integrated circuits",
+        "Artificial intelligence",
+        "Transistors"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "1st vacuum tubes, 2nd transistors, 3rd ICs, 4th microprocessors."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-006",
+      "subtype": "basics",
+      "difficulty": "hard",
+      "prompt": "Third-generation computers were based on:",
+      "options": [
+        "Vacuum tubes",
+        "Integrated circuits",
+        "Microprocessors",
+        "Magnetic cores only",
+        "Transistors"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "ICs defined the third generation."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-007",
+      "subtype": "basics",
+      "difficulty": "easy",
+      "prompt": "The CPU consists of the ALU, registers and the:",
+      "options": [
+        "Power supply",
+        "RAM",
+        "Control Unit",
+        "Monitor",
+        "Hard disk"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "CPU = ALU + CU + registers."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-008",
+      "subtype": "basics",
+      "difficulty": "medium",
+      "prompt": "The clock speed of a processor is measured in:",
+      "options": [
+        "Pixels",
+        "Watts",
+        "Bytes",
+        "Bits per second",
+        "Hertz"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Clock speed is in Hz (GHz)."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-009",
+      "subtype": "basics",
+      "difficulty": "hard",
+      "prompt": "The self-test a computer runs when switched on is called:",
+      "options": [
+        "POST",
+        "CMOS",
+        "BIOS",
+        "UEFI shell",
+        "DOS"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Power-On Self-Test, run by BIOS firmware."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-010",
+      "subtype": "basics",
+      "difficulty": "extreme",
+      "prompt": "Restarting a computer that is already on, without switching off power, is called:",
+      "options": [
+        "Booting from ROM",
+        "Cold boot",
+        "Hibernation",
+        "Warm boot",
+        "Hard reset"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Warm boot restarts without a power cycle; cold boot starts from power off."
+        ]
+      },
+      "tags": [
+        "ga:computer-basics"
+      ]
+    },
+    {
+      "key": "cp-011",
+      "subtype": "memory",
+      "difficulty": "easy",
+      "prompt": "Which memory loses its contents when power is switched off?",
+      "options": [
+        "ROM",
+        "Flash drive",
+        "Hard disk",
+        "RAM",
+        "DVD"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "RAM is volatile."
+        ]
+      },
+      "tags": [
+        "ga:computer-memory"
+      ]
+    },
+    {
+      "key": "cp-012",
+      "subtype": "memory",
+      "difficulty": "medium",
+      "prompt": "Which of the following is the fastest storage in a computer?",
+      "options": [
+        "Cache memory",
+        "Hard disk",
+        "Registers",
+        "RAM",
+        "SSD"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Registers inside the CPU are fastest, then cache, then RAM."
+        ]
+      },
+      "tags": [
+        "ga:computer-memory"
+      ]
+    },
+    {
+      "key": "cp-013",
+      "subtype": "memory",
+      "difficulty": "medium",
+      "prompt": "How many bits make a nibble?",
+      "options": [
+        "4",
+        "12",
+        "8",
+        "2",
+        "16"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "1 nibble = 4 bits; 1 byte = 8 bits."
+        ]
+      },
+      "tags": [
+        "ga:computer-memory"
+      ]
+    },
+    {
+      "key": "cp-014",
+      "subtype": "memory",
+      "difficulty": "easy",
+      "prompt": "1 kilobyte equals:",
+      "options": [
+        "1024 bits",
+        "2048 bytes",
+        "512 bytes",
+        "1000 bytes",
+        "1024 bytes"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "1 KB = 1024 bytes."
+        ]
+      },
+      "tags": [
+        "ga:computer-memory"
+      ]
+    },
+    {
+      "key": "cp-015",
+      "subtype": "memory",
+      "difficulty": "hard",
+      "prompt": "The BIOS of a computer is stored in:",
+      "options": [
+        "ROM or flash memory",
+        "Registers",
+        "Cache",
+        "RAM",
+        "Hard disk only"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "BIOS is firmware in ROM/flash."
+        ]
+      },
+      "tags": [
+        "ga:computer-memory"
+      ]
+    },
+    {
+      "key": "cp-016",
+      "subtype": "memory",
+      "difficulty": "hard",
+      "prompt": "Which memory sits between the CPU and main memory to speed up access?",
+      "options": [
+        "Buffer register",
+        "Virtual memory",
+        "ROM",
+        "Cache memory",
+        "Secondary memory"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Cache is faster than RAM and holds frequently used data."
+        ]
+      },
+      "tags": [
+        "ga:computer-memory"
+      ]
+    },
+    {
+      "key": "cp-017",
+      "subtype": "memory",
+      "difficulty": "extreme",
+      "prompt": "How many bits are there in 2 kilobytes?",
+      "options": [
+        "16384",
+        "16000",
+        "8192",
+        "2048",
+        "2000"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "2 x 1024 x 8 = 16384 bits."
+        ]
+      },
+      "tags": [
+        "ga:computer-memory"
+      ]
+    },
+    {
+      "key": "cp-018",
+      "subtype": "shortcuts",
+      "difficulty": "easy",
+      "prompt": "Which shortcut undoes the last action?",
+      "options": [
+        "Ctrl+X",
+        "Ctrl+A",
+        "Ctrl+Y",
+        "Ctrl+U",
+        "Ctrl+Z"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Ctrl+Z undo; Ctrl+Y redo."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-019",
+      "subtype": "shortcuts",
+      "difficulty": "medium",
+      "prompt": "In MS Word, which key runs the spelling and grammar check?",
+      "options": [
+        "F12",
+        "F2",
+        "F7",
+        "F1",
+        "F5"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "F7 spell check."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-020",
+      "subtype": "shortcuts",
+      "difficulty": "medium",
+      "prompt": "In MS PowerPoint, which key starts the slide show from the beginning?",
+      "options": [
+        "F11",
+        "F1",
+        "F5",
+        "F7",
+        "F2"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "F5 starts the slide show."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-021",
+      "subtype": "shortcuts",
+      "difficulty": "hard",
+      "prompt": "In MS Excel, which key lets you edit the active cell?",
+      "options": [
+        "F4",
+        "F7",
+        "F2",
+        "F5",
+        "F9"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "F2 edits the active cell."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-022",
+      "subtype": "shortcuts",
+      "difficulty": "hard",
+      "prompt": "In MS Word, Ctrl+H opens:",
+      "options": [
+        "Help",
+        "Highlight",
+        "Find and Replace (Replace tab)",
+        "Header",
+        "Hyperlink dialog"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Ctrl+H is Replace; Ctrl+F is Find."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-023",
+      "subtype": "shortcuts",
+      "difficulty": "medium",
+      "prompt": "Which shortcut closes the active window in Windows?",
+      "options": [
+        "Shift+F4",
+        "Ctrl+F4 only in Excel",
+        "Alt+F4",
+        "Alt+Tab",
+        "Ctrl+W only in Word"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Alt+F4 closes the active window."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-024",
+      "subtype": "shortcuts",
+      "difficulty": "easy",
+      "prompt": "Ctrl+A is used to:",
+      "options": [
+        "Open a file",
+        "Apply bold",
+        "Add a new page",
+        "Align text",
+        "Select all"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Ctrl+A selects all."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-025",
+      "subtype": "shortcuts",
+      "difficulty": "hard",
+      "prompt": "In MS Excel, every formula must begin with:",
+      "options": [
+        "+",
+        "&",
+        "=",
+        "@",
+        "#"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Excel formulas start with =."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-026",
+      "subtype": "shortcuts",
+      "difficulty": "extreme",
+      "prompt": "In MS Excel, which reference stays fixed in both row and column when copied?",
+      "options": [
+        "Absolute reference (column and row both locked)",
+        "Relative reference",
+        "Mixed reference with only row locked",
+        "Mixed reference with only column locked",
+        "Circular reference"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "An absolute reference locks both column and row."
+        ]
+      },
+      "tags": [
+        "ga:computer-shortcuts"
+      ]
+    },
+    {
+      "key": "cp-027",
+      "subtype": "network",
+      "difficulty": "easy",
+      "prompt": "The World Wide Web was invented by:",
+      "options": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Linus Torvalds",
+        "Vint Cerf",
+        "Tim Berners-Lee"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Tim Berners-Lee, 1989."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-028",
+      "subtype": "network",
+      "difficulty": "medium",
+      "prompt": "The Internet originated from which network in 1969?",
+      "options": [
+        "NSFNET",
+        "ARPANET",
+        "JANET",
+        "ETHERNET",
+        "USENET"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "ARPANET, 1969."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-029",
+      "subtype": "network",
+      "difficulty": "medium",
+      "prompt": "HTTPS uses which default port?",
+      "options": [
+        "80",
+        "443",
+        "25",
+        "21",
+        "110"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "HTTP 80, HTTPS 443."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-030",
+      "subtype": "network",
+      "difficulty": "hard",
+      "prompt": "SMTP, used for sending email, uses port:",
+      "options": [
+        "25",
+        "23",
+        "53",
+        "143",
+        "110"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "SMTP 25; POP3 110; IMAP 143."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-031",
+      "subtype": "network",
+      "difficulty": "hard",
+      "prompt": "Which protocol uses port 110 to retrieve email?",
+      "options": [
+        "IMAP",
+        "POP3",
+        "SNMP",
+        "FTP",
+        "SMTP"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "POP3 is port 110."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-032",
+      "subtype": "network",
+      "difficulty": "extreme",
+      "prompt": "DNS normally uses which port?",
+      "options": [
+        "22",
+        "53",
+        "67",
+        "143",
+        "23"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "DNS 53; SSH 22; Telnet 23."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-033",
+      "subtype": "network",
+      "difficulty": "extreme",
+      "prompt": "Secure Shell (SSH) uses port:",
+      "options": [
+        "21",
+        "443",
+        "25",
+        "23",
+        "22"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "SSH 22; Telnet 23; FTP 20/21."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-034",
+      "subtype": "network",
+      "difficulty": "medium",
+      "prompt": "An IPv4 address is how many bits long?",
+      "options": [
+        "32",
+        "48",
+        "128",
+        "16",
+        "64"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "IPv4 32-bit; IPv6 128-bit."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-035",
+      "subtype": "network",
+      "difficulty": "hard",
+      "prompt": "An IPv6 address is how many bits long?",
+      "options": [
+        "256",
+        "64",
+        "48",
+        "128",
+        "32"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "IPv6 is 128-bit."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-036",
+      "subtype": "network",
+      "difficulty": "hard",
+      "prompt": "A MAC address is how many bits long?",
+      "options": [
+        "64",
+        "24",
+        "48",
+        "32",
+        "128"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "MAC addresses are 48-bit."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-037",
+      "subtype": "network",
+      "difficulty": "medium",
+      "prompt": "How many layers does the OSI model have?",
+      "options": [
+        "5",
+        "7",
+        "4",
+        "6",
+        "8"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Seven layers."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-038",
+      "subtype": "network",
+      "difficulty": "extreme",
+      "prompt": "Which OSI layer sits directly between the Transport and Presentation layers?",
+      "options": [
+        "Session",
+        "Application",
+        "Network",
+        "Physical",
+        "Data Link"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Order: Physical, Data Link, Network, Transport, Session, Presentation, Application."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-039",
+      "subtype": "network",
+      "difficulty": "hard",
+      "prompt": "A router operates at which OSI layer?",
+      "options": [
+        "Transport layer",
+        "Data Link layer",
+        "Physical layer",
+        "Network layer",
+        "Session layer"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Router: network; switch: data link; hub: physical."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-040",
+      "subtype": "network",
+      "difficulty": "extreme",
+      "prompt": "A hub works at which OSI layer?",
+      "options": [
+        "Data Link layer",
+        "Application layer",
+        "Physical layer",
+        "Transport layer",
+        "Network layer"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "A hub is a physical-layer device."
+        ]
+      },
+      "tags": [
+        "ga:computer-network"
+      ]
+    },
+    {
+      "key": "cp-041",
+      "subtype": "security",
+      "difficulty": "medium",
+      "prompt": "A fraud attempt made through SMS messages is called:",
+      "options": [
+        "Smishing",
+        "Spoofing",
+        "Vishing",
+        "Pharming",
+        "Phishing"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Phishing email, vishing voice, smishing SMS."
+        ]
+      },
+      "tags": [
+        "ga:computer-security"
+      ]
+    },
+    {
+      "key": "cp-042",
+      "subtype": "security",
+      "difficulty": "medium",
+      "prompt": "Fraudulent phone calls seeking bank details are called:",
+      "options": [
+        "Phishing",
+        "Vishing",
+        "Spamming",
+        "Sniffing",
+        "Smishing"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Vishing = voice phishing."
+        ]
+      },
+      "tags": [
+        "ga:computer-security"
+      ]
+    },
+    {
+      "key": "cp-043",
+      "subtype": "security",
+      "difficulty": "hard",
+      "prompt": "Malware that replicates itself across a network without needing a host program is a:",
+      "options": [
+        "Spyware",
+        "Trojan horse",
+        "Virus",
+        "Worm",
+        "Adware"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Worms self-replicate; viruses need a host."
+        ]
+      },
+      "tags": [
+        "ga:computer-security"
+      ]
+    },
+    {
+      "key": "cp-044",
+      "subtype": "security",
+      "difficulty": "hard",
+      "prompt": "Malware disguised as legitimate software is called a:",
+      "options": [
+        "Ransomware",
+        "Virus",
+        "Worm",
+        "Trojan horse",
+        "Rootkit only"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "A Trojan masquerades as useful software."
+        ]
+      },
+      "tags": [
+        "ga:computer-security"
+      ]
+    },
+    {
+      "key": "cp-045",
+      "subtype": "security",
+      "difficulty": "easy",
+      "prompt": "Malware that encrypts files and demands payment is:",
+      "options": [
+        "Adware",
+        "Spyware",
+        "Keylogger",
+        "Ransomware",
+        "Worm"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Ransomware."
+        ]
+      },
+      "tags": [
+        "ga:computer-security"
+      ]
+    },
+    {
+      "key": "cp-046",
+      "subtype": "security",
+      "difficulty": "medium",
+      "prompt": "Converting plain text into unreadable ciphertext is called:",
+      "options": [
+        "Hashing only",
+        "Compression",
+        "Encryption",
+        "Authentication",
+        "Decryption"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Encryption: plaintext to ciphertext."
+        ]
+      },
+      "tags": [
+        "ga:computer-security"
+      ]
+    },
+    {
+      "key": "cp-047",
+      "subtype": "security",
+      "difficulty": "easy",
+      "prompt": "A system that filters incoming and outgoing network traffic is a:",
+      "options": [
+        "Router",
+        "Modem",
+        "Antivirus scanner",
+        "Firewall",
+        "Compiler"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Firewall filters traffic."
+        ]
+      },
+      "tags": [
+        "ga:computer-security"
+      ]
+    },
+    {
+      "key": "cp-048",
+      "subtype": "software",
+      "difficulty": "medium",
+      "prompt": "Which translates an entire high-level program at once into machine code?",
+      "options": [
+        "Compiler",
+        "Assembler",
+        "Loader",
+        "Interpreter",
+        "Linker"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Compiler: whole program; interpreter: line by line."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-049",
+      "subtype": "software",
+      "difficulty": "hard",
+      "prompt": "Which program converts assembly language into machine code?",
+      "options": [
+        "Compiler",
+        "Editor",
+        "Interpreter",
+        "Debugger",
+        "Assembler"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Assembler."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-050",
+      "subtype": "software",
+      "difficulty": "medium",
+      "prompt": "HTML is a:",
+      "options": [
+        "Database language",
+        "Operating system",
+        "Markup language",
+        "Programming language",
+        "Protocol"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "HyperText Markup Language."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-051",
+      "subtype": "software",
+      "difficulty": "hard",
+      "prompt": "Linux was developed by:",
+      "options": [
+        "Bill Gates",
+        "Richard Stallman",
+        "Dennis Ritchie",
+        "Ken Thompson",
+        "Linus Torvalds"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Linus Torvalds; Android is Linux-based."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-052",
+      "subtype": "software",
+      "difficulty": "hard",
+      "prompt": "In a database, the field that uniquely identifies each record is the:",
+      "options": [
+        "Composite attribute",
+        "Index key",
+        "Candidate field",
+        "Foreign key",
+        "Primary key"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Primary key."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-053",
+      "subtype": "software",
+      "difficulty": "extreme",
+      "prompt": "Which SQL command is part of the Data Definition Language (DDL)?",
+      "options": [
+        "SELECT",
+        "DELETE",
+        "UPDATE",
+        "ALTER",
+        "INSERT"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "DDL: CREATE, ALTER, DROP; DML: INSERT, UPDATE, DELETE."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-054",
+      "subtype": "software",
+      "difficulty": "extreme",
+      "prompt": "Gmail offered as a ready-to-use online service is an example of:",
+      "options": [
+        "DaaS",
+        "SaaS",
+        "On-premise software",
+        "IaaS",
+        "PaaS"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Software as a Service."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-055",
+      "subtype": "software",
+      "difficulty": "medium",
+      "prompt": "Which technology is used by banks to process cheques?",
+      "options": [
+        "Barcode reader",
+        "OMR",
+        "OCR",
+        "RFID",
+        "MICR"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Magnetic Ink Character Recognition."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-056",
+      "subtype": "software",
+      "difficulty": "hard",
+      "prompt": "How many digits does a bank's MICR code have?",
+      "options": [
+        "10",
+        "11",
+        "6",
+        "9",
+        "8"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "MICR code: 9 digits; IFSC: 11 characters."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-057",
+      "subtype": "software",
+      "difficulty": "extreme",
+      "prompt": "In an IFSC code, what is the fifth character?",
+      "options": [
+        "The branch's first letter",
+        "The state code",
+        "A check digit",
+        "The letter O",
+        "0 (zero)"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "IFSC: 4-letter bank code, 0, then 6-character branch code."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-058",
+      "subtype": "software",
+      "difficulty": "medium",
+      "prompt": "Which device reads pencil marks on answer sheets?",
+      "options": [
+        "OCR",
+        "Plotter",
+        "MICR",
+        "Light pen",
+        "OMR"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Optical Mark Reader."
+        ]
+      },
+      "tags": [
+        "ga:computer-software"
+      ]
+    },
+    {
+      "key": "cp-059",
+      "subtype": "number",
+      "difficulty": "easy",
+      "prompt": "The binary equivalent of decimal 10 is:",
+      "options": [
+        "1010",
+        "1110",
+        "0110",
+        "1100",
+        "1001"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "10 = 8 + 2 = 1010."
+        ]
+      },
+      "tags": [
+        "ga:computer-number"
+      ]
+    },
+    {
+      "key": "cp-060",
+      "subtype": "number",
+      "difficulty": "medium",
+      "prompt": "The hexadecimal number system has base:",
+      "options": [
+        "8",
+        "2",
+        "16",
+        "10",
+        "12"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Hex base 16; octal 8; binary 2."
+        ]
+      },
+      "tags": [
+        "ga:computer-number"
+      ]
+    },
+    {
+      "key": "cp-061",
+      "subtype": "number",
+      "difficulty": "hard",
+      "prompt": "Decimal 25 in binary is:",
+      "options": [
+        "11100",
+        "10101",
+        "10011",
+        "11001",
+        "11010"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "16 + 8 + 1 = 25."
+        ]
+      },
+      "tags": [
+        "ga:computer-number"
+      ]
+    },
+    {
+      "key": "cp-062",
+      "subtype": "number",
+      "difficulty": "extreme",
+      "prompt": "Hexadecimal 2F equals which decimal number?",
+      "options": [
+        "42",
+        "32",
+        "63",
+        "45",
+        "47"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "2 x 16 + 15 = 47."
+        ]
+      },
+      "tags": [
+        "ga:computer-number"
+      ]
+    },
+    {
+      "key": "cp-063",
+      "subtype": "number",
+      "difficulty": "extreme",
+      "prompt": "Octal 17 is equal to decimal:",
+      "options": [
+        "14",
+        "13",
+        "23",
+        "17",
+        "15"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "1 x 8 + 7 = 15."
+        ]
+      },
+      "tags": [
+        "ga:computer-number"
+      ]
+    }
+  ]
+}

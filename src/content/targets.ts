@@ -12,6 +12,7 @@ export type TargetKind =
   | 'short-reasoning'
   | 'critical-reasoning'
   | 'english-single'
+  | 'ga-single'
   | 'parajumble-set'
   | 'rc-set'
   | 'cloze-set';
@@ -27,6 +28,7 @@ export const TARGETS: Record<TargetKind, Record<Difficulty, number>> = {
   'short-reasoning': { easy: 20, medium: 30, hard: 45, extreme: 65 },
   'critical-reasoning': { easy: 35, medium: 50, hard: 70, extreme: 90 },
   'english-single': { easy: 20, medium: 30, hard: 40, extreme: 55 },
+  'ga-single': { easy: 20, medium: 25, hard: 30, extreme: 35 },
   'parajumble-set': { easy: 150, medium: 200, hard: 260, extreme: 320 },
   'rc-set': { easy: 300, medium: 390, hard: 480, extreme: 600 },
   'cloze-set': { easy: 150, medium: 210, hard: 270, extreme: 330 },

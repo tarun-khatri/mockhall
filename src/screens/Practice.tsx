@@ -13,7 +13,7 @@ export default function Practice() {
       <p className="text-[14px] text-ink-2">Chapter-wise questions at four levels. Medium is exactly clerk prelims level.</p>
       <div className="mt-3">
         <Divided>
-          {(['quant', 'reasoning', 'english'] as Subject[]).map((s) => {
+          {(['quant', 'reasoning', 'english', 'awareness'] as Subject[]).map((s) => {
             const sum = log ? subjectSummary(log, s) : null;
             return (
               <ListRow

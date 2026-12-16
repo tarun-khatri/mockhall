@@ -3,7 +3,7 @@
  * This file is a shared contract: generators, authored banks, the exam engine and the UI all build on it.
  */
 
-export type Subject = 'english' | 'quant' | 'reasoning';
+export type Subject = 'english' | 'quant' | 'reasoning' | 'awareness';
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'extreme';
 export const DIFFICULTIES: readonly Difficulty[] = ['easy', 'medium', 'hard', 'extreme'];
 export const DIFFICULTY_LETTER: Record<Difficulty, string> = { easy: 'e', medium: 'm', hard: 'h', extreme: 'x' };
@@ -36,7 +36,9 @@ export type QuantChapter =
   | 'data-interpretation'
   | 'ages'
   | 'mixtures'
-  | 'number-problems';
+  | 'number-problems'
+  | 'quantity-comparison'
+  | 'quant-data-sufficiency';
 
 export type ReasoningChapter =
   | 'coding-decoding'
@@ -73,7 +75,10 @@ export type EnglishChapter =
   | 'para-filler'
   | 'para-summary';
 
-export type ChapterId = QuantChapter | ReasoningChapter | EnglishChapter;
+/** General / Financial Awareness (mains only). */
+export type AwarenessChapter = 'current-affairs' | 'banking-awareness' | 'economy-schemes' | 'static-gk' | 'computer-awareness';
+
+export type ChapterId = QuantChapter | ReasoningChapter | EnglishChapter | AwarenessChapter;
 
 export type VerificationMethod = 'computed+independent' | 'solver-unique' | 'blind-solve';
 

@@ -3894,6 +3894,637 @@
         "cr:numerical-inference",
         "cr:percentage-base"
       ]
+    },
+    {
+      "key": "sc-151",
+      "subtype": "two-conclusions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** The central bank kept the repo rate unchanged at its December meeting but cut the cash reserve ratio by 50 basis points, saying that banks needed more funds to lend.\n\n**Conclusions:**\nI. After the December meeting, banks have to keep a smaller share of their deposits as cash reserves with the central bank than before.\nII. The central bank expects lending rates to fall immediately after the meeting.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "I follows: a cut in the cash reserve ratio means banks keep a smaller share of deposits as reserves.",
+          "II does not follow: the stated aim is more funds to lend; nothing is said about lending rates, still less an immediate fall.",
+          "Answer: Only I follows."
+        ],
+        "trap": "More funds to lend need not mean cheaper loans at once."
+      },
+      "tags": [
+        "cr:direct-inference",
+        "cr:unstated-expectation"
+      ]
+    },
+    {
+      "key": "sc-152",
+      "subtype": "two-conclusions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** In a survey of 2,000 account holders of a bank, 64 per cent said they had used UPI at least once in the past month, and 50 per cent said they had visited a branch in the same period.\n\n**Conclusions:**\nI. UPI has reduced the number of branch visits by the bank's customers.\nII. At least 280 of the surveyed account holders both used UPI and visited a branch in the past month.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I does not follow: the survey gives no comparison over time, so no cause can be drawn.",
+          "II follows: 64 + 50 = 114 per cent, so at least 14 per cent overlap; 14 per cent of 2,000 = 280.",
+          "Answer: Only II follows."
+        ],
+        "trap": "Two percentages adding to more than 100 force an overlap of at least the excess."
+      },
+      "tags": [
+        "cr:numerical-inference",
+        "cr:correlation-causation"
+      ]
+    },
+    {
+      "key": "sc-153",
+      "subtype": "two-conclusions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** The board of a listed company has said that this quarter it will either declare an interim dividend or announce a share buyback, but not both.\n\n**Conclusions:**\nI. The company will declare an interim dividend this quarter.\nII. The company will announce a share buyback this quarter.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Neither conclusion is certain on its own: the board has not said which it will choose.",
+          "But exactly one of the two must happen, so I and II form a complementary pair.",
+          "Answer: Either I or II follows."
+        ],
+        "trap": "Do not mark \"Neither\" when the statement guarantees that one of the two must happen."
+      },
+      "tags": [
+        "cr:either-or"
+      ]
+    },
+    {
+      "key": "sc-154",
+      "subtype": "two-conclusions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** Every branch of Kaveri Bank that met its deposit target this year also met its loan target. The Hosur branch of Kaveri Bank did not meet its loan target this year.\n\n**Conclusions:**\nI. The Hosur branch did not meet its deposit target this year.\nII. Some branches of Kaveri Bank that met their loan target did not meet their deposit target this year.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "I follows: if Hosur had met its deposit target, it would have met its loan target; it did not, so it missed the deposit target too.",
+          "II does not follow: the statement does not tell us whether any branch met the loan target alone.",
+          "Answer: Only I follows."
+        ],
+        "trap": "\"All A are B\" cannot be reversed into \"some B are not A\"."
+      },
+      "tags": [
+        "cr:syllogistic",
+        "cr:contrapositive"
+      ]
+    },
+    {
+      "key": "sc-155",
+      "subtype": "two-conclusions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** Only those employees who have completed the anti-money-laundering course can be posted to the bank's forex desk. Priya, an officer of the bank, has completed the course.\n\n**Conclusions:**\nI. Priya will be posted to the forex desk.\nII. Everyone posted to the bank's forex desk has completed the anti-money-laundering course.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I does not follow: completing the course is a necessary condition, not a guarantee of a posting.",
+          "II follows: \"only those who completed the course can be posted\" means every person posted has completed it.",
+          "Answer: Only II follows."
+        ],
+        "trap": "\"Only those who…\" states a necessary condition, not a sufficient one."
+      },
+      "tags": [
+        "cr:necessary-sufficient"
+      ]
+    },
+    {
+      "key": "sc-156",
+      "subtype": "two-conclusions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** The number of cheques returned for insufficient funds at a cooperative bank rose by 30 per cent last quarter compared with the previous quarter.\n\n**Conclusions:**\nI. The bank's customers are financially worse off than they were in the previous quarter.\nII. The bank issued more cheque books last quarter than in the previous quarter.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "I does not follow: more returned cheques could also come from more cheques being issued overall; the financial state of all customers is not stated.",
+          "II does not follow: nothing is said about cheque books issued.",
+          "Answer: Neither I nor II follows."
+        ],
+        "trap": "A rise in a count does not tell you its cause."
+      },
+      "tags": [
+        "cr:overgeneralisation",
+        "cr:unsupported-cause"
+      ]
+    },
+    {
+      "key": "sc-157",
+      "subtype": "two-conclusions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** A notice at a bank reads: \"From 1 January, lockers will be allotted only to customers who have signed the revised locker agreement. Existing locker holders who do not sign it by 31 March will have their lockers frozen.\"\n\n**Conclusions:**\nI. A customer who has not signed the revised agreement cannot be allotted a new locker after 1 January.\nII. An existing locker holder whose locker is frozen under this notice on 1 April had not signed the revised agreement by 31 March.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I follows: after 1 January allotment is \"only\" to signers.",
+          "II follows: the notice freezes lockers only of holders who failed to sign by 31 March, so a freeze under this notice means the holder had not signed.",
+          "Answer: Both I and II follow."
+        ],
+        "trap": "II is limited to freezes \"under this notice\", which is what makes it certain."
+      },
+      "tags": [
+        "cr:necessary-sufficient",
+        "cr:direct-inference"
+      ]
+    },
+    {
+      "key": "sc-158",
+      "subtype": "passage-inference",
+      "difficulty": "extreme",
+      "prompt": "In the last two years, the share of digital transactions in the total transactions of a small-town bank has risen from 30 per cent to 55 per cent. Yet the number of customers visiting its branch each day has barely changed, and the bank has not reduced its counter staff.\n\nWhich of the following can be inferred from the passage?",
+      "options": [
+        "Digital transactions have made the bank's counter staff unnecessary.",
+        "The total number of transactions at the bank has fallen over the two years.",
+        "A rise in the digital share of transactions has not, by itself, reduced daily footfall at this branch.",
+        "Customers of the bank prefer visiting the branch to paying digitally.",
+        "The bank will reduce its counter staff next year."
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "C follows: the digital share rose sharply while daily footfall barely changed, so the rise did not by itself cut footfall.",
+          "A contradicts the passage (staff were kept); B, D and E are not stated or implied."
+        ],
+        "trap": "D reads a preference into footfall figures; the passage says nothing about what customers prefer."
+      },
+      "tags": [
+        "cr:passage-inference"
+      ]
+    },
+    {
+      "key": "sc-159",
+      "subtype": "strengthen",
+      "difficulty": "hard",
+      "prompt": "A city's traffic police claim that the e-challan system for traffic fines, introduced in March, has made drivers more careful, because the number of road accidents in the city from April to September was 18 per cent lower than in the same months last year.\n\nWhich of the following, if true, most strengthens the claim?",
+      "options": [
+        "Many drivers complain that e-challans are sometimes issued wrongly.",
+        "Two neighbouring cities without e-challans, with similar weather and traffic growth, saw no fall in accidents over the same months.",
+        "The city also widened several of its accident-prone roads in April.",
+        "The e-challan system cost the city more than expected.",
+        "Most accidents in the city happen at night."
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "B rules out common factors such as weather or traffic: similar cities without e-challans saw no fall, so the system is the likely difference.",
+          "C is an alternative cause and weakens the claim; A, D and E are irrelevant to cause."
+        ],
+        "trap": "C looks related but supplies a rival explanation, so it weakens."
+      },
+      "tags": [
+        "cr:strengthen",
+        "cr:control-group"
+      ]
+    },
+    {
+      "key": "sc-160",
+      "subtype": "weaken",
+      "difficulty": "extreme",
+      "prompt": "A bank's regional head argues that a new customer-service training programme raised customer satisfaction at the Pune branch, since the branch's satisfaction score rose from 6.1 to 7.4 after all its staff completed the training in June.\n\nWhich of the following, if true, most weakens the argument?",
+      "options": [
+        "The staff said they enjoyed the training.",
+        "The training was conducted by an outside agency.",
+        "Satisfaction scores at branches that did not run the training stayed unchanged over the same period.",
+        "The customers surveyed after June were asked the same questions as before.",
+        "In June the branch also doubled its counters and halved waiting times, a change that raised satisfaction by a similar margin at other branches where it was made."
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "E gives a rival cause at the same time that, on its own, produced a similar rise elsewhere, so the training may not explain the rise.",
+          "C and D strengthen the argument; A and B do not touch cause and effect."
+        ],
+        "trap": "C sounds like a weakener but actually supports the training as the cause."
+      },
+      "tags": [
+        "cr:weaken",
+        "cr:alternative-cause"
+      ]
+    },
+    {
+      "key": "sc-161",
+      "subtype": "probable-reason",
+      "difficulty": "hard",
+      "prompt": "Even though interest rates on fixed deposits fell across the country this year, fixed deposits with small finance banks in a district rose sharply.\n\nWhich of the following could be a probable reason for this?",
+      "options": [
+        "Many people in the district withdrew their money from small finance banks.",
+        "Larger banks opened several new branches in the district.",
+        "The average income in the district fell this year.",
+        "Small finance banks in the district kept offering noticeably higher fixed-deposit rates than larger banks, with the same deposit-insurance cover.",
+        "Interest rates fell more at small finance banks than at larger banks."
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "D explains the rise: even in a falling-rate year, savers move to the banks that still pay more, with equal insurance cover.",
+          "A and E point the other way; B and C would not raise deposits at small finance banks."
+        ],
+        "trap": "The question asks for a reason that resolves the paradox, not just a fact about rates."
+      },
+      "tags": [
+        "cr:probable-reason",
+        "cr:paradox"
+      ]
+    },
+    {
+      "key": "sc-162",
+      "subtype": "passage-inference",
+      "difficulty": "extreme",
+      "prompt": "This year the credit committee of Ganga Cooperative Bank approved 40 loans above Rs 10 lakh. Of these, 25 were given to small businesses and 30 were for amounts above Rs 20 lakh.\n\nWhich of the following must be true on the basis of the passage?",
+      "options": [
+        "Exactly 15 of the approved loans were small-business loans above Rs 20 lakh.",
+        "At least 10 of the approved loans were neither small-business loans nor above Rs 20 lakh.",
+        "All the approved loans above Rs 20 lakh went to small businesses.",
+        "At least 15 of the approved loans were small-business loans above Rs 20 lakh.",
+        "Some small-business loans approved this year were for Rs 20 lakh or less."
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "25 + 30 = 55 against 40 loans, so at least 15 loans are in both groups: D must be true.",
+          "A and B give exact or minimum figures that are not fixed (the overlap can be 15 to 25); C is impossible (30 > 25); E fails if all 25 small-business loans were above Rs 20 lakh."
+        ],
+        "trap": "\"At least\" is certain; \"exactly\" is not."
+      },
+      "tags": [
+        "cr:numerical-inference",
+        "cr:must-be-true"
+      ]
+    },
+    {
+      "key": "sc-163",
+      "subtype": "weaken",
+      "difficulty": "hard",
+      "prompt": "A bank manager concludes that the bank's customers do not want its new mobile app, because only 8 per cent of customers downloaded it in its first month.\n\nWhich of the following, if true, most seriously weakens the conclusion?",
+      "options": [
+        "Many customers of other banks use mobile apps regularly.",
+        "Reviewers praised the app's design.",
+        "In its first month the app could be installed only on a phone platform used by about 10 per cent of the bank's customers.",
+        "Customers above 60 years of age rarely download apps.",
+        "Downloads of the app fell further in the second month."
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "C shows that about 80 per cent of those who could install it did so (8 of 10), so low downloads reflect access, not lack of interest.",
+          "E strengthens the conclusion; A, B and D do not bear on what the bank's customers want."
+        ],
+        "trap": "Always ask who could have acted before reading a low percentage as low interest."
+      },
+      "tags": [
+        "cr:weaken",
+        "cr:base-rate"
+      ]
+    },
+    {
+      "key": "sc-164",
+      "subtype": "two-conclusions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** In a class of 40 students, 28 passed English and 25 passed Mathematics. Every student passed at least one of the two subjects.\n\n**Conclusions:**\nI. Exactly 13 students passed both subjects.\nII. Exactly 15 students passed only English.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Both = 28 + 25 − 40 = 13, so I follows.",
+          "Only English = 28 − 13 = 15, so II follows.",
+          "Answer: Both I and II follow."
+        ],
+        "trap": "Since every student passed at least one subject, the overlap is exact, not a minimum."
+      },
+      "tags": [
+        "cr:numerical-inference"
+      ]
+    },
+    {
+      "key": "sc-165",
+      "subtype": "two-conclusions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** A report says that 70 per cent of the farmers who took crop loans from a rural bank last year repaid them in full, compared with 55 per cent of the farmers who took them the year before.\n\n**Conclusions:**\nI. More farmers repaid their crop loans in full last year than the year before.\nII. The bank's crop-loan scheme has become more effective.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "I does not follow: a higher percentage of a possibly smaller number of borrowers need not be a larger number.",
+          "II does not follow: effectiveness is a judgement the report does not make; repayment can rise for many reasons, such as a good harvest.",
+          "Answer: Neither I nor II follows."
+        ],
+        "trap": "Percentages cannot be compared as numbers without the bases."
+      },
+      "tags": [
+        "cr:percent-vs-number",
+        "cr:unsupported-cause"
+      ]
+    },
+    {
+      "key": "sc-166",
+      "subtype": "probable-reason",
+      "difficulty": "hard",
+      "prompt": "Savings deposits at a village post office doubled in the six months after the only bank branch in the village closed.\n\nWhich of the following is the most probable reason for the rise?",
+      "options": [
+        "Villagers who used to save in the bank branch moved their savings to the post office, the nearest place left to save.",
+        "The post office cut its interest rates on savings.",
+        "Villagers stopped saving money during these six months.",
+        "The bank opened a new ATM in the village.",
+        "The post office began closing on weekends."
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "A ties the two events together: the branch closed, so its savers turned to the post office.",
+          "B, C and E would reduce deposits; D does not offer a place to save."
+        ],
+        "trap": "The best reason must explain why the rise came after the closure."
+      },
+      "tags": [
+        "cr:probable-reason"
+      ]
+    },
+    {
+      "key": "sc-167",
+      "subtype": "strengthen",
+      "difficulty": "extreme",
+      "prompt": "Scientists at an agricultural university claim that a new drought-tolerant variety of millet, rather than better rains, explains the 25 per cent higher millet yield in a test district this year.\n\nWhich of the following, if true, most strengthens the claim?",
+      "options": [
+        "Rainfall in the district this year was 20 per cent above normal.",
+        "The new variety costs more to sow than the old one.",
+        "Farmers in the district liked the taste of the new millet.",
+        "Farmers in the same district who sowed the old variety this year got almost the same yield as last year.",
+        "The university has developed many crop varieties before."
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "D holds rain constant: the old variety, under the same rains, did not improve, so the new seed is the likely cause.",
+          "A strengthens the rival (rain) explanation; B, C and E are irrelevant to yield."
+        ],
+        "trap": "Only a comparison under the same rain separates the seed from the weather."
+      },
+      "tags": [
+        "cr:strengthen",
+        "cr:control-group"
+      ]
+    },
+    {
+      "key": "sc-168",
+      "subtype": "two-conclusions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** A bank has announced that it will waive the processing fee on home loans sanctioned between 1 and 31 December for applicants with a credit score of 750 or above.\n\n**Conclusions:**\nI. An applicant with a credit score of 720 whose home loan is sanctioned on 15 December will not get the waiver under this offer.\nII. An applicant with a credit score of 780 who applied in November and whose loan was sanctioned on 2 December will get the waiver.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I follows: 720 is below 750, so the applicant is outside the offer.",
+          "II follows: the offer turns on the sanction date (2 December is within the window), not the application date, and 780 ≥ 750.",
+          "Answer: Both I and II follow."
+        ],
+        "trap": "Read which date the offer uses: sanction, not application."
+      },
+      "tags": [
+        "cr:direct-inference",
+        "cr:condition-check"
+      ]
+    },
+    {
+      "key": "sc-169",
+      "subtype": "weaken",
+      "difficulty": "extreme",
+      "prompt": "A state's tourism department says that its advertising campaign in the metro cities has been a success, because hotel occupancy in the state's hill towns rose from 52 to 68 per cent during the campaign months.\n\nWhich of the following, if true, most weakens the department's claim?",
+      "options": [
+        "The campaign won a national advertising award.",
+        "During those months, a highway closure in a neighbouring hill state diverted most of its tourists to this state's hill towns.",
+        "Most tourists in the hill towns came from the metro cities where the campaign ran.",
+        "Hotel occupancy in the state's plains cities did not change.",
+        "The campaign cost less than last year's campaign."
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "B gives a strong rival cause for the rise in the same months, unrelated to the campaign.",
+          "C strengthens the claim; A, D and E do not explain the rise."
+        ],
+        "trap": "An award is about the advertisement, not its effect on bookings."
+      },
+      "tags": [
+        "cr:weaken",
+        "cr:alternative-cause"
+      ]
+    },
+    {
+      "key": "sc-170",
+      "subtype": "passage-inference",
+      "difficulty": "hard",
+      "prompt": "Gold loans from banks in Kerala grew by 40 per cent this year, while unsecured personal loans grew by only 5 per cent. Bankers say that borrowers prefer gold loans because they are sanctioned within hours and carry lower interest.\n\nWhich of the following can be inferred from the passage?",
+      "options": [
+        "Personal loans in Kerala fell this year.",
+        "Gold prices rose by 40 per cent this year.",
+        "Borrowers in Kerala have stopped taking personal loans.",
+        "Banks earn more from gold loans than from personal loans.",
+        "Bankers believe that speed of sanction and cost are among the things drawing borrowers to gold loans."
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "E restates what the bankers say: quick sanction and lower interest draw borrowers.",
+          "A and C contradict the 5 per cent growth; B and D are not supported."
+        ],
+        "trap": "B confuses growth in loans with growth in gold prices."
+      },
+      "tags": [
+        "cr:passage-inference"
+      ]
+    },
+    {
+      "key": "sc-171",
+      "subtype": "two-conclusions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** Records show that the ATM at Nehru Chowk could not dispense cash all day on Sunday, and that this ATM fails to dispense cash only when it is out of cash or its network link has failed. Its cash cassettes were full throughout Sunday.\n\n**Conclusions:**\nI. The ATM's network link failed on Sunday.\nII. The ATM was out of cash on Sunday.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "The failure has only two possible causes; full cassettes rule out \"out of cash\".",
+          "So the network link must have failed: I follows and II is contradicted.",
+          "Answer: Only I follows."
+        ],
+        "trap": "When one of two causes is ruled out, the case is no longer \"either-or\"."
+      },
+      "tags": [
+        "cr:elimination",
+        "cr:either-or"
+      ]
+    },
+    {
+      "key": "sc-172",
+      "subtype": "two-conclusions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** Most of the employees at a bank's head office travel to work by metro. Most of the employees at the head office live more than 10 km from it.\n\n**Conclusions:**\nI. Some employees who travel to work by metro live more than 10 km from the head office.\nII. Some employees who live within 10 km of the head office do not travel to work by metro.\n\nTaking the statement to be true, decide which of the conclusions logically follows from it.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "\"Most\" means more than half; two groups each larger than half of the same staff must overlap, so I follows.",
+          "The groups in II are each less than half, so they need not overlap: II does not follow.",
+          "Answer: Only I follows."
+        ],
+        "trap": "\"Most + most\" forces an overlap; \"less than half + less than half\" does not."
+      },
+      "tags": [
+        "cr:quantifier-most",
+        "cr:numerical-inference"
+      ]
+    },
+    {
+      "key": "sc-173",
+      "subtype": "probable-reason",
+      "difficulty": "hard",
+      "prompt": "Applications for education loans at public sector banks in a state fell by a third this year, even though more students than ever were admitted to professional colleges in the state.\n\nWhich of the following best explains this?",
+      "options": [
+        "This year the state began paying the full tuition fees of students from families below an income limit, who earlier made up most education-loan applicants.",
+        "More students got admission to professional colleges this year.",
+        "Banks cut interest rates on education loans this year.",
+        "Public sector banks opened more branches in the state.",
+        "Many students in the state want to study abroad."
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "A explains the paradox: the main group of borrowers no longer needs loans, so applications fall even as admissions rise.",
+          "B restates the puzzle; C and D would raise applications; E is irrelevant to loans for state colleges."
+        ],
+        "trap": "A restatement of one half of the puzzle is not an explanation."
+      },
+      "tags": [
+        "cr:probable-reason",
+        "cr:paradox"
+      ]
+    },
+    {
+      "key": "sc-174",
+      "subtype": "passage-inference",
+      "difficulty": "extreme",
+      "prompt": "In a district, all five bank branches that extended their working hours to 7 pm saw a rise in new savings accounts, mostly opened by daily-wage workers. The three branches that kept the old hours saw no such rise.\n\nWhich of the following conclusions is best supported by the passage?",
+      "options": [
+        "Longer working hours will raise deposits at every bank in the country.",
+        "Daily-wage workers do not use digital banking.",
+        "Longer hours probably made it easier for some daily-wage workers in the district to open accounts.",
+        "The three branches that kept the old hours are badly managed.",
+        "All daily-wage workers in the district now have savings accounts."
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "C is a cautious conclusion that fits the contrast between the two groups of branches.",
+          "A and E overgeneralise; B and D are not supported."
+        ],
+        "trap": "The best-supported conclusion is usually the most modest one that fits all the facts."
+      },
+      "tags": [
+        "cr:best-supported",
+        "cr:overgeneralisation"
+      ]
+    },
+    {
+      "key": "sc-175",
+      "subtype": "weaken",
+      "difficulty": "extreme",
+      "prompt": "A finance company argues that its new credit-scoring model spots risky borrowers better than its old model, since loans approved by the new model in its first six months show a default rate of 1.2 per cent, against 3.5 per cent for loans approved by the old model over the previous three years.\n\nWhich of the following, if true, most weakens the argument?",
+      "options": [
+        "The new model was built by a well-known technology firm.",
+        "Most defaults on the company's loans happen only after a loan is more than a year old.",
+        "The new model approves loans faster than the old one.",
+        "Other finance companies use similar models.",
+        "The old model's default rate was among the lowest in the industry."
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "B shows the comparison is unfair: loans under six months old have hardly had time to default, while the old loans have had years.",
+          "A, C, D and E say nothing about whether the comparison is like with like."
+        ],
+        "trap": "Compare like with like: young loans versus seasoned loans."
+      },
+      "tags": [
+        "cr:weaken",
+        "cr:unfair-comparison"
+      ]
     }
   ]
 }

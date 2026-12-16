@@ -3415,6 +3415,493 @@
       "tags": [
         "cr:independent-effects"
       ]
+    },
+    {
+      "key": "ce-151",
+      "subtype": "two-statements",
+      "difficulty": "hard",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. The central bank raised its repo rate by 50 basis points last month.\nII. Several banks have raised their home-loan interest rates this month.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "A higher repo rate raises banks' cost of funds, which they pass on as higher lending rates.",
+          "The timing (last month, then this month) fits I causing II."
+        ],
+        "trap": "The reverse makes no sense: bank loan rates do not set the repo rate."
+      },
+      "tags": [
+        "cr:direct-cause"
+      ]
+    },
+    {
+      "key": "ce-152",
+      "subtype": "two-statements",
+      "difficulty": "hard",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. Onion prices in city markets have doubled this week.\nII. Heavy unseasonal rain damaged the onion crop in the main growing districts last month.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Crop damage cuts supply, and lower supply raises prices.",
+          "II came first and explains I."
+        ],
+        "trap": "The cause need not be listed first; check the timing."
+      },
+      "tags": [
+        "cr:direct-cause",
+        "cr:supply-shock"
+      ]
+    },
+    {
+      "key": "ce-153",
+      "subtype": "two-statements",
+      "difficulty": "extreme",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. Many companies in Bengaluru have asked their employees to work from home this week.\nII. Several low-lying areas of Bengaluru are flooded after three days of very heavy rain.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Flooded roads make travel unsafe, so companies ask staff to work from home.",
+          "The flooding explains the instruction; the reverse is impossible."
+        ],
+        "trap": "Do not look for a hidden common cause when one statement directly explains the other."
+      },
+      "tags": [
+        "cr:direct-cause"
+      ]
+    },
+    {
+      "key": "ce-154",
+      "subtype": "two-statements",
+      "difficulty": "extreme",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. The central government has raised the import duty on gold.\nII. A state government has raised the minimum wage for farm workers.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Neither decision leads to the other.",
+          "Each is a policy step with its own separate reason (trade balance; workers' welfare), so they are effects of independent causes."
+        ],
+        "trap": "Two government decisions are not linked just because both are government decisions."
+      },
+      "tags": [
+        "cr:independent-effects"
+      ]
+    },
+    {
+      "key": "ce-155",
+      "subtype": "two-statements",
+      "difficulty": "extreme",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. Hotel bookings in Goa for the last week of December are almost full.\nII. Airfares to Goa for the last week of December have risen sharply.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Full hotels do not raise airfares, nor do airfares fill hotels.",
+          "Both reflect the same cause: heavy year-end holiday demand for travel to Goa."
+        ],
+        "trap": "Two signs of the same demand are effects of a common cause."
+      },
+      "tags": [
+        "cr:common-cause"
+      ]
+    },
+    {
+      "key": "ce-156",
+      "subtype": "two-statements",
+      "difficulty": "hard",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. A private bank reported a sharp rise in its net profit this quarter.\nII. The bank's bad loans fell sharply this quarter, cutting the money it had to set aside for them.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Lower provisions for bad loans leave more profit.",
+          "So II explains I."
+        ],
+        "trap": "A rise in profit does not reduce bad loans; the reverse direction works."
+      },
+      "tags": [
+        "cr:direct-cause"
+      ]
+    },
+    {
+      "key": "ce-157",
+      "subtype": "two-statements",
+      "difficulty": "extreme",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. Several banks have reported a sharp rise in complaints of fraud in UPI payments.\nII. The central bank has asked banks to add a short cooling period to first-time high-value UPI payments to new payees.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "A cooling period is a safety step that responds to a rise in fraud.",
+          "So I is the cause and II the regulatory response."
+        ],
+        "trap": "A new safeguard is usually the effect of the problem it addresses."
+      },
+      "tags": [
+        "cr:policy-response"
+      ]
+    },
+    {
+      "key": "ce-158",
+      "subtype": "two-statements",
+      "difficulty": "extreme",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. Schools in a hill district have been closed for three days.\nII. Many flights to the hill district's airport have been cancelled over the same three days.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Closing schools does not cancel flights, nor the reverse.",
+          "Both are likely responses to a common cause such as heavy snowfall or a severe storm in the district."
+        ],
+        "trap": "Same place, same days, no direct link: look for a common cause."
+      },
+      "tags": [
+        "cr:common-cause"
+      ]
+    },
+    {
+      "key": "ce-159",
+      "subtype": "two-statements",
+      "difficulty": "extreme",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. A bank has cut the interest rate on its savings accounts.\nII. Sales of two-wheelers in the state rose in the festive season.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "A cut in one bank's savings rate does not explain a state-wide rise in vehicle sales, and the reverse does not hold either.",
+          "Each has its own cause (the bank's funding position; festive demand): effects of independent causes."
+        ],
+        "trap": "Do not force a link between two economic events."
+      },
+      "tags": [
+        "cr:independent-effects"
+      ]
+    },
+    {
+      "key": "ce-160",
+      "subtype": "two-statements",
+      "difficulty": "hard",
+      "prompt": "Below are two statements, I and II. They may be independent causes, effects of independent causes, or effects of a common cause; one may also be the cause of the other. Read both statements and decide how they are related.\n\nI. The state government has declared a drought in 12 districts.\nII. Monsoon rainfall in these 12 districts was 45 per cent below normal.",
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes",
+        "Both the statements I and II are effects of some common cause"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "A severe rain deficit is the reason for declaring a drought.",
+          "II is the cause, I the effect."
+        ],
+        "trap": "The declaration is a response to the deficit."
+      },
+      "tags": [
+        "cr:direct-cause",
+        "cr:policy-response"
+      ]
+    },
+    {
+      "key": "ce-161",
+      "subtype": "probable-cause",
+      "difficulty": "hard",
+      "prompt": "**Effect:** The number of passengers on a city's metro rose by 40 per cent in one month.\n\nWhich of the following could be a probable cause of this effect?",
+      "options": [
+        "The metro raised its fares by 50 per cent.",
+        "A new flyover opened along the metro route, easing road traffic.",
+        "Petrol prices rose sharply and the city began charging high fees for parking in its business district.",
+        "Many offices allowed staff to work from home.",
+        "The metro closed two of its busiest stations for repairs."
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "C makes driving costlier, pushing commuters to the metro.",
+          "A, B, D and E would reduce metro use."
+        ],
+        "trap": "Pick the option that moves the effect in the stated direction."
+      },
+      "tags": [
+        "cr:probable-cause"
+      ]
+    },
+    {
+      "key": "ce-162",
+      "subtype": "probable-cause",
+      "difficulty": "extreme",
+      "prompt": "**Effect:** Balances in a bank's savings accounts fell sharply in a quarter, even though the number of savings accounts rose.\n\nWhich of the following could be a probable cause of this effect?",
+      "options": [
+        "The bank opened many new branches.",
+        "The bank raised the interest rate on its savings accounts.",
+        "More salaried people opened savings accounts with the bank.",
+        "The bank upgraded its ATMs.",
+        "After returns on fixed deposits and mutual funds rose, many customers moved money from their savings accounts into them."
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "E explains why balances fell while accounts rose: money left existing accounts for better returns.",
+          "B and C would raise balances; A and D do not explain a fall."
+        ],
+        "trap": "The cause must explain both halves: fewer funds, more accounts."
+      },
+      "tags": [
+        "cr:probable-cause",
+        "cr:paradox"
+      ]
+    },
+    {
+      "key": "ce-163",
+      "subtype": "probable-cause",
+      "difficulty": "extreme",
+      "prompt": "**Effect:** Hospitals in a district recorded a sharp fall in admissions after road accidents over the last six months.\n\nWhich of the following could be a probable cause of this effect?",
+      "options": [
+        "Six months ago, the district police began strict checks for drunk driving and for helmet and seat-belt use.",
+        "Two new highways opened in the district.",
+        "Vehicle sales in the district doubled.",
+        "The monsoon was unusually heavy.",
+        "Hospitals in the district added more beds."
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "A reduces accidents and their severity, so fewer people need admission.",
+          "B, C and D would raise accidents; E does not reduce accidents."
+        ],
+        "trap": "More capacity does not mean fewer accidents."
+      },
+      "tags": [
+        "cr:probable-cause"
+      ]
+    },
+    {
+      "key": "ce-164",
+      "subtype": "probable-cause",
+      "difficulty": "hard",
+      "prompt": "**Effect:** Wholesale prices of tomatoes fell to Rs 2 a kg at a district market.\n\nWhich of the following could be a probable cause of this effect?",
+      "options": [
+        "Arrivals of tomatoes at the market fell by half.",
+        "Unseasonal hail destroyed much of the crop.",
+        "Demand from sauce factories surged.",
+        "Farmers across the region harvested a record crop at the same time.",
+        "Diesel prices rose."
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "A glut of supply at once pushes wholesale prices down.",
+          "A, B and C would raise prices at the market; E raises costs rather than lowering prices."
+        ],
+        "trap": "Falling prices point to more supply or less demand."
+      },
+      "tags": [
+        "cr:probable-cause",
+        "cr:supply-shock"
+      ]
+    },
+    {
+      "key": "ce-165",
+      "subtype": "probable-cause",
+      "difficulty": "extreme",
+      "prompt": "**Effect:** Applications for a bank's credit cards doubled during the festive month.\n\nWhich of the following could be a probable cause of this effect?",
+      "options": [
+        "The bank raised the annual fee on its cards.",
+        "The central bank tightened the rules for issuing cards.",
+        "The bank shut its online application portal for upgrades.",
+        "Customers used more cash during the festival.",
+        "The bank offered no-cost EMIs and instant discounts on festive purchases made with its cards."
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "E gives customers a strong reason to apply during the festive month.",
+          "A, B and C would reduce applications; D is unrelated."
+        ],
+        "trap": "Offers tied to the season explain a seasonal jump."
+      },
+      "tags": [
+        "cr:probable-cause"
+      ]
+    },
+    {
+      "key": "ce-166",
+      "subtype": "probable-effect",
+      "difficulty": "hard",
+      "prompt": "**Cause:** The central bank has cut its repo rate by 50 basis points.\n\nWhich of the following is most likely to be an effect of this cause?",
+      "options": [
+        "Banks raised the interest rates on their fixed deposits.",
+        "Inflation fell to zero immediately.",
+        "Banks lowered the interest rates on new loans in the following weeks.",
+        "Banks closed many of their branches.",
+        "The rupee became the world's strongest currency."
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Cheaper funds from the central bank let banks lower lending rates.",
+          "A runs the wrong way; B and E are exaggerated; D is unrelated."
+        ],
+        "trap": "Exaggerated effects (\"immediately\", \"strongest\") are rarely right."
+      },
+      "tags": [
+        "cr:probable-effect"
+      ]
+    },
+    {
+      "key": "ce-167",
+      "subtype": "probable-effect",
+      "difficulty": "extreme",
+      "prompt": "**Cause:** A state banned the sale of single-use plastic carry bags from 1 July.\n\nWhich of the following is most likely to be an effect of this cause?",
+      "options": [
+        "Demand for cloth and paper bags in the state rose in July.",
+        "Vegetable prices in the state fell.",
+        "Plastic manufacturing stopped across India.",
+        "People in the state stopped shopping.",
+        "Sales of plastic carry bags in the state rose."
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Shoppers still need bags, so demand shifts to the substitutes.",
+          "C and D are extreme; E is the opposite; B is unrelated."
+        ],
+        "trap": "Bans shift demand to substitutes."
+      },
+      "tags": [
+        "cr:probable-effect",
+        "cr:substitution"
+      ]
+    },
+    {
+      "key": "ce-168",
+      "subtype": "probable-effect",
+      "difficulty": "extreme",
+      "prompt": "**Cause:** The government sharply raised the customs duty on imported smartphones.\n\nWhich of the following is most likely to be an effect of this cause?",
+      "options": [
+        "Smartphone exports from India fell to zero.",
+        "Imports of smartphones rose sharply.",
+        "Mobile data charges fell.",
+        "Prices of imported smartphone models in India went up.",
+        "Indians stopped buying smartphones."
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "A higher duty raises the landed cost, which sellers pass on as higher prices.",
+          "B is the opposite; A and E are extreme; C is unrelated."
+        ],
+        "trap": "Duty affects imports, not exports."
+      },
+      "tags": [
+        "cr:probable-effect"
+      ]
+    },
+    {
+      "key": "ce-169",
+      "subtype": "probable-effect",
+      "difficulty": "hard",
+      "prompt": "**Cause:** A bank introduced a charge of Rs 25 for every cash deposit at its counters beyond four a month.\n\nWhich of the following is most likely to be an effect of this cause?",
+      "options": [
+        "Queues at the bank's counters grew longer.",
+        "Cash deposits at the counters rose.",
+        "Interest rates on deposits fell.",
+        "The bank's ATMs ran out of cash.",
+        "More customers began using cash deposit machines and digital transfers."
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "A fee at the counter pushes customers to free alternatives.",
+          "A and B are the opposite; C and D are unrelated."
+        ],
+        "trap": "People avoid the charged option."
+      },
+      "tags": [
+        "cr:probable-effect",
+        "cr:substitution"
+      ]
+    },
+    {
+      "key": "ce-170",
+      "subtype": "probable-effect",
+      "difficulty": "extreme",
+      "prompt": "**Cause:** Heavy rains destroyed much of the coffee crop in Karnataka's main coffee-growing districts.\n\nWhich of the following is most likely to be an effect of this cause?",
+      "options": [
+        "Coffee exports from India doubled.",
+        "Tea prices fell.",
+        "Wholesale prices of coffee beans in the region rose.",
+        "Coffee growers' output rose.",
+        "Coffee prices fell sharply."
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Lower supply pushes up wholesale prices.",
+          "A and D contradict the crop loss; E is the opposite; B is unrelated."
+        ],
+        "trap": "Supply falls, price rises."
+      },
+      "tags": [
+        "cr:probable-effect",
+        "cr:supply-shock"
+      ]
     }
   ]
 }

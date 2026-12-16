@@ -74,7 +74,7 @@ export default function Mocks() {
       <Divided>
         {(['ibps-clerk', 'sbi-clerk'] as ExamId[]).flatMap((ex) => [
           <ListRow key={`${ex}-fresh`} to={`/start?c=${encodeConfig(mainsMockConfig(ex, 'fresh', settings.strictMocks))}`} title={`${EXAM_LABEL[ex]} mains · fresh`} detail="A new mains paper every time" />,
-          ...Array.from({ length: 10 }, (_, i) => i + 1).map((n) => {
+          ...Array.from({ length: 15 }, (_, i) => i + 1).map((n) => {
             const cfg = mainsMockConfig(ex, n, settings.strictMocks);
             const b = best.get(cfg.title);
             return <ListRow key={`${ex}-${n}`} to={`/start?c=${encodeConfig(cfg)}`} title={cfg.title} detail={b ? `best ${b.score} / ${b.max}` : `${cfg.sections.reduce((s, x) => s + x.count, 0)} questions · ${cfg.sections.reduce((s, x) => s + x.seconds, 0) / 60} minutes`} />;
@@ -84,8 +84,8 @@ export default function Mocks() {
 
       <SectionHeading>Sectional mocks</SectionHeading>
       <Divided>
-        {(['english', 'quant', 'reasoning'] as Subject[]).map((s) => (
-          <ListRow key={s} to={`/start?c=${encodeConfig(sectionalConfig(s, exam, settings.mockPreset, settings.strictMocks))}`} title={SUBJECT_TITLE[s]} detail={`${s === 'english' ? 30 : 35} questions · 20 minutes`} />
+        {(['english', 'quant', 'reasoning', 'awareness'] as Subject[]).map((s) => (
+          <ListRow key={s} to={`/start?c=${encodeConfig(sectionalConfig(s, exam, settings.mockPreset, settings.strictMocks))}`} title={SUBJECT_TITLE[s]} detail={`${s === 'english' ? 30 : s === 'awareness' ? 40 : 35} questions · 20 minutes`} />
         ))}
       </Divided>
       <p className="mt-4 text-[13px] text-ink-2">

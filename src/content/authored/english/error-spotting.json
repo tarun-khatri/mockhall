@@ -5421,6 +5421,1107 @@
         "pattern:no-error",
         "format:incorrect-sentence"
       ]
+    },
+    {
+      "key": "es-201",
+      "subtype": "correct-sentences",
+      "difficulty": "hard",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) No sooner had the bell rung than the students rushed out.\n(ii) Scarcely had she reached the station than the train left.\n(iii) Hardly had the meeting begun when the power went off.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'No sooner … than' is correct.",
+          "(ii) Incorrect: 'Scarcely' pairs with 'when', not 'than': '…reached the station when the train left'.",
+          "(iii) Correct: 'Hardly … when' is correct.",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "rule": "No sooner … than; hardly / scarcely … when",
+        "trap": "All three look alike; only the partner word ('than' / 'when') decides."
+      },
+      "tags": [
+        "grammar:conjunction",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-202",
+      "subtype": "correct-sentences",
+      "difficulty": "hard",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) Each of the applicants were interviewed.\n(ii) Neither the manager nor the clerks was present.\n(iii) The committee has submitted its report.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "None is correct"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "(i) Incorrect: 'Each' is singular: 'Each of the applicants was interviewed'.",
+          "(ii) Incorrect: With 'neither … nor', the verb agrees with the nearer subject ('clerks'): 'were present'.",
+          "(iii) Correct: The committee acts as one body: 'has … its' is consistent.",
+          "So the answer is 'Only (iii)'."
+        ],
+        "rule": "Each takes a singular verb; with neither … nor the verb agrees with the nearer subject",
+        "trap": "'Neither … nor' does not always take a singular verb; look at the nearer subject."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-203",
+      "subtype": "correct-sentences",
+      "difficulty": "hard",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) A number of complaints have been received.\n(ii) Many a student has failed this paper.\n(iii) The number of complaints have risen this year.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'A number of' means 'many' and takes a plural verb.",
+          "(ii) Correct: 'Many a' + singular noun takes a singular verb.",
+          "(iii) Incorrect: 'The number of' is singular: 'The number of complaints has risen'.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "rule": "A number of = plural; the number of = singular; many a = singular",
+        "trap": "'The number' and 'a number' look alike but take different verbs."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-204",
+      "subtype": "correct-sentences",
+      "difficulty": "hard",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) He has been working here since five years.\n(ii) I have seen that film yesterday.\n(iii) She is knowing the answer.",
+      "options": [
+        "Only (i)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "None is correct"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Incorrect: A period of time takes 'for': 'for five years'.",
+          "(ii) Incorrect: A finished past time ('yesterday') needs the simple past: 'I saw that film yesterday'.",
+          "(iii) Incorrect: 'Know' is a stative verb and is not used in the continuous: 'She knows the answer'.",
+          "So the answer is 'None is correct'."
+        ],
+        "rule": "Since + point of time, for + period; no present perfect with a finished time; no continuous with stative verbs",
+        "trap": "Each sentence sounds familiar from spoken English, but all three break a tense rule."
+      },
+      "tags": [
+        "grammar:tense",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-205",
+      "subtype": "correct-sentences",
+      "difficulty": "hard",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) She gave me some useful advice.\n(ii) The police have arrested the suspect.\n(iii) The furniture in the office is new.",
+      "options": [
+        "Only (i)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "All are correct"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'Advice' is uncountable: 'some advice', not 'an advice'.",
+          "(ii) Correct: 'Police' is always plural: 'have arrested'.",
+          "(iii) Correct: 'Furniture' is uncountable and takes a singular verb.",
+          "So the answer is 'All are correct'."
+        ],
+        "rule": "Uncountable nouns (furniture, advice) are singular; 'police' is plural",
+        "trap": "Learners expect at least one trap, but all three follow the rules."
+      },
+      "tags": [
+        "grammar:noun",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-206",
+      "subtype": "correct-sentences",
+      "difficulty": "hard",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) I prefer tea to coffee.\n(ii) He is senior than me in service.\n(iii) This model is superior to that one.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'Prefer X to Y' is correct.",
+          "(ii) Incorrect: 'Senior' takes 'to': 'senior to me'.",
+          "(iii) Correct: 'Superior to' is correct.",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "rule": "Latin comparatives (senior, junior, superior, inferior, prior) take 'to', not 'than'",
+        "trap": "'Senior than' sounds natural because most comparatives take 'than'."
+      },
+      "tags": [
+        "grammar:preposition",
+        "grammar:comparison",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-207",
+      "subtype": "correct-sentences",
+      "difficulty": "hard",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) We discussed about the budget at length.\n(ii) The house comprises five rooms.\n(iii) Please return back the files by Monday.",
+      "options": [
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "All are correct"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "(i) Incorrect: 'Discuss' takes a direct object: 'We discussed the budget'.",
+          "(ii) Correct: 'Comprise' takes a direct object; 'comprises five rooms' is correct.",
+          "(iii) Incorrect: 'Return' already means 'give back': 'return the files'.",
+          "So the answer is 'Only (ii)'."
+        ],
+        "rule": "Discuss, comprise and return take no extra preposition or adverb",
+        "trap": "'Comprises of' would be wrong, but the sentence avoids it, so (ii) is correct."
+      },
+      "tags": [
+        "grammar:preposition",
+        "usage:redundancy",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-208",
+      "subtype": "correct-sentences",
+      "difficulty": "hard",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) In spite of the rain, the match continued.\n(ii) Though it rained, the match continued.\n(iii) Despite of the rain, the match continued.",
+      "options": [
+        "Only (i)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "All are correct",
+        "None is correct"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'In spite of' is correct.",
+          "(ii) Correct: 'Though' + clause is correct.",
+          "(iii) Incorrect: 'Despite' takes no 'of': 'Despite the rain' or 'In spite of the rain'.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "rule": "Despite = in spite of; never 'despite of'",
+        "trap": "(i) and (ii) look almost identical; only 'despite of' is wrong."
+      },
+      "tags": [
+        "grammar:preposition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-209",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) Had he left earlier, he would have caught the bus.\n(ii) Were I in your place, I would accept the offer.\n(iii) If I would have known, I would have come.",
+      "options": [
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "All are correct"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "(i) Correct: Inverted third conditional: 'Had he left' = 'If he had left'.",
+          "(ii) Correct: Inverted second conditional: 'Were I' = 'If I were'.",
+          "(iii) Incorrect: No 'would' in the if-clause: 'If I had known, I would have come'.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "rule": "No 'would' in the if-clause; inversion with were / had replaces 'if'",
+        "trap": "(ii) copies the 'would have' of the main clause into the if-clause."
+      },
+      "tags": [
+        "grammar:conditional",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-210",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) It is high time we left for the airport.\n(ii) I would rather you went home now.\n(iii) It is time the government takes action on pollution.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'It is high time' + past tense is correct.",
+          "(ii) Correct: 'Would rather' + subject + past tense is correct for present wishes about others.",
+          "(iii) Incorrect: 'It is time' + subject takes the past tense: 'the government took action'.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "rule": "It is (high) time / would rather + subject + past tense",
+        "trap": "'Takes' sounds natural because the meaning is present, but the pattern needs the past form."
+      },
+      "tags": [
+        "grammar:subjunctive",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-211",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) She is the only one of the clerks who knows Tamil.\n(ii) Ramesh, along with his friends, were seen at the mall.\n(iii) He is one of those officers who always arrives on time.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "All are correct"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "(i) Correct: With 'the only one of', 'who' refers to 'one': 'knows' is correct.",
+          "(ii) Incorrect: 'Along with' does not make the subject plural: 'Ramesh … was seen'.",
+          "(iii) Incorrect: 'Who' refers to 'officers' (plural): 'who always arrive on time'.",
+          "So the answer is 'Only (i)'."
+        ],
+        "rule": "One of those who + plural verb; the only one of … who + singular verb",
+        "trap": "(i) and (ii) look alike; 'the only one' is what makes (ii) singular."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-212",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) Unless you do not apply, you will not get the job.\n(ii) She walked carefully lest she should slip.\n(iii) Work hard lest you would fail.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "(i) Incorrect: 'Unless' already means 'if not': 'Unless you apply, you will not get the job'.",
+          "(ii) Correct: 'Lest' + 'should' + base verb is correct.",
+          "(iii) Incorrect: 'Lest' takes 'should' (or the base verb), not 'would': 'lest you (should) fail'.",
+          "So the answer is 'Only (ii)'."
+        ],
+        "rule": "Lest … should; unless is never followed by 'not'",
+        "trap": "(iii) seems doubly emphatic, but 'unless … not' cancels itself."
+      },
+      "tags": [
+        "grammar:conjunction",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-213",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) The manager insisted that he submit the report by noon.\n(ii) The manager suggested him to submit the report.\n(iii) She is looking forward to meet you.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'Insist that' + subject + base verb (subjunctive) is correct.",
+          "(ii) Incorrect: 'Suggest' does not take object + infinitive: 'suggested that he submit the report'.",
+          "(iii) Incorrect: 'Look forward to' takes the -ing form: 'looking forward to meeting you'.",
+          "So the answer is 'Only (i)'."
+        ],
+        "rule": "Suggest / insist that + subject + base verb; look forward to + -ing",
+        "trap": "'Submit' without -s in (i) looks wrong but is the subjunctive."
+      },
+      "tags": [
+        "grammar:verb-pattern",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-214",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) Not only does he speak French, but he also speaks German.\n(ii) He speaks not only French but also German.\n(iii) Not only he speaks French but also German.",
+      "options": [
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "(i) Correct: Inversion after 'Not only' and a full clause after 'but … also' are correct.",
+          "(ii) Correct: 'Not only French but also German' is parallel (noun + noun).",
+          "(iii) Incorrect: 'Not only' at the start needs inversion: 'Not only does he speak French…'; and the parts are not parallel.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "rule": "Not only at the start of a clause needs inversion; the two parts must be parallel",
+        "trap": "(i) has the right words in the wrong order."
+      },
+      "tags": [
+        "grammar:parallelism",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-215",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) Mathematics is my favourite subject.\n(ii) The poor are often denied access to credit.\n(iii) The cattle is grazing in the field.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "None is correct"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "(i) Correct: Subjects ending in -ics take a singular verb.",
+          "(ii) Correct: 'The poor' (= poor people) is plural.",
+          "(iii) Incorrect: 'Cattle' is always plural: 'The cattle are grazing'.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "rule": "The + adjective (the poor) and cattle are plural; mathematics is singular",
+        "trap": "'Cattle' has no -s but is plural; 'mathematics' has an -s but is singular."
+      },
+      "tags": [
+        "grammar:noun",
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-216",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) Between you and I, the deal is off.\n(ii) It was she who called the bank.\n(iii) The secret is between you and me.",
+      "options": [
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Incorrect: A preposition takes the object form: 'between you and me'.",
+          "(ii) Correct: After 'it was', the subject form 'she' is correct in formal English, and 'she' is the subject of 'called'.",
+          "(iii) Correct: 'Between you and me' is correct.",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "rule": "Prepositions take object pronouns (me, him, her)",
+        "trap": "'You and I' sounds polite, which is why (i) is tempting."
+      },
+      "tags": [
+        "grammar:pronoun",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-217",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) It being a holiday, the bank was closed.\n(ii) Walking along the road, a bus hit him.\n(iii) Being a holiday, the bank was closed.",
+      "options": [
+        "Only (i)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "None is correct"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "(i) Correct: The absolute phrase has its own subject ('it'), so it is correct.",
+          "(ii) Incorrect: Dangling participle: the bus was not walking. Use 'While he was walking along the road, a bus hit him'.",
+          "(iii) Incorrect: Dangling participle: the bank was not 'being a holiday'. Use 'It being a holiday…'.",
+          "So the answer is 'Only (i)'."
+        ],
+        "rule": "An opening participle must refer to the subject of the main clause",
+        "trap": "(i) and (ii) differ by one word: 'It' gives the phrase its own subject."
+      },
+      "tags": [
+        "grammar:modifier",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-218",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) Every man and woman in the village was vaccinated.\n(ii) Each of the three branches has its own manager.\n(iii) Either of the two roads lead to the station.",
+      "options": [
+        "Only (i)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "None is correct"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'Every X and Y' takes a singular verb.",
+          "(ii) Correct: 'Each' is singular: 'has its own'.",
+          "(iii) Incorrect: 'Either' is singular: 'Either of the two roads leads'.",
+          "So the answer is 'Both (i) and (ii)'."
+        ],
+        "rule": "Each, either, every take singular verbs",
+        "trap": "In (iii), 'man and woman' looks like a plural subject, but 'every' keeps it singular."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-219",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) The more you practise, the better you become.\n(ii) The more he earns, more he spends.\n(iii) She is more better at maths than her brother.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)",
+        "None is correct"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'The more …, the better …' is correct (and 'practise' is the British verb).",
+          "(ii) Incorrect: Both halves need 'the': 'The more he earns, the more he spends'.",
+          "(iii) Incorrect: Double comparative: 'She is better at maths'.",
+          "So the answer is 'Only (i)'."
+        ],
+        "rule": "The + comparative …, the + comparative; no double comparatives",
+        "trap": "(ii) drops the second 'the', which is easy to miss."
+      },
+      "tags": [
+        "grammar:comparison",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-220",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) Seldom I have seen such dedication.\n(ii) Never before had the town witnessed such a flood.\n(iii) Scarcely had the train left when it began to rain.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (iii)",
+        "Both (ii) and (iii)"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Incorrect: A negative adverb at the start needs inversion: 'Seldom have I seen…'.",
+          "(ii) Correct: 'Never before had …' is correctly inverted.",
+          "(iii) Correct: 'Scarcely had … when' is correct.",
+          "So the answer is 'Both (ii) and (iii)'."
+        ],
+        "rule": "Negative adverbs (seldom, never, hardly, scarcely) at the start need auxiliary + subject",
+        "trap": "(ii) keeps normal order after 'Seldom', which is wrong."
+      },
+      "tags": [
+        "grammar:inversion",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-221",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) The jury were divided in their opinions.\n(ii) He as well as his colleagues is to blame.\n(iii) Bread and butter is his usual breakfast.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "All are correct"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Correct: When members act separately ('divided in their opinions'), a collective noun takes a plural verb.",
+          "(ii) Correct: 'As well as' does not change the subject: 'He … is'.",
+          "(iii) Correct: 'Bread and butter' is one dish: singular verb.",
+          "So the answer is 'All are correct'."
+        ],
+        "rule": "As well as does not add to the subject; one idea joined by 'and' is singular; collective nouns are plural when members act separately",
+        "trap": "Each sentence looks like an agreement error, but all three are correct."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-222",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) By the time we reached the ground, the crowd had dispersed.\n(ii) I will call you after I will reach home.\n(iii) If it rains tomorrow, the match will be postponed.",
+      "options": [
+        "Only (i)",
+        "Only (ii)",
+        "Only (iii)",
+        "Both (i) and (ii)",
+        "Both (i) and (iii)"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Correct: Past perfect for the earlier of two past events is correct.",
+          "(ii) Incorrect: A time clause takes the present for the future: 'after I reach home'.",
+          "(iii) Correct: First conditional: present in the if-clause, 'will' in the main clause.",
+          "So the answer is 'Both (i) and (iii)'."
+        ],
+        "rule": "No 'will' in time clauses (after, when, before) or if-clauses for future meaning",
+        "trap": "'Will' in both halves of (ii) seems consistent but is wrong."
+      },
+      "tags": [
+        "grammar:tense",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-223",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) He is the elder of the two brothers.\n(ii) That was the most unkindest remark of all.\n(iii) She is elder than her cousin.",
+      "options": [
+        "Only (i)",
+        "Both (i) and (ii)",
+        "Both (ii) and (iii)",
+        "All are correct",
+        "None is correct"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "(i) Correct: 'The elder of the two' (family members) is correct.",
+          "(ii) Incorrect: Double superlative: 'the unkindest' or 'the most unkind'.",
+          "(iii) Incorrect: 'Elder' is not used with 'than': 'older than her cousin'.",
+          "So the answer is 'Only (i)'."
+        ],
+        "rule": "Elder / eldest are used only before a noun or as 'the elder', never with 'than'",
+        "trap": "'Elder' is correct in (ii), so learners wrongly accept it in (i) too."
+      },
+      "tags": [
+        "grammar:comparison",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-224",
+      "subtype": "correct-sentences",
+      "difficulty": "extreme",
+      "prompt": "Which of the following sentences is/are grammatically correct?\n\n(i) She has been to Delhi last month.\n(ii) The scissors is on the table.\n(iii) He gave me an information about the job.",
+      "options": [
+        "Only (i)",
+        "Only (iii)",
+        "Both (ii) and (iii)",
+        "All are correct",
+        "None is correct"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "(i) Incorrect: A finished time ('last month') needs the simple past: 'She went to Delhi last month'.",
+          "(ii) Incorrect: 'Scissors' is plural: 'The scissors are on the table'.",
+          "(iii) Incorrect: 'Information' is uncountable: 'some information'.",
+          "So the answer is 'None is correct'."
+        ],
+        "rule": "Pair nouns are plural; uncountable nouns take no 'a/an'; no present perfect with a finished time",
+        "trap": "Each error is small, so it is easy to pass one as correct."
+      },
+      "tags": [
+        "grammar:noun",
+        "grammar:tense",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-225",
+      "subtype": "error-parts",
+      "difficulty": "hard",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Neither the director nor / (B) his assistants was / (C) aware of the changes / (D) made to the schedule.",
+      "options": [
+        "Both B and C",
+        "Both C and D",
+        "Only B",
+        "Only C",
+        "No error"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Part B ('his assistants was') is wrong. With 'neither … nor' the verb agrees with the nearer subject 'assistants': 'were'.",
+          "So the error(s): Only B."
+        ],
+        "rule": "Neither … nor: verb agrees with the nearer subject",
+        "trap": "'Neither' suggests a singular verb, but the nearer subject is plural."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-226",
+      "subtype": "error-parts",
+      "difficulty": "hard",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Each of the volunteers / (B) have been given / (C) a badge and / (D) a set of instruction.",
+      "options": [
+        "Only B",
+        "Only D",
+        "Both A and B",
+        "Both B and D",
+        "No error"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Part B ('have been given') is wrong. 'Each' is singular: 'has been given'.",
+          "Part D ('a set of instruction.') is wrong. 'A set of' needs a plural noun: 'a set of instructions'.",
+          "So the error(s): Both B and D."
+        ],
+        "rule": "Each + singular verb; a set of + plural noun",
+        "trap": "Finding the first error tempts you to stop; check every part."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "grammar:noun",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-227",
+      "subtype": "error-parts",
+      "difficulty": "hard",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Hardly had the guests arrived / (B) than the lights / (C) goes off / (D) across the hall.",
+      "options": [
+        "Only B",
+        "Both B and C",
+        "Only C",
+        "Only A",
+        "No error"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Part B ('than the lights') is wrong. 'Hardly' pairs with 'when': 'when the lights'.",
+          "Part C ('goes off') is wrong. The narrative is in the past: 'went off'.",
+          "So the error(s): Both B and C."
+        ],
+        "rule": "Hardly … when; keep tenses consistent",
+        "trap": "B is the famous error; C is easy to miss."
+      },
+      "tags": [
+        "grammar:conjunction",
+        "grammar:tense",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-228",
+      "subtype": "error-parts",
+      "difficulty": "hard",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) The informations provided / (B) by the applicant / (C) was found to be / (D) incomplete.",
+      "options": [
+        "Both A and B",
+        "Both A and D",
+        "Only A",
+        "Both C and D",
+        "No error"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Part A ('The informations provided') is wrong. 'Information' is uncountable and has no plural: 'The information provided'.",
+          "So the error(s): Only A."
+        ],
+        "rule": "Information is uncountable",
+        "trap": "'Was' (C) looks wrong after a plural, but it agrees with the corrected 'information'."
+      },
+      "tags": [
+        "grammar:noun",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-229",
+      "subtype": "error-parts",
+      "difficulty": "hard",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Despite of / (B) repeated reminders, / (C) the borrower failed / (D) to repay the loan.",
+      "options": [
+        "Both A and B",
+        "Both A and C",
+        "Both B and D",
+        "Only A",
+        "No error"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Part A ('Despite of') is wrong. 'Despite' takes no 'of'.",
+          "So the error(s): Only A."
+        ],
+        "rule": "Despite = in spite of",
+        "trap": "The rest of the sentence is correct, which makes A easy to read past."
+      },
+      "tags": [
+        "grammar:preposition",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-230",
+      "subtype": "error-parts",
+      "difficulty": "hard",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) The CEO along with / (B) the directors / (C) are expected to attend / (D) the annual meeting.",
+      "options": [
+        "Both C and D",
+        "Only C",
+        "Both A and B",
+        "Both B and C",
+        "No error"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Part C ('are expected to attend') is wrong. 'Along with' does not change the subject 'The CEO': 'is expected'.",
+          "So the error(s): Only C."
+        ],
+        "rule": "Along with / as well as / together with do not make the subject plural",
+        "trap": "'Directors are' sounds right because the plural noun is right next to the verb."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-231",
+      "subtype": "error-parts",
+      "difficulty": "hard",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) He is one of the best / (B) officer that / (C) has ever served / (D) in this branch.",
+      "options": [
+        "Only B",
+        "Only C",
+        "Both B and C",
+        "Only D",
+        "No error"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Part B ('officer that') is wrong. 'One of the best' needs a plural noun: 'officers'.",
+          "Part C ('has ever served') is wrong. 'That' refers to 'officers' (plural): 'have ever served'.",
+          "So the error(s): Both B and C."
+        ],
+        "rule": "One of the + plural noun; the relative clause agrees with the plural noun",
+        "trap": "Fixing B and stopping leaves the verb in C wrong."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "grammar:noun",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-232",
+      "subtype": "error-parts",
+      "difficulty": "hard",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) The train had left / (B) by the time / (C) we reached / (D) the station.",
+      "options": [
+        "Only C",
+        "Both A and C",
+        "Both B and D",
+        "Only B",
+        "No error"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "All four parts are correct.",
+          "So the answer is 'No error'."
+        ],
+        "rule": "Past perfect for the earlier action, simple past for the later one",
+        "trap": "'Had left' and 'reached' are correctly sequenced; there is no error."
+      },
+      "tags": [
+        "grammar:tense",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-233",
+      "subtype": "error-parts",
+      "difficulty": "extreme",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Seldom we come across / (B) a candidate who / (C) is as diligent as / (D) she is.",
+      "options": [
+        "Both A and B",
+        "Only B",
+        "Both B and C",
+        "Only A",
+        "No error"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Part A ('Seldom we come across') is wrong. A negative adverb at the start needs inversion: 'Seldom do we come across'.",
+          "So the error(s): Only A."
+        ],
+        "rule": "Negative adverbs at the start need inversion",
+        "trap": "The comparison 'as diligent as she is' is correct, which draws attention away from A."
+      },
+      "tags": [
+        "grammar:inversion",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-234",
+      "subtype": "error-parts",
+      "difficulty": "extreme",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) No sooner did / (B) the auditors arrive / (C) when the manager / (D) left the office.",
+      "options": [
+        "Both C and D",
+        "Only C",
+        "Only A",
+        "Only D",
+        "No error"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Part C ('when the manager') is wrong. 'No sooner' pairs with 'than': 'than the manager'.",
+          "So the error(s): Only C."
+        ],
+        "rule": "No sooner … than",
+        "trap": "'No sooner did' (A) is an acceptable inversion; the error is the partner word."
+      },
+      "tags": [
+        "grammar:conjunction",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-235",
+      "subtype": "error-parts",
+      "difficulty": "extreme",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Scarcely had the bank / (B) announced the merger / (C) when its shares / (D) surges by ten per cent.",
+      "options": [
+        "Both A and D",
+        "Both C and D",
+        "Only D",
+        "Only C",
+        "No error"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Part D ('surges by ten per cent.') is wrong. The events are past: 'surged by ten per cent'.",
+          "So the error(s): Only D."
+        ],
+        "rule": "Keep tenses consistent in a past narrative",
+        "trap": "Learners check 'scarcely … when' (correct here) and miss the tense in D."
+      },
+      "tags": [
+        "grammar:tense",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-236",
+      "subtype": "error-parts",
+      "difficulty": "extreme",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) It is high time / (B) the authorities take / (C) steps to / (D) curb pollution.",
+      "options": [
+        "Both B and C",
+        "Both B and D",
+        "Both A and B",
+        "Only B",
+        "No error"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Part B ('the authorities take') is wrong. 'It is high time' + subject takes the past tense: 'the authorities took'.",
+          "So the error(s): Only B."
+        ],
+        "rule": "It is (high) time + subject + past tense",
+        "trap": "The meaning is present, so the present 'take' sounds natural."
+      },
+      "tags": [
+        "grammar:subjunctive",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-237",
+      "subtype": "error-parts",
+      "difficulty": "extreme",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Lest the files / (B) should be misplaced, / (C) the clerk kept them / (D) in the locker.",
+      "options": [
+        "Both B and C",
+        "Only A",
+        "Only D",
+        "Both A and D",
+        "No error"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "All four parts are correct.",
+          "So the answer is 'No error'."
+        ],
+        "rule": "Lest + should + base verb",
+        "trap": "'Lest … should' looks old-fashioned but is correct."
+      },
+      "tags": [
+        "grammar:conjunction",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-238",
+      "subtype": "error-parts",
+      "difficulty": "extreme",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Being a rainy day, / (B) the office was / (C) less crowded / (D) than usually.",
+      "options": [
+        "Both A and D",
+        "Only A",
+        "Only D",
+        "Both C and D",
+        "No error"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Part A ('Being a rainy day,') is wrong. Dangling participle: the office was not 'being a rainy day'. Use 'It being a rainy day'.",
+          "Part D ('than usually.') is wrong. After 'than', use the adjective form: 'than usual'.",
+          "So the error(s): Both A and D."
+        ],
+        "rule": "An opening participle needs the right subject; 'than usual' is the fixed form",
+        "trap": "A is the harder error; D is easy to read past."
+      },
+      "tags": [
+        "grammar:modifier",
+        "grammar:comparison",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-239",
+      "subtype": "error-parts",
+      "difficulty": "extreme",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) Many a farmer / (B) have lost / (C) his crops to / (D) the unseasonal rain.",
+      "options": [
+        "Both B and C",
+        "Only B",
+        "Both A and C",
+        "Both B and D",
+        "No error"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Part B ('have lost') is wrong. 'Many a' + singular noun takes a singular verb: 'has lost'.",
+          "So the error(s): Only B."
+        ],
+        "rule": "Many a + singular noun + singular verb",
+        "trap": "'Many' suggests a plural verb, but 'many a farmer' is singular, as 'his' in C confirms."
+      },
+      "tags": [
+        "grammar:subject-verb-agreement",
+        "level:mains"
+      ]
+    },
+    {
+      "key": "es-240",
+      "subtype": "error-parts",
+      "difficulty": "extreme",
+      "prompt": "The sentence below is divided into four parts labelled (A), (B), (C) and (D). The sentence may contain more than one error. Which part(s) contain an error? If there is no error, choose 'No error'.\n\n(A) She prefers / (B) working alone / (C) than working / (D) in a team.",
+      "options": [
+        "Both C and D",
+        "Both A and B",
+        "Only C",
+        "Both B and C",
+        "No error"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Part C ('than working') is wrong. 'Prefer' takes 'to': 'prefers working alone to working in a team'.",
+          "So the error(s): Only C."
+        ],
+        "rule": "Prefer X to Y",
+        "trap": "'Than' comes naturally after a comparison, but 'prefer' needs 'to'."
+      },
+      "tags": [
+        "grammar:preposition",
+        "grammar:comparison",
+        "level:mains"
+      ]
     }
   ]
 }

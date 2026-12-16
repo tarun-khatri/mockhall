@@ -1,0 +1,274 @@
+# Static + Banking/Financial Awareness Fact Bank (IBPS/SBI Clerk Mains, Dec 2026)
+Compiled 2026-12-16. Volatile lines carry date + source. "CHECK:" = not live-verified / uncertain; do NOT use in questions until re-verified.
+
+## 1. Banking history & structure
+- RBI set up 1 April 1935 under RBI Act 1934 (Hilton Young Commission recommendation); HQ initially Kolkata, shifted to Mumbai 1937.
+- RBI nationalised 1 January 1949; first Governor Sir Osborne Smith; first Indian Governor C.D. Deshmukh.
+- RBI Governor: Sanjay Malhotra, heads the 6-member MPC — as of 2026-12-04 — https://testbook.com/news/rbi-repo-rate-2026-27-highlights/
+- MPC: 6 members (3 RBI incl. Governor, 3 external appointed by Centre); Governor has casting vote; decisions by majority; meets at least 4 times a year (RBI Act s.45ZB, inserted 2016).
+- Inflation target: CPI 4% +/- 2% (band 2-6%).
+- RBI accounting year is April-March (changed from July-June from 2020-21).
+- Imperial Bank of India (1921) became State Bank of India on 1 July 1955 (All India Rural Credit Survey Committee / A.D. Gorwala).
+- First nationalisation: 14 banks on 19 July 1969 (deposits > Rs 50 crore).
+- Second nationalisation: 6 banks on 15 April 1980 (deposits > Rs 200 crore).
+- New Bank of India merged with Punjab National Bank in 1993 (only merger of two nationalised banks before 2017).
+- Oudh Commercial Bank (1881): first bank of limited liability managed by Indians; Punjab National Bank (1894, Lahore): first bank purely managed by Indians.
+- Bank of Hindustan (1770) was the first bank in India; General Bank of India (1786).
+- SBI associate banks (SB Bikaner & Jaipur, Mysore, Travancore, Patiala, Hyderabad) and Bharatiya Mahila Bank merged into SBI on 1 April 2017.
+- Bank of Baroda + Vijaya Bank + Dena Bank merged w.e.f. 1 April 2019.
+- 1 April 2020 mega-merger: Oriental Bank of Commerce + United Bank of India -> PNB; Syndicate Bank -> Canara Bank; Andhra Bank + Corporation Bank -> Union Bank of India; Allahabad Bank -> Indian Bank.
+- Result: 12 public sector banks since 2020 (SBI, PNB, BoB, Canara, Union, BoI, Indian Bank, Central Bank, Indian Overseas Bank, UCO, Bank of Maharashtra, Punjab & Sind Bank).
+- IDBI Bank recategorised as private sector bank by RBI (Jan 2019) after LIC acquired majority. CHECK: status of IDBI Bank strategic sale as of Dec 2026.
+- Lakshmi Vilas Bank amalgamated with DBS Bank India (Nov 2020); Yes Bank reconstruction scheme led by SBI (March 2020).
+- Regional Rural Banks established 2 October 1975 (Narasimham Working Group); RRB Act 1976; first RRB: Prathama Bank, Moradabad (UP).
+- RRB ownership: Centre 50%, Sponsor bank 35%, State govt 15%.
+- RRBs reduced from 196 to 28 under 'One State-One RRB'; 4th phase amalgamation of 26 RRBs effective 1 May 2025 — as of 2025 — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146512
+- Number of RRBs in India: 28 — as of 2026 — https://en.wikipedia.org/wiki/Regional_Rural_Bank
+- Small Finance Banks and Payments Banks: Nachiket Mor Committee (2013); RBI guidelines Nov 2014.
+- Payments banks: min. paid-up capital Rs 100 crore; deposit cap Rs 2 lakh per customer (raised from Rs 1 lakh in 2021); cannot lend or issue credit cards; at least 75% of demand deposits in SLR securities.
+- Small Finance Banks: min. paid-up capital Rs 200 crore (on-tap licences); PSL 75% of ANBC; 50% of loan portfolio in loans up to Rs 25 lakh.
+- AU Small Finance Bank was first SFB to start operations (2017). CHECK: AU SFB universal bank transition status.
+- Airtel Payments Bank was first payments bank to start operations (2017). Paytm Payments Bank barred from fresh deposits from March 2024.
+- India Post Payments Bank launched 1 September 2018, 100% Government owned (Department of Posts).
+- Lead Bank Scheme introduced 1969 (Gadgil Study Group / Nariman Committee).
+- Cooperative banks: dual control (RBI + State RCS); Banking Regulation (Amendment) Act 2020 widened RBI supervision.
+- NABARD set up 12 July 1982 (CRAFICARD / Sivaraman Committee).
+- SIDBI established 2 April 1990; HQ Lucknow.
+- EXIM Bank started 1 January 1982; HQ Mumbai.
+- National Housing Bank set up 9 July 1988; HQ New Delhi; wholly owned by GoI since 2019.
+- Banking Laws (Amendment) Act 2025: up to 4 nominees per account; 'substantial interest' threshold raised Rs 5 lakh -> Rs 2 crore. CHECK: effective dates.
+
+## 2. Monetary policy & banking terms
+- Policy repo rate: 6.00% (raised 50 bps on 4 Dec 2026 from 5.50%) — as of 2026-12-04 — https://m.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116
+- Standing Deposit Facility (SDF) rate: 5.75% — as of 2026-12-04 — https://m.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116
+- MSF rate and Bank Rate: 6.25% — as of 2026-12-04 — https://m.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116
+- MPC stance: "calibrated tightening" (changed Oct 2026, retained Dec 2026) — as of 2026-12-04 — https://testbook.com/news/rbi-repo-rate-2026-27-highlights/
+- October 2026 policy raised repo by 25 bps to 5.50% — as of 2026-12 — https://testbook.com/news/rbi-repo-rate-2026-27-highlights/ CHECK: confirm pre-October level.
+- CPI inflation cited for Dec 2026 hike: 6.09% (above upper tolerance band) — as of 2026-12 — https://testbook.com/news/rbi-repo-rate-2026-27-highlights/ CHECK.
+- Fixed reverse repo rate: 3.35% (unchanged since 2020) — as of 2026-12 — https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html
+- CRR: 3% of NDTL — as of 2026 — https://www.legal500.com/intelligence/india/finance-and-banking/mastering-the-vault-rbi's-cash-reserve-ratio-and-statutory-liquidity-ratio-compliance-guide-for-cfos CHECK: one Dec 2026 source printed "CRR 0%" (likely error); verify on rbi.org.in.
+- SLR: 18% of NDTL — as of 2026-12 — https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html
+- LAF corridor: SDF = repo - 25 bps (floor); MSF = repo + 25 bps (ceiling); width 50 bps.
+- SDF introduced April 2022, replacing fixed reverse repo as corridor floor; collateral-free absorption (RBI Act s.17(2B), 2018 amendment).
+- MSF introduced May 2011; overnight borrowing by dipping into SLR holdings.
+- Bank Rate (RBI Act s.49): rate for rediscounting bills; aligned to MSF; basis for penal rates.
+- CRR mandated under RBI Act s.42; SLR under Banking Regulation Act s.24 (ceiling 40%).
+- RBI pays no interest on CRR balances.
+- LAF introduced June 2000 (Narasimham Committee II recommendation).
+- OMO: outright purchase/sale of G-secs by RBI to adjust durable liquidity.
+- Quantitative tools: CRR, SLR, repo, OMO, MSF, bank rate; qualitative: margin requirements, moral suasion, selective credit control, direct action.
+- NPA: loan where interest/principal overdue > 90 days.
+- Substandard: NPA <= 12 months; Doubtful: substandard for 12 months; Loss: identified as uncollectible but not written off.
+- SMA-0: 1-30 days overdue; SMA-1: 31-60 days; SMA-2: 61-90 days.
+- Agricultural loans: NPA if overdue 2 crop seasons (short-duration) or 1 crop season (long-duration).
+- SARFAESI Act 2002; IBC 2016; DRTs under RDDBFI Act 1993.
+- Basel Committee on Banking Supervision is housed at BIS, Basel (Switzerland); BIS founded 1930.
+- Basel III in India: minimum CRAR 9% (global 8%) + capital conservation buffer 2.5% = 11.5%; minimum CET1 5.5%.
+- Basel III liquidity: LCR and NSFR >= 100%; leverage ratio 4% for D-SIBs, 3.5% for other banks.
+- D-SIBs: SBI, ICICI Bank, HDFC Bank. CHECK: latest RBI list.
+- Revised PCA framework (effective 1 Jan 2022): triggers are capital (CRAR/CET1), asset quality (net NPA) and leverage; profitability dropped. Not applicable to payments banks, SFBs, RRBs.
+- CASA = Current Account + Savings Account deposits (low-cost funds).
+- NEFT available 24x7x365 since 16 December 2019; half-hourly batch settlement; no minimum/maximum limit.
+- RTGS: minimum Rs 2 lakh, no upper limit; 24x7 since 14 December 2020.
+- IMPS launched 2010 by NPCI; per-transaction limit Rs 5 lakh.
+- UPI launched 11 April 2016 by NPCI; UPI 123PAY for feature phones; UPI Lite for small-value offline-like payments.
+- NPCI incorporated Dec 2008, HQ Mumbai; runs RuPay, UPI, IMPS, NACH, AePS, NETC FASTag, BBPS.
+- NACH: bulk/repetitive payments (salary, dividends, DBT via APBS).
+- Cheque Truncation System: electronic image replaces physical cheque; Positive Pay for cheques >= Rs 50,000 (banks may make mandatory >= Rs 5 lakh).
+- Cheque validity: 3 months from date of issue.
+- KYC OVDs: passport, driving licence, proof of Aadhaar possession, voter ID, NREGA job card, NPR letter.
+- Periodic KYC updation: every 2 years (high risk), 8 years (medium), 10 years (low).
+- DICGC insures principal + interest up to Rs 5 lakh per depositor per bank (raised from Rs 1 lakh w.e.f. 4 Feb 2020) — as of 2026-12 — https://www.dicgc.org.in/guide-to-deposit-insurance CHECK: proposal to raise to Rs 7.5 lakh reported, not confirmed.
+- DICGC risk-based premium framework effective 1 April 2026 — as of 2026 — https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62183
+- DICGC: wholly owned RBI subsidiary, formed 1978 (DIC 1962 + CGCI 1971), HQ Mumbai; DICGC (Amendment) Act 2021: interim payout within 90 days.
+- Not insured by DICGC: deposits of foreign governments, Central/State governments, inter-bank deposits.
+- PSL target (domestic SCBs & foreign banks with 20+ branches): 40% of ANBC or CEOBE, whichever higher.
+- PSL sub-targets: agriculture 18% (small & marginal farmers 10%), micro enterprises 7.5%, weaker sections 12%.
+- RRBs and SFBs PSL target: 75% of ANBC.
+- PSL categories: agriculture, MSME, export credit, education, housing, social infrastructure, renewable energy, others.
+- RBI Integrated Ombudsman Scheme launched 12 Nov 2021 ('One Nation One Ombudsman').
+- MCLR from 1 April 2016; external benchmark lending rate mandatory for new floating retail/MSME loans from 1 Oct 2019; base rate from July 2010.
+- Repo: RBI lends against G-secs; reverse repo: RBI absorbs liquidity.
+- WPI compiled by Office of Economic Adviser, DPIIT; CPI by NSO (MoSPI). CHECK: new base years (CPI 2024, GDP 2022-23) introduced in 2026.
+- RBI issues notes under RBI Act s.22; Rs 1 note and coins issued by Government of India.
+- Minimum Reserve System (since 1957): Rs 200 crore, of which Rs 115 crore gold.
+- e-Rupee (CBDC): wholesale pilot 1 Nov 2022, retail pilot 1 Dec 2022.
+- SWIFT HQ: La Hulpe, Belgium; India's SFMS developed by IDRBT (Hyderabad).
+- Payment and Settlement Systems Act 2007 makes RBI regulator of payment systems.
+- Credit Information Companies: TransUnion CIBIL, Equifax, Experian, CRIF High Mark (CICRA 2005).
+- Fugitive Economic Offenders Act 2018; PMLA 2002.
+- NBFC Scale-Based Regulation: Base, Middle, Upper, Top layers (effective Oct 2022).
+- Nidhi companies regulated by MCA; chit funds by State governments.
+
+## 3. Regulators & institutions: functions, HQ, heads
+- RBI HQ Mumbai; Governor Sanjay Malhotra — as of 2026-12-04 — https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html
+- SEBI: set up 1988, statutory 1992; HQ Mumbai; Chairman Tuhin Kanta Pandey — as of 2026-12-09 — https://legal.economictimes.indiatimes.com/news/regulators/sebi-working-to-strengthen-regulatory-framework-for-reits-and-invits-chairman-pandey/136329590
+- IRDAI: IRDA Act 1999; HQ Hyderabad; Chairman Ajay Seth — as of 2026 — https://en.wikipedia.org/wiki/Ajay_Seth CHECK: confirm still in office.
+- PFRDA: set up 2003, statutory under PFRDA Act 2013; HQ New Delhi; Chairperson Sivasubramanian Ramann — as of 2026 — https://www.pfrda.org.in/w/shri-sivasubramanian-ramann-assumes-charge-as-the-chairperson-pfrda
+- PFRDA regulates NPS and Atal Pension Yojana; Unified Pension Scheme for central govt employees effective 1 April 2025.
+- NABARD: HQ Mumbai; Chairman Shaji K.V. — as of 2026 — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341392&lang=2&reg=48
+- NABARD: apex agri/rural development bank; refinances RRBs & cooperatives; manages RIDF; supervises RRBs and cooperative banks.
+- SIDBI: HQ Lucknow; CMD Manoj Mittal (since July 2024) — as of 2026 — https://www.sidbi.in/en/cmd CHECK: confirm still in office.
+- SIDBI: principal DFI for MSMEs; MUDRA is its subsidiary; co-founded CGTMSE.
+- EXIM Bank: HQ Mumbai; finances India's foreign trade. CHECK: current MD not verified.
+- NHB: HQ New Delhi; supervises HFCs (regulation moved to RBI in 2019). CHECK: current MD.
+- IFSCA: est. 2020; HQ GIFT City, Gandhinagar.
+- IBBI: est. 1 Oct 2016; HQ New Delhi.
+- Competition Commission of India: Act 2002, HQ New Delhi.
+- NPCI HQ Mumbai; promoted by RBI and Indian Banks' Association.
+- Indian Banks' Association: est. 1946, HQ Mumbai.
+- FSIB replaced Banks Board Bureau (2022); recommends heads of PSBs and FIs.
+- CGTMSE: set up 2000 by GoI and SIDBI.
+- MUDRA Ltd: set up 8 April 2015 as SIDBI subsidiary.
+- LIC: est. 1 Sept 1956, HQ Mumbai. GIC Re HQ Mumbai.
+- FSDC chaired by Union Finance Minister (set up 2010).
+- Union Finance Minister: Nirmala Sitharaman — as of 2026-02-01 — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455
+- SBI HQ Mumbai. CHECK: current SBI Chairman (C.S. Setty from Aug 2024).
+- PSB HQs: PNB New Delhi; Bank of Baroda Vadodara; Canara Bank Bengaluru; Union Bank Mumbai; Bank of India Mumbai; Indian Bank Chennai; Central Bank of India Mumbai; Indian Overseas Bank Chennai; UCO Bank Kolkata; Bank of Maharashtra Pune; Punjab & Sind Bank New Delhi.
+- Private bank HQs: HDFC Bank Mumbai; ICICI Bank Mumbai (regd. Vadodara); Axis Bank Mumbai; Kotak Mahindra Mumbai; IndusInd Mumbai (regd. Pune); Yes Bank Mumbai; Federal Bank Aluva; South Indian Bank Thrissur; Karur Vysya Bank Karur; City Union Bank Kumbakonam; Karnataka Bank Mangaluru; Bandhan Bank Kolkata; IDFC FIRST Mumbai; RBL Mumbai; J&K Bank Srinagar; DCB Mumbai; CSB Bank Thrissur; Tamilnad Mercantile Bank Thoothukudi.
+- HDFC Ltd merged into HDFC Bank on 1 July 2023.
+- ADB HQ Manila; AIIB HQ Beijing; New Development Bank HQ Shanghai; World Bank & IMF HQ Washington DC.
+
+## 4. Indian economy: Budget, GST, NITI Aayog, Finance Commission
+- Union Budget 2026-27 presented 1 Feb 2026 by Nirmala Sitharaman — as of 2026-02-01 — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455
+- Fiscal deficit target BE 2026-27: 4.3% of GDP (RE 2025-26: 4.4%) — as of 2026-02 — https://prsindia.org/budgets/parliament/union-budget-2026-27-analysis
+- Revenue deficit target 2026-27: 1.5% of GDP — as of 2026-02 — https://prsindia.org/budgets/parliament/union-budget-2026-27-analysis
+- Public capex BE 2026-27: Rs 12.2 lakh crore (~3.1% of GDP) — as of 2026-02 — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455
+- Rs 10,000 crore SME Growth Fund announced — as of 2026-02 — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455
+- New Income-tax Act 2025 effective 1 April 2026 (replaces IT Act 1961) — as of 2026-02 — https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455
+- MAT rate cut from 15% to 14% — as of 2026-02 — https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/services/tax/union-budget-2026/ey-union-budget-2026-27-highlights.pdf
+- Centre's net tax receipts BE 2026-27: Rs 28.7 lakh crore — as of 2026-02 — https://x.com/PIB_India/status/2017874707924848785
+- Nominal GDP growth for FY27 assumed at 10% — as of 2026-02 — https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/services/tax/union-budget-2026/ey-union-budget-2026-27-highlights.pdf
+- Budget 2025-26: zero tax up to Rs 12 lakh income under new regime (Rs 12.75 lakh for salaried with standard deduction).
+- FRBM Act 2003; fiscal anchor shifted to debt-to-GDP (target ~50% +/- 1% by 2030-31).
+- 16th Finance Commission: Chairman Arvind Panagariya; award period 2026-31.
+- 16th FC: states' share in divisible pool retained at 41% — as of 2026 — https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31
+- 16th FC shares: UP highest 17.62%, Bihar 9.95%, Goa lowest 0.37% — as of 2026 — https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31
+- 16th FC: centrally sponsored scheme cost sharing 90:10 for NE & Himalayan states, 75:25 for others — as of 2026 — https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31
+- Finance Commission: Article 280, every 5 years.
+- 15th FC (N.K. Singh): 41% (2021-26); 14th FC (Y.V. Reddy): 42% (2015-20).
+- GST launched 1 July 2017 (101st Amendment Act 2016); Article 279A: GST Council.
+- GST Council chaired by Union FM; decisions by 3/4 weighted vote (Centre 1/3, States 2/3).
+- GST 2.0 (from 22 Sept 2025): slabs 5% and 18%, plus 40% for sin/luxury; 12% and 28% removed.
+- GSTN is IT backbone; GSTAT is the appellate tribunal.
+- NITI Aayog replaced Planning Commission (est. 15 March 1950) on 1 January 2015; PM is Chairperson. CHECK: current Vice-Chairman and CEO.
+- DIPAM handles disinvestment.
+- Fiscal deficit = total expenditure - (revenue receipts + non-debt capital receipts); primary deficit = fiscal deficit - interest payments.
+
+## 5. Government financial schemes
+- PMJDY launched 28 Aug 2014: zero-balance BSBD account; RuPay accident cover Rs 2 lakh (accounts opened after 28 Aug 2018); overdraft up to Rs 10,000.
+- PMSBY (launched 9 May 2015, Kolkata): accident cover; age 18-70; Rs 2 lakh death/total disability, Rs 1 lakh partial; premium Rs 20/year.
+- PMJJBY: life cover Rs 2 lakh; age 18-50 (cover till 55); premium Rs 436/year.
+- Atal Pension Yojana (from 1 June 2015): age 18-40; Rs 1,000-5,000 monthly pension at 60; PFRDA; income-tax payers excluded from 1 Oct 2022.
+- PM Mudra Yojana (8 April 2015): Shishu up to Rs 50,000; Kishore Rs 50,000-5 lakh; Tarun Rs 5-10 lakh; Tarun Plus Rs 10-20 lakh (Budget 2024-25).
+- Stand-Up India (5 April 2016): Rs 10 lakh-1 crore for SC/ST & women for greenfield units; at least one SC/ST and one woman borrower per bank branch. CHECK: extension beyond 2025.
+- PM SVANidhi (1 June 2020): micro-credit for street vendors; restructured and extended to March 2030. CHECK: revised tranche amounts (Rs 15,000/25,000/50,000).
+- PMKSY (2015): "Har Khet Ko Pani", "Per Drop More Crop".
+- PM-KISAN (Feb 2019): Rs 6,000/year in three Rs 2,000 instalments.
+- PMFBY (2016): farmer premium 2% kharif, 1.5% rabi, 5% commercial/horticulture.
+- Kisan Credit Card (1998, R.V. Gupta Committee); MISS limit raised to Rs 5 lakh (Budget 2025-26).
+- Sukanya Samriddhi Yojana (22 Jan 2015): girl below 10; Rs 250-1.5 lakh/year. CHECK: current rate.
+- PM Vishwakarma (17 Sept 2023): Rs 1 lakh + Rs 2 lakh collateral-free loans at 5%, 18 trades.
+- Ayushman Bharat PM-JAY (23 Sept 2018): Rs 5 lakh/family/year; extended to all aged 70+ (Oct 2024).
+- PMGKAY free foodgrains extended 5 years from 1 Jan 2024.
+- CGFMU guarantees MUDRA loans.
+- PPF: 15-year tenure, max Rs 1.5 lakh/year; SCSS max deposit Rs 30 lakh.
+- NPS Vatsalya (Sept 2024) for minors.
+- JAM trinity (Jan Dhan-Aadhaar-Mobile) underpins DBT.
+- RBI Financial Inclusion Index (0-100, published annually); RBI Digital Payments Index (base March 2018 = 100).
+
+## 6. Static GK
+### Chief Ministers / Governors (volatile)
+- West Bengal CM: Suvendu Adhikari (BJP, sworn in 9 May 2026; first BJP CM of WB) — as of 2026-12 — https://www.etvbharat.com/en/bharat/yearender-2026-how-old-bastions-fell-and-new-players-rose-as-states-voted-enn26120601479
+- Tamil Nadu CM: C. Joseph Vijay (TVK, sworn in 10 May 2026) — as of 2026-05 — https://currentaffairspulse.com/important-current-affairs/assembly-elections-2026
+- Kerala CM: V.D. Satheesan (INC, sworn in 18 May 2026) — as of 2026-05 — https://www.thehindu.com/elections/
+- Assam CM: Himanta Biswa Sarma (second term, 12 May 2026) — as of 2026-05 — https://www.thehindu.com/elections/
+- Puducherry CM: N. Rangasamy (fifth term, 13 May 2026) — as of 2026-05 — https://currentaffairspulse.com/important-current-affairs/assembly-elections-2026
+- West Bengal Governor: R.N. Ravi — as of 2026-05 — https://currentaffairspulse.com/important-current-affairs/assembly-elections-2026
+- Kerala Governor: Rajendra Arlekar — as of 2026-05 — https://www.thehindu.com/elections/
+- Assam Governor: Lakshman Prasad Acharya — as of 2026-05 — https://currentaffairspulse.com/important-current-affairs/assembly-elections-2026
+- Puducherry Lt Governor: K. Kailashnathan — as of 2026-05 — https://currentaffairspulse.com/important-current-affairs/assembly-elections-2026
+- CHECK: all other CMs/Governors not live-verified for Dec 2026 — verify before use.
+### National parks
+- Jim Corbett NP (Uttarakhand): first NP, 1936 (Hailey NP); Project Tiger launched 1973.
+- Kaziranga NP (Assam): one-horned rhino; UNESCO WHS 1985.
+- Gir NP (Gujarat): only wild home of Asiatic lion.
+- Sundarbans NP (WB): Bengal tiger, mangroves; UNESCO WHS.
+- Keoladeo NP (Bharatpur, Rajasthan): birds; UNESCO WHS.
+- Ranthambore & Sariska (Rajasthan): tiger reserves.
+- Kanha NP (MP): hard-ground barasingha; Bandhavgarh (MP); Pench (MP/Maharashtra).
+- Periyar (Kerala); Silent Valley NP (Kerala); Eravikulam NP (Kerala): Nilgiri tahr.
+- Bandipur & Nagarhole (Karnataka); Dachigam NP (J&K): Hangul.
+- Hemis NP (Ladakh): snow leopard; largest NP in India.
+- Keibul Lamjao NP (Manipur): only floating NP, on Loktak Lake; Sangai deer.
+- Great Himalayan NP (HP) and Nanda Devi & Valley of Flowers (Uttarakhand): UNESCO WHS.
+- Kuno NP (MP): cheetah reintroduction from Namibia, Sept 2022.
+- Manas NP (Assam): UNESCO WHS; Simlipal (Odisha); Bhitarkanika (Odisha): saltwater crocodiles; Dudhwa (UP); Tadoba (Maharashtra).
+- Namdapha NP (Arunachal); Desert NP (Rajasthan): Great Indian Bustard.
+### Dams
+- Bhakra Nangal: Sutlej (HP/Punjab), Gobind Sagar reservoir.
+- Tehri Dam: Bhagirathi (Uttarakhand), tallest dam in India.
+- Sardar Sarovar: Narmada (Gujarat); Indira Sagar: Narmada (MP).
+- Hirakud: Mahanadi (Odisha), among longest earthen dams.
+- Nagarjuna Sagar & Srisailam: Krishna; Almatti: Krishna (Karnataka).
+- Mettur: Kaveri (TN); Krishna Raja Sagar: Kaveri (Karnataka).
+- Idukki: Periyar (Kerala), arch dam; Mullaperiyar: Periyar.
+- Rihand: Rihand river (UP), Govind Ballabh Pant Sagar.
+- Koyna: Koyna (Maharashtra); Ukai: Tapi (Gujarat); Tungabhadra Dam: Tungabhadra (Karnataka).
+- Farakka Barrage: Ganga (WB); Salal & Baglihar: Chenab (J&K); Ranjit Sagar: Ravi; Pong: Beas (HP).
+- Damodar Valley Corporation (1948): Maithon, Panchet, Tilaiya, Konar dams.
+### Dances
+- Folk: Bihu (Assam); Garba, Dandiya (Gujarat); Bhangra, Giddha (Punjab); Ghoomar, Kalbelia (Rajasthan); Lavani (Maharashtra); Yakshagana, Dollu Kunitha (Karnataka); Theyyam, Padayani (Kerala); Chhau (Jharkhand/Odisha/WB); Karma (Chhattisgarh/Jharkhand); Nati (Himachal); Rouf (J&K); Cheraw (Mizoram); Hojagiri (Tripura); Dalkhai (Odisha); Raut Nacha (Chhattisgarh); Nongkrem (Meghalaya); Chang Lo (Nagaland); Garadi (Puducherry).
+- Classical (8, Sangeet Natak Akademi): Bharatanatyam (TN), Kathak (North India), Kathakali & Mohiniyattam (Kerala), Kuchipudi (AP), Odissi (Odisha), Manipuri (Manipur), Sattriya (Assam, recognised 2000).
+### Festivals
+- Bihu (Assam), Onam (Kerala), Pongal (TN), Hornbill (Nagaland, 1-10 Dec), Losar (Ladakh/Sikkim/Arunachal), Chapchar Kut (Mizoram), Hemis (Ladakh), Wangala (Meghalaya), Nuakhai (Odisha), Chhath (Bihar), Lohri (Punjab), Ugadi (Karnataka/AP/Telangana), Gudi Padwa (Maharashtra), Bathukamma (Telangana), Sangai (Manipur), Kharchi Puja (Tripura), Hareli (Chhattisgarh), Sarhul (Jharkhand), Thrissur Pooram (Kerala), Rath Yatra (Puri), Ambubachi Mela (Kamakhya, Assam), Pushkar Fair (Rajasthan).
+### International organisations HQ
+- UN New York (24 Oct 1945); UNICEF & UNDP New York; UNESCO Paris; OECD Paris; IEA Paris; WHO, ILO, WTO (1 Jan 1995), WMO, ITU, ICRC Geneva; FAO, IFAD, WFP Rome; UNEP & UN-Habitat Nairobi; IAEA, UNIDO, OPEC Vienna; ICJ The Hague; Interpol Lyon; ICC (cricket) Dubai; FIFA Zurich; IOC Lausanne; WWF Gland; Amnesty London; IMO & Commonwealth London; UPU Bern; SAARC Kathmandu; ASEAN Jakarta; BIMSTEC Dhaka; SCO Beijing; NATO & EU Brussels; African Union Addis Ababa; APEC Singapore; International Solar Alliance Gurugram.
+- CHECK: heads of IMF, World Bank, WTO, WHO, UN (new UNSG term from 1 Jan 2027) — verify before use.
+### Currencies
+- USA dollar; UK pound sterling; Japan yen; China renminbi/yuan; Russia rouble; Bangladesh taka; Bhutan ngultrum; Nepal Nepalese rupee; Maldives rufiyaa; Myanmar kyat; Afghanistan afghani; Thailand baht; Indonesia rupiah; Malaysia ringgit; Vietnam dong; Philippines peso; South Korea won; UAE dirham; Saudi Arabia riyal; Iran rial; Israel new shekel; Turkey lira; Brazil real; Mexico peso; South Africa rand; Nigeria naira; Kenya shilling; Egypt pound; Switzerland franc; Sweden krona; Norway/Denmark krone; Poland zloty; Ukraine hryvnia; Kuwait dinar; Mongolia tugrik; Cambodia riel; Laos kip.
+### Important days
+- 15 Jan Army Day; 26 Jan Republic Day; 30 Jan Martyrs' Day; 28 Feb National Science Day; 8 Mar Women's Day; 15 Mar World Consumer Rights Day; 22 Mar World Water Day; 1 Apr RBI Foundation Day; 7 Apr World Health Day; 22 Apr Earth Day; 5 Jun World Environment Day; 21 Jun International Yoga Day; 1 Jul National Doctors' Day, CA Day, SBI Foundation Day; 11 Jul World Population Day; 12 Jul NABARD Foundation Day; 29 Aug National Sports Day; 5 Sep Teachers' Day; 8 Sep International Literacy Day; 14 Sep Hindi Diwas; 2 Oct Gandhi Jayanti / International Day of Non-Violence; 8 Oct Air Force Day; 16 Oct World Food Day; 31 Oct National Unity Day; 14 Nov Children's Day; 26 Nov Constitution Day; 1 Dec World AIDS Day; 4 Dec Navy Day; 7 Dec Armed Forces Flag Day; 10 Dec Human Rights Day; 22 Dec National Mathematics Day; 23 Dec Kisan Diwas; 24 Dec National Consumer Day; 25 Dec Good Governance Day.
+### Constitution
+- Fundamental Rights Arts 12-35: Art 14 equality; Art 17 untouchability abolished; Art 19 six freedoms; Art 21 life & liberty; Art 21A education (86th Amendment, 2002); Art 32 constitutional remedies.
+- DPSP Arts 36-51: Art 40 village panchayats; Art 44 UCC; Art 48A environment.
+- Art 51A Fundamental Duties (42nd Amendment 1976, Swaran Singh Committee); 11 duties now.
+- Art 52 President; Art 63 Vice-President; Art 72 pardoning power; Art 76 Attorney General; Art 110 Money Bill; Art 112 Annual Financial Statement; Art 123 President's ordinance; Art 124 Supreme Court; Art 148 CAG; Art 153 Governor; Art 213 Governor's ordinance; Art 214 High Courts.
+- Art 243 Panchayats (73rd Amendment); Art 243P Municipalities (74th); Art 265 no tax without authority of law; Art 266 Consolidated Fund; Art 267 Contingency Fund; Art 279A GST Council; Art 280 Finance Commission; Art 300A right to property (44th Amendment).
+- Art 312 All India Services; Art 315 Public Service Commissions; Art 324 Election Commission; Art 326 adult suffrage; Art 352 National Emergency; Art 356 President's Rule; Art 360 Financial Emergency (never imposed); Art 368 amendment procedure; Art 370 abrogated Aug 2019.
+- Constitution adopted 26 Nov 1949, effective 26 Jan 1950; Drafting Committee chair B.R. Ambedkar; Constituent Assembly president Rajendra Prasad.
+- 106th Amendment (2023): one-third women's reservation in Lok Sabha & assemblies; 8th Schedule: 22 languages.
+### First in India
+- First woman PM Indira Gandhi; first woman President Pratibha Patil; first woman CM Sucheta Kriplani (UP); first woman Governor Sarojini Naidu (UP); first woman SBI Chairperson Arundhati Bhattacharya; first woman SEBI chief Madhabi Puri Buch; first woman RBI Deputy Governor K.J. Udeshi.
+- First Indian Nobel laureate Rabindranath Tagore (1913); first Indian in space Rakesh Sharma (1984); first Indian on ISS Shubhanshu Shukla (Axiom-4, 2025).
+- First ATM in India: HSBC, Mumbai, 1987. First Indian bank branch abroad: Bank of India, London, 1946.
+- First individual Olympic gold: Abhinav Bindra (2008).
+### Misc
+- Largest state by area Rajasthan; smallest Goa; most populous UP; longest NH: NH-44.
+- Capitals: AP Amaravati; Arunachal Itanagar; Assam Dispur; Chhattisgarh Raipur; Jharkhand Ranchi; Meghalaya Shillong; Mizoram Aizawl; Nagaland Kohima; Sikkim Gangtok; Tripura Agartala; Manipur Imphal; Uttarakhand Dehradun (summer: Gairsain); Ladakh Leh; J&K Srinagar/Jammu; Telangana Hyderabad; Goa Panaji.
+
+## 7. Computer awareness (SBI)
+- Father of computer: Charles Babbage; Ada Lovelace first programmer.
+- ENIAC (1946) first general-purpose electronic computer; PARAM 8000 (C-DAC, 1991) first Indian supercomputer.
+- Generations: vacuum tubes; transistors; ICs; microprocessors; AI.
+- 1 nibble = 4 bits; 1 byte = 8 bits; 1 KB = 1024 bytes.
+- RAM volatile; ROM non-volatile; cache faster than RAM; registers fastest.
+- CPU = ALU + CU + registers; clock speed in Hz.
+- BIOS in ROM/flash; POST runs at boot; cold boot vs warm boot.
+- Shortcuts: Ctrl+C/V/X copy/paste/cut; Ctrl+Z undo; Ctrl+Y redo; Ctrl+A select all; Ctrl+P print; Ctrl+S save; Ctrl+F find; Ctrl+H replace (Word); F7 spell check (Word); F5 slide show (PowerPoint); F2 edit cell (Excel); Alt+F4 close window.
+- Excel formulas start with "="; $A$1 is an absolute reference.
+- Ports: HTTP 80, HTTPS 443, FTP 20/21, SMTP 25, POP3 110, IMAP 143, DNS 53, Telnet 23, SSH 22.
+- IPv4 32-bit; IPv6 128-bit; MAC address 48-bit.
+- OSI 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, Application.
+- Router: network layer; switch: data link layer; hub: physical layer.
+- Malware: virus (needs host), worm (self-replicating), trojan (disguised), ransomware, spyware; phishing (email), vishing (voice), smishing (SMS).
+- Firewall filters traffic; encryption converts plaintext to ciphertext.
+- Compiler translates whole program; interpreter line by line; assembler converts assembly to machine code.
+- HTML is a markup language; FORTRAN early high-level language.
+- DBMS: primary key uniquely identifies a record; DDL (CREATE, ALTER, DROP); DML (INSERT, UPDATE, DELETE).
+- WWW: Tim Berners-Lee (1989); Internet origin ARPANET (1969).
+- Linux open-source (Linus Torvalds); Android Linux-based.
+- Cloud models: IaaS, PaaS, SaaS.
+- MICR used for cheque processing; MICR code 9 digits; IFSC 11 characters (4 bank + 0 + 6 branch).
+- OMR reads marked sheets; OCR reads printed text.
+- Number systems: binary base 2 (decimal 10 = 1010), octal base 8, hexadecimal base 16.

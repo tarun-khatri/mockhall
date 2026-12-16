@@ -61,7 +61,7 @@ export function byChapter(log: LogEntry[]): Map<ChapterId, LogEntry[]> {
 }
 
 export function bySubject(log: LogEntry[]): Record<Subject, LogEntry[]> {
-  const out: Record<Subject, LogEntry[]> = { english: [], quant: [], reasoning: [] };
+  const out: Record<Subject, LogEntry[]> = { english: [], quant: [], reasoning: [], awareness: [] };
   for (const e of log) out[e.subject].push(e);
   return out;
 }

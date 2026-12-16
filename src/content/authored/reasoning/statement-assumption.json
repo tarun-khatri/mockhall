@@ -3895,6 +3895,644 @@
         "cr:extreme-word",
         "cr:implicit-purpose"
       ]
+    },
+    {
+      "key": "sa-151",
+      "subtype": "two-assumptions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** Notice in a bank: \"Customers are requested to update their KYC details by 31 March to avoid any interruption in their transactions.\"\n\n**Assumptions:**\nI. Some customers of the bank have not yet updated their KYC details.\nII. Customers will generally take note of notices displayed by the bank.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I is implicit: the request would be pointless if every customer had already updated the details.",
+          "II is implicit: a notice is issued only on the assumption that it will be read and acted upon.",
+          "Answer: Both I and II are implicit."
+        ],
+        "trap": "Assumptions behind notices: there is someone to address, and the notice will reach them."
+      },
+      "tags": [
+        "cr:implicit-purpose",
+        "cr:implicit-effectiveness"
+      ]
+    },
+    {
+      "key": "sa-152",
+      "subtype": "two-assumptions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** The government has decided to open 500 new bank branches in rural areas in the coming year to increase financial inclusion.\n\n**Assumptions:**\nI. The lack of nearby bank branches is one of the reasons for low financial inclusion in rural areas.\nII. Every rural household will open a bank account once the branches open.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "I is implicit: opening branches as a remedy assumes distance from branches is part of the problem.",
+          "II is not implicit: \"every household\" is extreme; the plan only needs inclusion to rise.",
+          "Answer: Only I is implicit."
+        ],
+        "trap": "Words like \"every\" and \"all\" rarely make an assumption implicit."
+      },
+      "tags": [
+        "cr:implicit-purpose",
+        "cr:extreme-wording"
+      ]
+    },
+    {
+      "key": "sa-153",
+      "subtype": "two-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** Advertisement: \"Switch your home loan to Suraksha Bank and save up to Rs 3 lakh in interest, with no hidden charges.\"\n\n**Assumptions:**\nI. Some people with home loans at other banks pay more interest than they would at Suraksha Bank.\nII. Customers of Suraksha Bank have never complained about its charges.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "I is implicit: a saving on switching is possible only if some borrowers elsewhere pay more.",
+          "II is not implicit: the advertisement makes a claim about charges; it does not depend on a complaint-free record.",
+          "Answer: Only I is implicit."
+        ],
+        "trap": "\"No hidden charges\" is a promise, not an assumption about past complaints."
+      },
+      "tags": [
+        "cr:implicit-comparison"
+      ]
+    },
+    {
+      "key": "sa-154",
+      "subtype": "two-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** A bank has decided to raise the minimum balance for its premium savings account from Rs 25,000 to Rs 1 lakh.\n\n**Assumptions:**\nI. Most premium account holders will close their accounts.\nII. Enough customers will keep a balance of Rs 1 lakh or more for the premium account to remain worthwhile for the bank.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I is not implicit: a bank would not raise the limit expecting most holders to leave.",
+          "II is implicit: the decision makes sense only if enough customers can and will meet the new limit.",
+          "Answer: Only II is implicit."
+        ],
+        "trap": "An assumption supports the decision; I would argue against it."
+      },
+      "tags": [
+        "cr:implicit-feasibility"
+      ]
+    },
+    {
+      "key": "sa-155",
+      "subtype": "two-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** A branch manager tells her staff: \"Since the auditors arrive on Monday, all loan files must be completed by Friday evening.\"\n\n**Assumptions:**\nI. The auditors will examine the branch's loan files.\nII. It is possible for the staff to complete all the loan files by Friday evening.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I is implicit: the deadline is linked to the audit, so the manager assumes the files will be checked.",
+          "II is implicit: a deadline is set only if it can be met.",
+          "Answer: Both I and II are implicit."
+        ],
+        "trap": "An instruction assumes both a reason and that it can be carried out."
+      },
+      "tags": [
+        "cr:implicit-purpose",
+        "cr:implicit-feasibility"
+      ]
+    },
+    {
+      "key": "sa-156",
+      "subtype": "two-assumptions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** A city has made it compulsory for pillion riders on two-wheelers to wear helmets from 1 January.\n\n**Assumptions:**\nI. Most two-wheeler riders in the city already carry a second helmet.\nII. Wearing a helmet lowers the risk of serious head injury for pillion riders in accidents.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I is not implicit: the rule requires helmets; it does not assume that people already have them.",
+          "II is implicit: the rule exists because helmets are believed to protect pillion riders.",
+          "Answer: Only II is implicit."
+        ],
+        "trap": "A rule that creates a duty does not assume the duty is already met."
+      },
+      "tags": [
+        "cr:implicit-purpose"
+      ]
+    },
+    {
+      "key": "sa-157",
+      "subtype": "two-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** Many Class 12 students in the city join coaching classes in addition to attending school.\n\n**Assumptions:**\nI. Schools in the city do not teach well.\nII. Coaching classes guarantee success in entrance examinations.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The statement only reports a fact; it makes no judgement about schools, so I is not implicit.",
+          "II is not implicit: \"guarantee\" is extreme, and the statement does not even say why students join.",
+          "Answer: Neither I nor II is implicit."
+        ],
+        "trap": "A plain statement of fact rarely carries assumptions about causes."
+      },
+      "tags": [
+        "cr:factual-statement",
+        "cr:extreme-wording"
+      ]
+    },
+    {
+      "key": "sa-158",
+      "subtype": "two-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** A bank has decided to close its branch in Anandpur village and serve customers there through a business correspondent.\n\n**Assumptions:**\nI. The Anandpur branch was making losses.\nII. A business correspondent can provide the essential banking services that Anandpur's customers need.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I is not implicit: the reason for the closure is not given, and it need not be losses.",
+          "II is implicit: the bank plans to \"serve customers\" through the correspondent, so it assumes the correspondent can meet their needs.",
+          "Answer: Only II is implicit."
+        ],
+        "trap": "Do not supply a motive the statement does not give."
+      },
+      "tags": [
+        "cr:implicit-feasibility",
+        "cr:unstated-motive"
+      ]
+    },
+    {
+      "key": "sa-159",
+      "subtype": "two-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** The finance ministry has asked public sector banks to recover at least 30 per cent of their bad loans by the end of the year.\n\n**Assumptions:**\nI. Public sector banks have made no effort to recover bad loans so far.\nII. All the bad loans of public sector banks can be recovered within the year.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "I is not implicit: a target can be set even if efforts are already under way.",
+          "II is not implicit: the target is 30 per cent, not all of the loans.",
+          "Answer: Neither I nor II is implicit."
+        ],
+        "trap": "A target of \"at least 30 per cent\" assumes that 30 per cent is possible, not 100 per cent."
+      },
+      "tags": [
+        "cr:extreme-wording"
+      ]
+    },
+    {
+      "key": "sa-160",
+      "subtype": "two-assumptions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** An insurance company advertises: \"Buy a policy online and get a 10 per cent discount on the premium.\"\n\n**Assumptions:**\nI. Policies bought at the company's offices are not valid.\nII. A discount can encourage people to buy policies online.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I is not implicit: the offer rewards online purchase; it says nothing against office purchases.",
+          "II is implicit: the discount is offered because it is expected to draw buyers online.",
+          "Answer: Only II is implicit."
+        ],
+        "trap": "A reward for one channel does not imply that the other channel is invalid."
+      },
+      "tags": [
+        "cr:implicit-purpose"
+      ]
+    },
+    {
+      "key": "sa-161",
+      "subtype": "two-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** A state energy department campaign says: \"Use a solar water heater and save on your electricity bills for years.\"\n\n**Assumptions:**\nI. A solar water heater uses less grid electricity than an electric geyser doing the same work.\nII. People want to reduce their electricity bills.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I is implicit: savings are possible only if the solar heater draws less electricity.",
+          "II is implicit: the campaign appeals to the wish to save money.",
+          "Answer: Both I and II are implicit."
+        ],
+        "trap": "A campaign assumes both that its claim is true and that its audience cares."
+      },
+      "tags": [
+        "cr:implicit-comparison",
+        "cr:implicit-appeal"
+      ]
+    },
+    {
+      "key": "sa-162",
+      "subtype": "two-assumptions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** A teacher tells her students: \"Revise the last five years' question papers, because the exam pattern has not changed.\"\n\n**Assumptions:**\nI. Practising past papers is useful for an exam whose pattern has not changed.\nII. The same questions will be repeated in this year's exam.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "I is implicit: the advice links the value of past papers to the unchanged pattern.",
+          "II is not implicit: an unchanged pattern means similar types of questions, not the same questions.",
+          "Answer: Only I is implicit."
+        ],
+        "trap": "\"Pattern\" is about format, not the exact questions."
+      },
+      "tags": [
+        "cr:implicit-purpose"
+      ]
+    },
+    {
+      "key": "sa-163",
+      "subtype": "two-assumptions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** Mumbai's suburban trains carry more than 70 lakh passengers on a typical weekday.\n\n**Assumptions:**\nI. Mumbai's suburban trains are the best in the world.\nII. Most Mumbai residents do not own a vehicle.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions is implicit in the statement.",
+      "options": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Either I or II is implicit",
+        "Neither I nor II is implicit",
+        "Both I and II are implicit"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The statement gives a figure; it makes no claim about quality, so I is not implicit.",
+          "II is not implicit: heavy use of trains does not tell us about vehicle ownership.",
+          "Answer: Neither I nor II is implicit."
+        ],
+        "trap": "Large numbers do not imply the best, or anything about other modes."
+      },
+      "tags": [
+        "cr:factual-statement"
+      ]
+    },
+    {
+      "key": "sa-164",
+      "subtype": "three-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** A bank has launched a doorstep banking service for customers above 70 years of age.\n\n**Assumptions:**\nI. Some customers above 70 find it difficult to visit the bank's branches.\nII. The bank has the staff or partners needed to reach customers at their homes.\nIII. Customers below 70 will be unhappy with the service.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions are implicit in the statement.",
+      "options": [
+        "Only I is implicit",
+        "Only I and II are implicit",
+        "Only II and III are implicit",
+        "Only I and III are implicit",
+        "All I, II and III are implicit"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I is implicit: the service is aimed at people who find branch visits hard.",
+          "II is implicit: a service is launched only if it can be delivered.",
+          "III is not implicit: nothing suggests the bank expects younger customers to object.",
+          "Answer: Only I and II are implicit."
+        ],
+        "trap": "III imagines a reaction that the decision does not depend on."
+      },
+      "tags": [
+        "cr:implicit-purpose",
+        "cr:implicit-feasibility"
+      ]
+    },
+    {
+      "key": "sa-165",
+      "subtype": "three-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** The municipal corporation has decided to fine anyone found throwing garbage on the roads Rs 500.\n\n**Assumptions:**\nI. A fine will discourage people from throwing garbage on the roads.\nII. The corporation will be able to catch and fine at least some offenders.\nIII. Some people throw garbage on the roads at present.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions are implicit in the statement.",
+      "options": [
+        "Only I is implicit",
+        "Only I and II are implicit",
+        "Only II and III are implicit",
+        "Only I and III are implicit",
+        "All I, II and III are implicit"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "I is implicit: the fine is meant to deter.",
+          "II is implicit: a fine that can never be imposed would be pointless.",
+          "III is implicit: the rule addresses an existing problem.",
+          "Answer: All I, II and III are implicit."
+        ],
+        "trap": "Each of the three is needed for the decision to make sense."
+      },
+      "tags": [
+        "cr:implicit-purpose",
+        "cr:implicit-feasibility"
+      ]
+    },
+    {
+      "key": "sa-166",
+      "subtype": "three-assumptions",
+      "difficulty": "hard",
+      "prompt": "**Statement:** To cut waiting time, a bank has installed two cash deposit machines at its busiest branch.\n\n**Assumptions:**\nI. Some customers will use the machines instead of queuing at the counters.\nII. Cash deposits account for most of the transactions at the branch.\nIII. Cash deposits made at the counters add to waiting time at the branch.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions are implicit in the statement.",
+      "options": [
+        "Only I is implicit",
+        "Only I and II are implicit",
+        "Only II and III are implicit",
+        "Only I and III are implicit",
+        "All I, II and III are implicit"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "I is implicit: machines cut waiting only if customers use them.",
+          "III is implicit: the remedy assumes counter deposits are part of the delay.",
+          "II is not implicit: deposits need only be a part of the load, not \"most\" of it.",
+          "Answer: Only I and III are implicit."
+        ],
+        "trap": "\"Most\" overstates what the decision needs."
+      },
+      "tags": [
+        "cr:implicit-purpose",
+        "cr:extreme-wording"
+      ]
+    },
+    {
+      "key": "sa-167",
+      "subtype": "three-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** An online grocery company has announced that from next month it will deliver groceries within 10 minutes in five more cities.\n\n**Assumptions:**\nI. Customers in these cities will pay twice the usual price for groceries.\nII. There is demand for very fast grocery delivery in these five cities.\nIII. The company can set up stores or warehouses close enough to customers in these cities.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions are implicit in the statement.",
+      "options": [
+        "Only I is implicit",
+        "Only I and II are implicit",
+        "Only II and III are implicit",
+        "Only I and III are implicit",
+        "All I, II and III are implicit"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "II is implicit: a company expands a service where it expects demand.",
+          "III is implicit: 10-minute delivery is feasible only with nearby stock.",
+          "I is not implicit: nothing suggests double prices.",
+          "Answer: Only II and III are implicit."
+        ],
+        "trap": "I adds a detail that the plan does not depend on."
+      },
+      "tags": [
+        "cr:implicit-demand",
+        "cr:implicit-feasibility"
+      ]
+    },
+    {
+      "key": "sa-168",
+      "subtype": "three-assumptions",
+      "difficulty": "extreme",
+      "prompt": "**Statement:** A coaching institute advertises: \"Our students cleared the bank PO exam in record numbers this year. Join us!\"\n\n**Assumptions:**\nI. Prospective students want to clear the bank PO exam.\nII. Prospective students will see past students' results as a sign of the institute's quality.\nIII. Every student who joins will clear the exam.\n\nAn assumption is something supposed or taken for granted. Decide which of the assumptions are implicit in the statement.",
+      "options": [
+        "Only I is implicit",
+        "Only I and II are implicit",
+        "Only II and III are implicit",
+        "Only I and III are implicit",
+        "All I, II and III are implicit"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "I is implicit: the advertisement targets would-be PO candidates.",
+          "II is implicit: it cites past results to persuade.",
+          "III is not implicit: \"every\" is extreme; the advertisement promises no such thing.",
+          "Answer: Only I and II are implicit."
+        ],
+        "trap": "An advertisement relies on an impression, not a guarantee."
+      },
+      "tags": [
+        "cr:implicit-appeal",
+        "cr:extreme-wording"
+      ]
+    },
+    {
+      "key": "sa-169",
+      "subtype": "passage-assumption",
+      "difficulty": "hard",
+      "prompt": "The only cinema in a small town has raised its ticket prices by 50 per cent. Its owner says that this will increase his monthly earnings from ticket sales.\n\nWhich of the following is an assumption on which the argument depends?",
+      "options": [
+        "Ticket sales will not fall so much that the higher price fails to raise earnings.",
+        "People in the town prefer cinema to television.",
+        "Other cinemas in the area will also raise their prices.",
+        "The costs of running the cinema have risen by 50 per cent.",
+        "Most viewers will also buy snacks inside the cinema."
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Earnings from tickets rise only if sales fall by less than enough to cancel the 50 per cent rise (that is, by less than a third). The owner must assume A.",
+          "B, D and E are not needed; C is irrelevant as it is the only cinema in town."
+        ],
+        "trap": "Negate A: if sales fell steeply, earnings would drop, and the claim would collapse."
+      },
+      "tags": [
+        "cr:necessary-assumption",
+        "cr:price-volume"
+      ]
+    },
+    {
+      "key": "sa-170",
+      "subtype": "passage-assumption",
+      "difficulty": "extreme",
+      "prompt": "A bank should stop sending paper account statements to customers who use net banking, since they can download their statements whenever they need them.\n\nWhich of the following is an assumption on which the argument depends?",
+      "options": [
+        "Paper is becoming more expensive every year.",
+        "Customers who do not use net banking will start using it soon.",
+        "A downloaded statement serves net-banking customers' needs as well as a paper statement does.",
+        "Net-banking customers never visit a branch.",
+        "All the bank's customers own smartphones."
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The argument holds only if the download is an adequate substitute for the paper statement: C.",
+          "B is irrelevant (the proposal covers only net-banking customers); A is an extra reason, not a required one; D and E are extreme and unneeded."
+        ],
+        "trap": "The proposal covers net-banking users only, so B about other customers is beside the point."
+      },
+      "tags": [
+        "cr:necessary-assumption"
+      ]
+    },
+    {
+      "key": "sa-171",
+      "subtype": "passage-assumption",
+      "difficulty": "extreme",
+      "prompt": "A dairy cooperative plans to raise the price it pays farmers for milk, arguing that this will increase the quantity of milk it collects next year.\n\nWhich of the following is an assumption on which the argument depends?",
+      "options": [
+        "Consumers will be willing to pay more for milk.",
+        "Farmers already sell all their milk to the cooperative.",
+        "Milk prices in the city will fall next year.",
+        "Farmers who supply the cooperative are able to increase the milk they sell to it if the price is attractive.",
+        "The cooperative will make a profit next year."
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "A higher price can raise collection only if farmers can produce more or divert milk to the cooperative: D.",
+          "B is not needed (in fact, if farmers sold milk elsewhere, diverting it would help); A, C and E concern other matters."
+        ],
+        "trap": "Negate D: if farmers cannot supply more, the price rise cannot increase collection."
+      },
+      "tags": [
+        "cr:necessary-assumption"
+      ]
+    },
+    {
+      "key": "sa-172",
+      "subtype": "passage-assumption",
+      "difficulty": "hard",
+      "prompt": "A state education official says: \"Since every classroom in our state's schools now has a smart board, learning outcomes will improve.\"\n\nWhich of the following is an assumption on which the argument depends?",
+      "options": [
+        "Teachers will actually use the smart boards in their lessons.",
+        "Smart boards are cheaper than blackboards.",
+        "Every student in the state owns a laptop.",
+        "Learning outcomes in the state are already the best in the country.",
+        "Other states do not have smart boards in classrooms."
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Boards can improve learning only if they are used in teaching: A.",
+          "B, C, D and E are not needed for the claim."
+        ],
+        "trap": "Equipment that is installed but unused cannot change outcomes."
+      },
+      "tags": [
+        "cr:necessary-assumption",
+        "cr:implicit-feasibility"
+      ]
+    },
+    {
+      "key": "sa-173",
+      "subtype": "passage-assumption",
+      "difficulty": "extreme",
+      "prompt": "Raising the minimum age for a two-wheeler licence from 18 to 21 will reduce road accidents in the state, because riders aged 18 to 20 are involved in a large share of the accidents.\n\nWhich of the following is an assumption on which the argument depends?",
+      "options": [
+        "Riders older than 20 never cause accidents.",
+        "Most road accidents in the state involve cars.",
+        "Licences in the state are easy to obtain.",
+        "Riders aged 18 to 20 who cannot get a licence will not go on riding without one in large numbers.",
+        "Young people prefer public transport to two-wheelers."
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The age limit cuts accidents only if the barred riders actually stop riding: D.",
+          "A is extreme and unneeded; B would weaken the argument; C and E are not required."
+        ],
+        "trap": "Negate D: if they ride unlicensed anyway, the rule changes nothing on the road."
+      },
+      "tags": [
+        "cr:necessary-assumption"
+      ]
+    },
+    {
+      "key": "sa-174",
+      "subtype": "passage-assumption",
+      "difficulty": "extreme",
+      "prompt": "A bank's chief says: \"Our new branch in the industrial estate will be profitable within two years, because more than 300 factories there have no bank branch within 5 km.\"\n\nWhich of the following is an assumption on which the argument depends?",
+      "options": [
+        "No factory in the estate uses digital banking.",
+        "Other banks will open branches in the estate soon.",
+        "Factories in the estate earn high profits.",
+        "Branches in residential areas are unprofitable.",
+        "A good number of these factories will choose to bank with the new branch."
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The lack of nearby branches matters only if the factories turn to the new branch: E.",
+          "A is extreme; B would weaken the claim; C and D are not needed."
+        ],
+        "trap": "An unmet need helps only if it turns into customers."
+      },
+      "tags": [
+        "cr:necessary-assumption",
+        "cr:implicit-demand"
+      ]
+    },
+    {
+      "key": "sa-175",
+      "subtype": "passage-assumption",
+      "difficulty": "hard",
+      "prompt": "A college announces: \"The library will remain open till 10 pm during the examination month, to help students prepare.\"\n\nWhich of the following is an assumption on which the argument depends?",
+      "options": [
+        "Students do not study at home.",
+        "The library is closed on Sundays.",
+        "Students are likely to use the library during the extra evening hours.",
+        "Students failed last year because the library closed early.",
+        "All students will study in the library till 10 pm."
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Longer hours help students only if they use them: C.",
+          "A and E are extreme; B and D are not needed."
+        ],
+        "trap": "\"Some will use it\" is enough; \"all\" is too strong."
+      },
+      "tags": [
+        "cr:necessary-assumption",
+        "cr:implicit-demand"
+      ]
     }
   ]
 }

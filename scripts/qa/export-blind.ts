@@ -18,7 +18,7 @@ if (!chapter || !outDir) {
 }
 const keys = only ? new Set(only.split(',')) : null;
 const authoredRoot = join(import.meta.dirname, '..', '..', 'src', 'content', 'authored');
-const subjectDir = ['english', 'reasoning', 'quant'].find((s) => existsSync(join(authoredRoot, s, `${chapter}.json`))) ?? 'english';
+const subjectDir = ['english', 'reasoning', 'quant', 'awareness'].find((s) => existsSync(join(authoredRoot, s, `${chapter}.json`))) ?? 'english';
 const file = authoredFileSchema.parse(JSON.parse(readFileSync(join(authoredRoot, subjectDir, `${chapter}.json`), 'utf8')));
 const L = 'ABCDE';
 const lines: string[] = [

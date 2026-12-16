@@ -219,3 +219,38 @@ test.describe('device features', () => {
     }
   });
 });
+
+test.describe('mains mocks with General Awareness', () => {
+  for (const [exam, counts] of [
+    ['IBPS Clerk mains', [40, 40, 40, 40]],
+    ['SBI Clerk mains', [50, 40, 50, 50]],
+  ] as const) {
+    test(`${exam} mock 01 assembles GA first with full, unique sections @smoke`, async ({ page }) => {
+      await page.goto('./mocks');
+      await page.getByRole('link', { name: new RegExp(`${exam} · Mock 01`) }).click();
+      await page.getByLabel('I have read the instructions').check();
+      await expect(page.getByRole('button', { name: 'Start test' })).toBeEnabled({ timeout: 90_000 });
+      await page.getByRole('button', { name: 'Start test' }).click();
+      await page.waitForURL(/\/test\//);
+      await expect(page.getByRole('radiogroup', { name: 'Options' })).toBeVisible();
+      await expect(page.getByText(/^Q 1 of \d+$/)).toBeVisible();
+      const attempt = await storedAttempt(page);
+      expect(attempt.sectionQuestionIds.map((s) => s.length)).toEqual([...counts]);
+      expect(attempt.sectionQuestionIds[0].every((id) => id.startsWith('awareness.'))).toBe(true);
+      const all = attempt.sectionQuestionIds.flat();
+      expect(new Set(all).size).toBe(all.length);
+    });
+  }
+
+  test('GA chapter test runs and scores', async ({ page }) => {
+    await startChapter(page, 'awareness', /Current affairs/, 'Test');
+    await option(page, 0);
+    await page.getByRole('button', { name: 'Save & next' }).click();
+    await page.getByRole('button', { name: 'Question palette', exact: true }).click();
+    await page.getByRole('dialog', { name: 'Question palette' }).getByRole('button', { name: 'Submit test' }).click();
+    await page.getByRole('dialog', { name: 'Submit test?' }).getByRole('button', { name: 'Submit test' }).click();
+    await page.waitForURL(/\/result\//);
+    await page.getByRole('button', { name: 'View solutions' }).click();
+    await expect(page.getByText(/Source:/).first()).toBeVisible();
+  });
+});

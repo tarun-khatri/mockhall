@@ -42,7 +42,7 @@ export function authoredHash(entry: AuthoredQuestion | AuthoredSet | ParaJumbleS
   return shortHash(stable({ p: entry.prompt, o: entry.options, a: entry.answerIndex }), 12);
 }
 
-const SINGLE_TARGET = { english: 'english-single', reasoning: 'critical-reasoning', quant: 'arithmetic' } as const;
+const SINGLE_TARGET = { english: 'english-single', reasoning: 'critical-reasoning', quant: 'arithmetic', awareness: 'ga-single' } as const;
 /** Single authored items in generator chapters use that chapter's own timing, not the critical-reasoning/arithmetic default. */
 const CHAPTER_TARGET: Partial<Record<ChapterId, Parameters<typeof targetSeconds>[0]>> = {
   simplification: 'simplification',

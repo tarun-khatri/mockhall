@@ -312,12 +312,34 @@ BLUEPRINTS.push(
   },
 );
 
-/** Mains section settings (research/mains.md): questions, minutes, marks per question. GA is out of scope. */
+/* General / Financial Awareness (mains only). Current affairs dominate (research/mains.md, 2025 analyses). */
+const ga = (id: string, variant: string, label: string, ca: number, bank: number, eco: number, stat: number): SectionBlueprint => ({
+  id,
+  subject: 'awareness',
+  variant,
+  label,
+  total: ca + bank + eco + stat,
+  slots: [
+    { label: 'Current affairs', count: ca, sources: [{ chapter: 'current-affairs' }] },
+    { label: 'Banking & RBI', count: bank, sources: [{ chapter: 'banking-awareness' }] },
+    { label: 'Economy, budget & schemes', count: eco, sources: [{ chapter: 'economy-schemes' }] },
+    { label: 'Static GK', count: stat, sources: [{ chapter: 'static-gk' }] },
+  ],
+  fallback: [{ chapter: 'current-affairs' }, { chapter: 'banking-awareness' }, { chapter: 'economy-schemes' }, { chapter: 'static-gk' }],
+});
+BLUEPRINTS.push(
+  ga('awareness-a', 'A', 'GA sectional', 18, 12, 6, 4),
+  ga('awareness-ibps-mains', 'IBPS-M', 'IBPS Clerk mains', 18, 12, 6, 4),
+  ga('awareness-sbi-mains', 'SBI-M', 'SBI Clerk mains', 22, 14, 7, 7),
+);
+
+/** Mains section settings (research/mains.md): questions, minutes, marks per question. Order follows the 2025 papers (GA first). */
 export const MAINS: Record<ExamId, { label: string; order: Subject[]; sections: Record<Subject, { count: number; seconds: number; marks: number; title: string }> }> = {
   'sbi-clerk': {
     label: 'SBI Clerk mains',
-    order: ['english', 'quant', 'reasoning'],
+    order: ['awareness', 'english', 'quant', 'reasoning'],
     sections: {
+      awareness: { count: 50, seconds: 35 * 60, marks: 1, title: 'General / Financial Awareness' },
       english: { count: 40, seconds: 35 * 60, marks: 1, title: 'General English' },
       quant: { count: 50, seconds: 45 * 60, marks: 1, title: 'Quantitative Aptitude' },
       reasoning: { count: 50, seconds: 45 * 60, marks: 1.2, title: 'Reasoning Ability' },
@@ -325,8 +347,9 @@ export const MAINS: Record<ExamId, { label: string; order: Subject[]; sections: 
   },
   'ibps-clerk': {
     label: 'IBPS Clerk mains',
-    order: ['english', 'reasoning', 'quant'],
+    order: ['awareness', 'english', 'reasoning', 'quant'],
     sections: {
+      awareness: { count: 40, seconds: 20 * 60, marks: 1.25, title: 'General / Financial Awareness' },
       english: { count: 40, seconds: 35 * 60, marks: 1, title: 'English Language' },
       reasoning: { count: 40, seconds: 35 * 60, marks: 1.5, title: 'Reasoning Ability' },
       quant: { count: 40, seconds: 35 * 60, marks: 1.25, title: 'Quantitative Aptitude' },
@@ -346,6 +369,7 @@ export const SECTION_DEFAULTS: Record<Subject, { count: number; seconds: number;
   english: { count: 30, seconds: 20 * 60, title: 'English Language' },
   quant: { count: 35, seconds: 20 * 60, title: 'Numerical Ability' },
   reasoning: { count: 35, seconds: 20 * 60, title: 'Reasoning Ability' },
+  awareness: { count: 40, seconds: 20 * 60, title: 'General / Financial Awareness' },
 };
 
 export const EXAM_ORDER: Record<ExamId, Subject[]> = {
@@ -368,5 +392,5 @@ export const MIXED_SHARES: Record<Difficulty, number> = { easy: 0.05, medium: 0.
 export function fixedMockVariants(n: number): Record<Subject, string> {
   const quant = ['A', 'B', 'A', 'C', 'A', 'B'][(n - 1) % 6];
   const reasoning = n % 3 === 0 ? 'B' : 'A';
-  return { english: n % 2 === 0 ? 'B' : 'A', quant, reasoning };
+  return { english: n % 2 === 0 ? 'B' : 'A', quant, reasoning, awareness: 'A' };
 }

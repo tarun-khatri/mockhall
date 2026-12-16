@@ -63,7 +63,7 @@ export function mainsMockConfig(exam: ExamId, n: number | 'fresh', strict: boole
     difficultyMix: MOCK_PRESETS.tough.mix,
     seed: nn ? `mains-${exam}-${nn}` : `fresh-${randomSeed()}`,
     pace: 'exam',
-    variants: { english: variant, quant: variant, reasoning: variant },
+    variants: { english: variant, quant: variant, reasoning: variant, awareness: variant },
   };
 }
 
