@@ -3257,6 +3257,3583 @@
       "tags": [
         "ga:regulators"
       ]
+    },
+    {
+      "key": "ba-149",
+      "subtype": "banking-terms",
+      "difficulty": "easy",
+      "prompt": "In banking, MICR stands for:",
+      "options": [
+        "Magnetic Ink Character Recognition",
+        "Magnetic Ink Code Reader",
+        "Machine Identified Cheque Record",
+        "Magnetic Information Character Reader",
+        "Micro Ink Cheque Recognition"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "MICR is Magnetic Ink Character Recognition, the technology used to print and read the code line at the bottom of a cheque."
+        ],
+        "trap": "Do not confuse it with MICR code (the 9-digit bank-branch code printed with this ink)."
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-150",
+      "subtype": "banking-terms",
+      "difficulty": "easy",
+      "prompt": "How many characters does an IFSC (Indian Financial System Code) have?",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "11",
+        "8"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "IFSC is an 11-character alphanumeric code: first 4 letters identify the bank, the 5th is 0, and the last 6 identify the branch."
+        ],
+        "trap": "9 digits is the MICR code, not IFSC."
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-151",
+      "subtype": "banking-terms",
+      "difficulty": "easy",
+      "prompt": "How many digits does the MICR code printed on a cheque have?",
+      "options": [
+        "11",
+        "6",
+        "9",
+        "10",
+        "12"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "MICR code has 9 digits: 3 for city, 3 for bank, 3 for branch."
+        ],
+        "trap": "11 characters is IFSC."
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-152",
+      "subtype": "banking-terms",
+      "difficulty": "easy",
+      "prompt": "In banking, KYC stands for:",
+      "options": [
+        "Keep Your Credit",
+        "Know Your Credit",
+        "Know Your Customer",
+        "Key Your Customer",
+        "Know Your Cheque"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "KYC (Know Your Customer) is the process of verifying a customer's identity and address before opening or operating an account."
+        ]
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-153",
+      "subtype": "banking-terms",
+      "difficulty": "easy",
+      "prompt": "The full form of EMI, used for loan repayments, is:",
+      "options": [
+        "Equal Monthly Interest",
+        "Estimated Monthly Instalment",
+        "Effective Monthly Interest",
+        "Equated Monthly Instalment",
+        "Equated Minimum Instalment"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "EMI = Equated Monthly Instalment: a fixed monthly payment covering both principal and interest."
+        ]
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-154",
+      "subtype": "banking-terms",
+      "difficulty": "easy",
+      "prompt": "In ATM PIN, PIN stands for:",
+      "options": [
+        "Personal Identification Number",
+        "Private Identity Number",
+        "Personal Information Number",
+        "Primary Identification Number",
+        "Permanent Identification Number"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "PIN = Personal Identification Number, the secret code used to authenticate card transactions."
+        ]
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-155",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "BHIM, the UPI app developed by NPCI, stands for:",
+      "options": [
+        "Bharat Interface for Money",
+        "Bharat Integrated Money",
+        "Bharat Interface for Mobile",
+        "Bharat Instant Money",
+        "Bank Hub for Instant Money"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "BHIM = Bharat Interface for Money, NPCI's UPI-based payment app launched in December 2016."
+        ]
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-156",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "In payment systems, AePS stands for:",
+      "options": [
+        "Aadhaar electronic Payment Service",
+        "Automated electronic Payment System",
+        "Aadhaar enabled Postal Service",
+        "Account enabled Payment System",
+        "Aadhaar enabled Payment System"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "AePS = Aadhaar enabled Payment System, an NPCI system that lets customers transact at micro-ATMs using Aadhaar authentication."
+        ]
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-157",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "BBPS, the platform used for paying electricity, water and other bills, stands for:",
+      "options": [
+        "Bank Bill Payment Service",
+        "Bharat Bill Payment System",
+        "Bharat Bank Payment System",
+        "Basic Bill Payment Scheme",
+        "Bharat Bulk Payment System"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "BBPS = Bharat Bill Payment System, an interoperable bill-payment system operated under NPCI."
+        ]
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-158",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "In cheque clearing, CTS stands for:",
+      "options": [
+        "Cheque Truncation System",
+        "Cheque Transfer System",
+        "Clearing Transaction Service",
+        "Cheque Tracking System",
+        "Central Truncation Settlement"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "CTS = Cheque Truncation System: the physical cheque stops at the presenting bank and an electronic image is sent for clearing."
+        ]
+      },
+      "tags": [
+        "ga:abbreviations"
+      ]
+    },
+    {
+      "key": "ba-159",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "In UPI, VPA stands for:",
+      "options": [
+        "Verified Payment Account",
+        "Virtual Personal Account",
+        "Virtual Payment Address",
+        "Valid Payment Authority",
+        "Virtual Private Address"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "A VPA (Virtual Payment Address), e.g. name@bank, identifies a UPI user without sharing the account number and IFSC."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-160",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "FASTag, used for electronic toll payment, works on which technology?",
+      "options": [
+        "Radio Frequency Identification (RFID)",
+        "Near Field Communication (NFC)",
+        "Bluetooth",
+        "Quick Response (QR) code",
+        "Global Positioning System (GPS)"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "FASTag is an RFID tag on the windscreen, read at toll plazas under NPCI's National Electronic Toll Collection (NETC) programme."
+        ],
+        "trap": "NFC is used for tap-and-pay cards, not FASTag."
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-161",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "RuPay is:",
+      "options": [
+        "India's domestic card payment network launched by NPCI",
+        "A mobile wallet run by RBI",
+        "A UPI app of State Bank of India",
+        "An international card network of Visa",
+        "A cheque clearing system"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "RuPay is NPCI's domestic card scheme, an Indian alternative to international networks like Visa and Mastercard."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-162",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "The Digital Rupee (e-Rupee), India's Central Bank Digital Currency, is issued by:",
+      "options": [
+        "Ministry of Finance",
+        "NPCI",
+        "State Bank of India",
+        "Reserve Bank of India",
+        "SEBI"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The e-Rupee is a digital form of currency issued by the RBI and is legal tender, like physical notes."
+        ],
+        "trap": "NPCI runs UPI, but CBDC is issued only by the central bank."
+      },
+      "tags": [
+        "ga:cbdc"
+      ]
+    },
+    {
+      "key": "ba-163",
+      "subtype": "payment-systems",
+      "difficulty": "easy",
+      "prompt": "e-RUPI, launched in August 2021, is best described as:",
+      "options": [
+        "A prepaid, purpose-specific digital voucher delivered as a QR code or SMS",
+        "A cryptocurrency issued by RBI",
+        "A credit card for farmers",
+        "A UPI app for feature phones",
+        "A new denomination of currency note"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "e-RUPI is a cashless, person- and purpose-specific prepaid e-voucher developed by NPCI; the beneficiary redeems it at the specified service provider without needing a card or payment app."
+        ],
+        "trap": "It is not the CBDC (e-Rupee) — note the similar names."
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-164",
+      "subtype": "cheques",
+      "difficulty": "easy",
+      "prompt": "A person who writes and signs a cheque is called the:",
+      "options": [
+        "Drawee",
+        "Payee",
+        "Endorsee",
+        "Holder",
+        "Drawer"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The drawer issues the cheque; the drawee is the bank ordered to pay; the payee receives the money."
+        ],
+        "trap": "Drawee is the bank, not the person writing the cheque."
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-165",
+      "subtype": "cheques",
+      "difficulty": "easy",
+      "prompt": "In a cheque, the bank on which it is drawn is called the:",
+      "options": [
+        "Drawer",
+        "Payee",
+        "Endorser",
+        "Collecting banker",
+        "Drawee"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "A cheque is a bill of exchange drawn on a specified banker; that banker is the drawee."
+        ]
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-166",
+      "subtype": "cheques",
+      "difficulty": "easy",
+      "prompt": "A cheque that bears a date later than the date on which it is issued is called a:",
+      "options": [
+        "Stale cheque",
+        "Ante-dated cheque",
+        "Post-dated cheque",
+        "Mutilated cheque",
+        "Bearer cheque"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "A post-dated cheque carries a future date and can be paid only on or after that date."
+        ],
+        "trap": "An ante-dated cheque carries an earlier date; a stale cheque is one older than its validity period."
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-167",
+      "subtype": "cheques",
+      "difficulty": "easy",
+      "prompt": "A cheque presented for payment after its validity period (3 months from date) is called a:",
+      "options": [
+        "Post-dated cheque",
+        "Stale cheque",
+        "Crossed cheque",
+        "Dishonoured cheque",
+        "Open cheque"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "A cheque beyond 3 months from its date is stale; the bank will not pay it."
+        ]
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-168",
+      "subtype": "cheques",
+      "difficulty": "easy",
+      "prompt": "A cheque that is payable to any person who presents it at the counter is a:",
+      "options": [
+        "Order cheque",
+        "Crossed cheque",
+        "Account payee cheque",
+        "Bearer cheque",
+        "Self cheque"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "A bearer cheque is payable to whoever holds it; it can be transferred by mere delivery."
+        ]
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-169",
+      "subtype": "cheques",
+      "difficulty": "easy",
+      "prompt": "Which of the following is a negotiable instrument under the Negotiable Instruments Act, 1881?",
+      "options": [
+        "Fixed deposit receipt",
+        "Cheque",
+        "Bank passbook",
+        "Insurance policy",
+        "Ration card"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Section 13 of the NI Act covers promissory notes, bills of exchange and cheques; a cheque is therefore a negotiable instrument."
+        ],
+        "trap": "An FD receipt is only an acknowledgment of deposit and is not negotiable."
+      },
+      "tags": [
+        "ga:negotiable-instruments"
+      ]
+    },
+    {
+      "key": "ba-170",
+      "subtype": "accounts",
+      "difficulty": "easy",
+      "prompt": "Which type of account is best suited to traders and businesses that make a large number of transactions daily?",
+      "options": [
+        "Savings account",
+        "Fixed deposit account",
+        "Recurring deposit account",
+        "Basic savings account",
+        "Current account"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "A current account allows unlimited transactions and usually offers overdraft facility; it normally earns no interest."
+        ]
+      },
+      "tags": [
+        "ga:accounts"
+      ]
+    },
+    {
+      "key": "ba-171",
+      "subtype": "accounts",
+      "difficulty": "easy",
+      "prompt": "A deposit in which a fixed amount is deposited every month for a fixed period is a:",
+      "options": [
+        "Fixed deposit",
+        "Current deposit",
+        "Demand deposit",
+        "Recurring deposit",
+        "Call deposit"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "In a recurring deposit, the customer pays a fixed instalment every month and gets the amount with interest on maturity."
+        ]
+      },
+      "tags": [
+        "ga:accounts"
+      ]
+    },
+    {
+      "key": "ba-172",
+      "subtype": "accounts",
+      "difficulty": "easy",
+      "prompt": "The facility that allows a current account holder to withdraw more money than the balance in the account is called:",
+      "options": [
+        "Cash credit",
+        "Term loan",
+        "Bill discounting",
+        "Overdraft",
+        "Standing instruction"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "An overdraft lets the account holder overdraw the current account up to a sanctioned limit."
+        ],
+        "trap": "Cash credit is a separate working-capital account against stock or receivables."
+      },
+      "tags": [
+        "ga:accounts"
+      ]
+    },
+    {
+      "key": "ba-173",
+      "subtype": "rbi",
+      "difficulty": "easy",
+      "prompt": "Which institution is called the \"banker's bank\" and \"lender of last resort\" in India?",
+      "options": [
+        "State Bank of India",
+        "Reserve Bank of India",
+        "NABARD",
+        "Ministry of Finance",
+        "SEBI"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The RBI keeps the reserves of banks and lends to them in emergencies, so it is the banker's bank and lender of last resort."
+        ]
+      },
+      "tags": [
+        "ga:rbi"
+      ]
+    },
+    {
+      "key": "ba-174",
+      "subtype": "capital-market",
+      "difficulty": "easy",
+      "prompt": "The securities market (stock market) in India is regulated by:",
+      "options": [
+        "RBI",
+        "IRDAI",
+        "SEBI",
+        "PFRDA",
+        "NABARD"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The Securities and Exchange Board of India regulates the securities market, stock exchanges and mutual funds."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-175",
+      "subtype": "capital-market",
+      "difficulty": "easy",
+      "prompt": "Sensex is the benchmark index of which stock exchange?",
+      "options": [
+        "NSE",
+        "MCX",
+        "NCDEX",
+        "India INX",
+        "BSE"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Sensex (30 stocks) belongs to BSE; Nifty 50 belongs to NSE."
+        ],
+        "trap": "Nifty is NSE's index."
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-176",
+      "subtype": "capital-market",
+      "difficulty": "easy",
+      "prompt": "A demat account is used to:",
+      "options": [
+        "Hold shares and securities in electronic form",
+        "Deposit foreign currency",
+        "Take a home loan",
+        "Pay utility bills",
+        "Keep gold jewellery"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "A demat (dematerialised) account holds securities electronically with a depository participant."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-177",
+      "subtype": "capital-market",
+      "difficulty": "easy",
+      "prompt": "NSDL and CDSL are India's two:",
+      "options": [
+        "Stock exchanges",
+        "Credit rating agencies",
+        "Clearing banks",
+        "Insurance regulators",
+        "Depositories"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "NSDL and CDSL are the two securities depositories that hold demat accounts."
+        ],
+        "trap": "They are not stock exchanges (BSE, NSE)."
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-178",
+      "subtype": "capital-market",
+      "difficulty": "easy",
+      "prompt": "A market in which share prices are rising and investors are optimistic is called a:",
+      "options": [
+        "Bear market",
+        "Grey market",
+        "Bull market",
+        "Primary market",
+        "Call market"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "A bull market is a rising market; a bear market is a falling one."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-179",
+      "subtype": "insurance-pension",
+      "difficulty": "easy",
+      "prompt": "The National Pension System (NPS) is regulated by:",
+      "options": [
+        "IRDAI",
+        "SEBI",
+        "PFRDA",
+        "EPFO",
+        "LIC"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The Pension Fund Regulatory and Development Authority regulates NPS and administers Atal Pension Yojana."
+        ]
+      },
+      "tags": [
+        "ga:pension"
+      ]
+    },
+    {
+      "key": "ba-180",
+      "subtype": "insurance-pension",
+      "difficulty": "easy",
+      "prompt": "The insurance sector in India is regulated by:",
+      "options": [
+        "SEBI",
+        "IRDAI",
+        "PFRDA",
+        "RBI",
+        "GIC Re"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The Insurance Regulatory and Development Authority of India regulates life and non-life insurers."
+        ]
+      },
+      "tags": [
+        "ga:insurance"
+      ]
+    },
+    {
+      "key": "ba-181",
+      "subtype": "insurance-pension",
+      "difficulty": "easy",
+      "prompt": "A selling arrangement in which banks sell insurance products to their customers is called:",
+      "options": [
+        "Bancassurance",
+        "Reinsurance",
+        "Microinsurance",
+        "Co-insurance",
+        "Underwriting"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Bancassurance is the partnership between a bank and an insurer to sell insurance through the bank's network."
+        ]
+      },
+      "tags": [
+        "ga:insurance"
+      ]
+    },
+    {
+      "key": "ba-182",
+      "subtype": "schemes",
+      "difficulty": "easy",
+      "prompt": "Under PM-KISAN, eligible farmer families receive how much income support per year?",
+      "options": [
+        "Rs 5,000",
+        "Rs 10,000",
+        "Rs 12,000",
+        "Rs 4,000",
+        "Rs 6,000"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "PM-KISAN (February 2019) gives Rs 6,000 a year in three instalments of Rs 2,000 each."
+        ]
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-183",
+      "subtype": "schemes",
+      "difficulty": "easy",
+      "prompt": "Ayushman Bharat PM-JAY provides health cover of up to how much per family per year?",
+      "options": [
+        "Rs 2 lakh",
+        "Rs 1 lakh",
+        "Rs 10 lakh",
+        "Rs 3 lakh",
+        "Rs 5 lakh"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "PM-JAY (September 2018) gives cover of Rs 5 lakh per family per year for secondary and tertiary hospitalisation."
+        ]
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-184",
+      "subtype": "banking-history",
+      "difficulty": "easy",
+      "prompt": "The demonetisation of the old Rs 500 and Rs 1,000 notes was announced on:",
+      "options": [
+        "1 April 2017",
+        "8 November 2017",
+        "1 July 2017",
+        "8 November 2016",
+        "15 August 2016"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "On 8 November 2016 the old Rs 500 and Rs 1,000 notes ceased to be legal tender from midnight."
+        ]
+      },
+      "tags": [
+        "ga:currency"
+      ]
+    },
+    {
+      "key": "ba-185",
+      "subtype": "digital-fraud",
+      "difficulty": "easy",
+      "prompt": "The fraud in which a criminal tricks a customer through a phone call to reveal OTP or card details is called:",
+      "options": [
+        "Phishing",
+        "Smishing",
+        "Skimming",
+        "Spoofing",
+        "Vishing"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Vishing is voice phishing over a phone call; phishing uses email/websites and smishing uses SMS."
+        ],
+        "trap": "Smishing is through SMS, not calls."
+      },
+      "tags": [
+        "ga:fraud"
+      ]
+    },
+    {
+      "key": "ba-186",
+      "subtype": "digital-fraud",
+      "difficulty": "easy",
+      "prompt": "Copying card data at an ATM using a hidden device on the card slot is called:",
+      "options": [
+        "Vishing",
+        "Phishing",
+        "Skimming",
+        "SIM swap",
+        "Tokenisation"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Skimming captures the magnetic-stripe data of a card through a device fitted on the ATM or POS slot."
+        ]
+      },
+      "tags": [
+        "ga:fraud"
+      ]
+    },
+    {
+      "key": "ba-187",
+      "subtype": "banking-terms",
+      "difficulty": "easy",
+      "prompt": "A CIBIL credit score lies in the range:",
+      "options": [
+        "0 to 100",
+        "300 to 900",
+        "100 to 1000",
+        "1 to 10",
+        "500 to 1500"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The TransUnion CIBIL score ranges from 300 to 900; a higher score indicates better creditworthiness."
+        ]
+      },
+      "tags": [
+        "ga:credit"
+      ]
+    },
+    {
+      "key": "ba-188",
+      "subtype": "international",
+      "difficulty": "easy",
+      "prompt": "The International Monetary Fund and the World Bank were created at which 1944 conference?",
+      "options": [
+        "Yalta Conference",
+        "Paris Peace Conference",
+        "Potsdam Conference",
+        "Bretton Woods Conference",
+        "Havana Conference"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Both institutions were set up at the Bretton Woods Conference (USA) in July 1944."
+        ]
+      },
+      "tags": [
+        "ga:international"
+      ]
+    },
+    {
+      "key": "ba-189",
+      "subtype": "cheques",
+      "difficulty": "medium",
+      "prompt": "Dishonour of a cheque for insufficient funds is a criminal offence under which section of the Negotiable Instruments Act, 1881?",
+      "options": [
+        "Section 13",
+        "Section 87",
+        "Section 420",
+        "Section 6",
+        "Section 138"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Section 138 makes dishonour of a cheque for insufficiency of funds punishable with imprisonment up to 2 years, fine up to twice the cheque amount, or both."
+        ],
+        "trap": "Section 6 only defines a cheque."
+      },
+      "tags": [
+        "ga:negotiable-instruments"
+      ]
+    },
+    {
+      "key": "ba-190",
+      "subtype": "cheques",
+      "difficulty": "medium",
+      "prompt": "Under the Negotiable Instruments Act, 1881, a cheque is defined in:",
+      "options": [
+        "Section 4",
+        "Section 6",
+        "Section 5",
+        "Section 9",
+        "Section 138"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Section 4 defines a promissory note, Section 5 a bill of exchange and Section 6 a cheque."
+        ],
+        "trap": "Section 5 is the bill of exchange — a cheque is a special bill of exchange but has its own section."
+      },
+      "tags": [
+        "ga:negotiable-instruments"
+      ]
+    },
+    {
+      "key": "ba-191",
+      "subtype": "cheques",
+      "difficulty": "medium",
+      "prompt": "A promissory note has how many parties?",
+      "options": [
+        "Three — drawer, drawee and payee",
+        "One — the maker only",
+        "Four — maker, drawee, payee and endorser",
+        "Two — drawer and drawee",
+        "Two — maker and payee"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "A promissory note is a promise by the maker to pay the payee; a bill of exchange and a cheque have three parties."
+        ]
+      },
+      "tags": [
+        "ga:negotiable-instruments"
+      ]
+    },
+    {
+      "key": "ba-192",
+      "subtype": "cheques",
+      "difficulty": "medium",
+      "prompt": "A cheque with two parallel transverse lines and the words \"& Co.\" between them carries a:",
+      "options": [
+        "Special crossing",
+        "Account payee crossing",
+        "Not negotiable crossing",
+        "Restrictive endorsement",
+        "General crossing"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Two parallel lines, with or without \"& Co.\", form a general crossing: the cheque is paid only through a bank account."
+        ],
+        "trap": "Special crossing requires a bank's name between the lines."
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-193",
+      "subtype": "cheques",
+      "difficulty": "medium",
+      "prompt": "When the name of a particular bank is written across the face of a cheque, the crossing is called:",
+      "options": [
+        "General crossing",
+        "Double crossing",
+        "Special crossing",
+        "Not negotiable crossing",
+        "Open crossing"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "In a special crossing, the paying bank pays only to the bank named in the crossing."
+        ]
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-194",
+      "subtype": "cheques",
+      "difficulty": "medium",
+      "prompt": "An \"account payee\" crossing on a cheque means that the amount:",
+      "options": [
+        "Can be paid in cash to the payee",
+        "Can be paid to any bearer",
+        "Can be transferred by endorsement to anyone",
+        "Should be credited only to the account of the named payee",
+        "Must be paid within 7 days"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "An \"A/c payee\" crossing directs the collecting bank to credit the proceeds only to the payee's account."
+        ]
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-195",
+      "subtype": "money-market",
+      "difficulty": "medium",
+      "prompt": "Treasury bills issued by the Government of India currently have maturities of:",
+      "options": [
+        "30, 60 and 90 days",
+        "91, 182 and 364 days",
+        "91, 182 and 273 days",
+        "14, 91 and 182 days",
+        "182, 364 and 730 days"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "GoI T-bills are issued in three tenors: 91-day, 182-day and 364-day."
+        ]
+      },
+      "tags": [
+        "ga:money-market"
+      ]
+    },
+    {
+      "key": "ba-196",
+      "subtype": "money-market",
+      "difficulty": "medium",
+      "prompt": "Treasury bills are:",
+      "options": [
+        "Long-term bonds paying half-yearly interest",
+        "Zero-coupon instruments issued at a discount and redeemed at face value",
+        "Equity shares of the government",
+        "Instruments issued by commercial banks",
+        "Fixed deposits of the RBI"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "T-bills pay no coupon; the investor earns the difference between the discounted issue price and face value."
+        ]
+      },
+      "tags": [
+        "ga:money-market"
+      ]
+    },
+    {
+      "key": "ba-197",
+      "subtype": "money-market",
+      "difficulty": "medium",
+      "prompt": "A Certificate of Deposit (CD) is a money market instrument issued by:",
+      "options": [
+        "Only the Government of India",
+        "Corporates and NBFCs only",
+        "The RBI",
+        "State governments",
+        "Scheduled commercial banks and select All-India Financial Institutions"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "CDs are negotiable, unsecured deposit instruments issued by banks (and select AIFIs)."
+        ],
+        "trap": "Commercial Paper (CP) is the instrument issued by corporates."
+      },
+      "tags": [
+        "ga:money-market"
+      ]
+    },
+    {
+      "key": "ba-198",
+      "subtype": "money-market",
+      "difficulty": "medium",
+      "prompt": "In the inter-bank call money market, \"notice money\" refers to borrowing for:",
+      "options": [
+        "Overnight only",
+        "15 days to 1 year",
+        "1 to 3 years",
+        "Up to 91 days",
+        "2 to 14 days"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Call money is overnight; notice money is 2-14 days; term money is 15 days to 1 year."
+        ]
+      },
+      "tags": [
+        "ga:money-market"
+      ]
+    },
+    {
+      "key": "ba-199",
+      "subtype": "money-market",
+      "difficulty": "medium",
+      "prompt": "The money market deals in funds and instruments with a maturity of:",
+      "options": [
+        "More than one year",
+        "Exactly 5 years",
+        "Up to one year",
+        "Over 10 years",
+        "Only overnight"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Money market instruments are short-term (up to one year); the capital market handles longer-term funds."
+        ]
+      },
+      "tags": [
+        "ga:money-market"
+      ]
+    },
+    {
+      "key": "ba-200",
+      "subtype": "npa-recovery",
+      "difficulty": "medium",
+      "prompt": "Gross NPA minus provisions made for those NPAs gives:",
+      "options": [
+        "Provision Coverage Ratio",
+        "Net NPA",
+        "Capital adequacy",
+        "Standard assets",
+        "Restructured assets"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Net NPA = Gross NPA - provisions held against them."
+        ]
+      },
+      "tags": [
+        "ga:npa"
+      ]
+    },
+    {
+      "key": "ba-201",
+      "subtype": "npa-recovery",
+      "difficulty": "medium",
+      "prompt": "Asset Reconstruction Companies (ARCs) in India are registered with RBI under which Act?",
+      "options": [
+        "Banking Regulation Act, 1949",
+        "Companies Act, 2013",
+        "IBC, 2016",
+        "RDDBFI Act, 1993",
+        "SARFAESI Act, 2002"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "ARCs are registered and regulated by RBI under Section 3 of the SARFAESI Act, 2002."
+        ]
+      },
+      "tags": [
+        "ga:npa"
+      ]
+    },
+    {
+      "key": "ba-202",
+      "subtype": "npa-recovery",
+      "difficulty": "medium",
+      "prompt": "The practice of granting fresh loans to a borrower to repay old dues so that the account does not turn NPA is called:",
+      "options": [
+        "Window dressing",
+        "Evergreening",
+        "Haircut",
+        "Securitisation",
+        "Netting"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Evergreening hides stress by rolling over or refinancing bad loans."
+        ],
+        "trap": "Window dressing is temporarily improving the balance sheet at a reporting date."
+      },
+      "tags": [
+        "ga:npa"
+      ]
+    },
+    {
+      "key": "ba-203",
+      "subtype": "npa-recovery",
+      "difficulty": "medium",
+      "prompt": "The National Asset Reconstruction Company Ltd (NARCL), often called India's \"bad bank\", was incorporated in:",
+      "options": [
+        "2021",
+        "2016",
+        "2019",
+        "2023",
+        "2014"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "NARCL was incorporated in July 2021 to acquire large stressed assets from banks."
+        ]
+      },
+      "tags": [
+        "ga:npa"
+      ]
+    },
+    {
+      "key": "ba-204",
+      "subtype": "basel",
+      "difficulty": "medium",
+      "prompt": "Basel I norms were issued by the Basel Committee in:",
+      "options": [
+        "1974",
+        "1988",
+        "1996",
+        "2004",
+        "2010"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Basel I (1988) introduced the 8% minimum capital to risk-weighted assets standard; Basel II came in 2004 and Basel III in 2010."
+        ]
+      },
+      "tags": [
+        "ga:basel"
+      ]
+    },
+    {
+      "key": "ba-205",
+      "subtype": "basel",
+      "difficulty": "medium",
+      "prompt": "Under the Basel framework, Pillar 3 refers to:",
+      "options": [
+        "Minimum capital requirement",
+        "Supervisory review process",
+        "Liquidity coverage",
+        "Leverage ratio",
+        "Market discipline"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The three pillars are: 1 minimum capital, 2 supervisory review, 3 market discipline (disclosure)."
+        ]
+      },
+      "tags": [
+        "ga:basel"
+      ]
+    },
+    {
+      "key": "ba-206",
+      "subtype": "kyc-aml",
+      "difficulty": "medium",
+      "prompt": "Suspicious Transaction Reports (STRs) are filed by banks with:",
+      "options": [
+        "FIU-IND",
+        "CBI",
+        "SEBI",
+        "Enforcement Directorate directly",
+        "CIBIL"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Banks report suspicious and cash transactions to the Financial Intelligence Unit-India under PMLA."
+        ]
+      },
+      "tags": [
+        "ga:aml"
+      ]
+    },
+    {
+      "key": "ba-207",
+      "subtype": "kyc-aml",
+      "difficulty": "medium",
+      "prompt": "Which law is India's primary legislation against money laundering?",
+      "options": [
+        "FEMA, 1999",
+        "Benami Transactions Act, 1988",
+        "Prevention of Money Laundering Act, 2002",
+        "Banking Regulation Act, 1949",
+        "Payment and Settlement Systems Act, 2007"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "PMLA 2002 criminalises money laundering and imposes KYC and reporting obligations on banks."
+        ],
+        "trap": "FEMA deals with foreign exchange, not money laundering."
+      },
+      "tags": [
+        "ga:aml"
+      ]
+    },
+    {
+      "key": "ba-208",
+      "subtype": "grievance",
+      "difficulty": "medium",
+      "prompt": "Under the RBI Integrated Ombudsman Scheme, a customer can approach the Ombudsman if the bank does not reply to the complaint within:",
+      "options": [
+        "7 days",
+        "30 days",
+        "15 days",
+        "60 days",
+        "90 days"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "If the regulated entity rejects the complaint, fails to reply within 30 days, or the reply is unsatisfactory, the customer can go to the RBI Ombudsman."
+        ]
+      },
+      "tags": [
+        "ga:ombudsman"
+      ]
+    },
+    {
+      "key": "ba-209",
+      "subtype": "grievance",
+      "difficulty": "medium",
+      "prompt": "The first Banking Ombudsman Scheme in India was introduced by RBI in:",
+      "options": [
+        "1949",
+        "1985",
+        "2006",
+        "1995",
+        "2021"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The Banking Ombudsman Scheme was first notified in 1995; it was revised in 2002, 2006 and 2017, and integrated in 2021."
+        ],
+        "trap": "2021 is the integrated scheme, not the first one."
+      },
+      "tags": [
+        "ga:ombudsman"
+      ]
+    },
+    {
+      "key": "ba-210",
+      "subtype": "deposit-insurance",
+      "difficulty": "medium",
+      "prompt": "DICGC insures a depositor's deposits (principal and interest) in a bank up to:",
+      "options": [
+        "Rs 1 lakh per depositor per bank",
+        "Rs 5 lakh per depositor across all banks",
+        "Rs 10 lakh per account",
+        "Rs 5 lakh per depositor per bank",
+        "Rs 2 lakh per account"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Cover is Rs 5 lakh per depositor per bank, raised from Rs 1 lakh w.e.f. 4 February 2020. Source: https://www.dicgc.org.in/guide-to-deposit-insurance"
+        ],
+        "trap": "The limit is per bank, not across all banks."
+      },
+      "tags": [
+        "ga:dicgc"
+      ]
+    },
+    {
+      "key": "ba-211",
+      "subtype": "insurance-pension",
+      "difficulty": "medium",
+      "prompt": "Which principle of insurance requires both parties to disclose all material facts honestly?",
+      "options": [
+        "Indemnity",
+        "Utmost good faith (uberrimae fidei)",
+        "Subrogation",
+        "Contribution",
+        "Proximate cause"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Utmost good faith obliges the proposer and insurer to disclose all material facts."
+        ]
+      },
+      "tags": [
+        "ga:insurance"
+      ]
+    },
+    {
+      "key": "ba-212",
+      "subtype": "insurance-pension",
+      "difficulty": "medium",
+      "prompt": "A term insurance policy:",
+      "options": [
+        "Always returns all premiums on maturity",
+        "Is an investment-linked policy",
+        "Covers only health expenses",
+        "Pays a benefit only if the insured dies during the policy term",
+        "Pays a monthly pension after 60"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Term insurance is pure risk cover with no maturity benefit if the insured survives the term."
+        ]
+      },
+      "tags": [
+        "ga:insurance"
+      ]
+    },
+    {
+      "key": "ba-213",
+      "subtype": "insurance-pension",
+      "difficulty": "medium",
+      "prompt": "The Insurance Act, the principal law governing insurance business in India, was enacted in:",
+      "options": [
+        "1956",
+        "1972",
+        "1999",
+        "1949",
+        "1938"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The Insurance Act, 1938 is the main insurance law; LIC came in 1956 and IRDA Act in 1999."
+        ]
+      },
+      "tags": [
+        "ga:insurance"
+      ]
+    },
+    {
+      "key": "ba-214",
+      "subtype": "capital-market",
+      "difficulty": "medium",
+      "prompt": "In IPO applications, ASBA stands for:",
+      "options": [
+        "Automated Share Bidding Application",
+        "Allotment Subject to Bank Approval",
+        "Application for Shares By Account",
+        "Approved Share Bidding Amount",
+        "Application Supported by Blocked Amount"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Under ASBA, the application money stays in the investor's account and is only blocked until allotment."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-215",
+      "subtype": "capital-market",
+      "difficulty": "medium",
+      "prompt": "FPO in the capital market stands for:",
+      "options": [
+        "First Public Offer",
+        "Follow-on Public Offer",
+        "Foreign Portfolio Offer",
+        "Fixed Price Offer",
+        "Final Public Offer"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "An FPO is a further issue of shares by a company that is already listed."
+        ],
+        "trap": "The first public issue is the IPO."
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-216",
+      "subtype": "capital-market",
+      "difficulty": "medium",
+      "prompt": "The Bombay Stock Exchange, Asia's oldest stock exchange, was established in:",
+      "options": [
+        "1875",
+        "1947",
+        "1992",
+        "1857",
+        "1908"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "BSE was established in 1875 as the Native Share and Stock Brokers' Association."
+        ],
+        "trap": "1992 is the year NSE was set up."
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-217",
+      "subtype": "capital-market",
+      "difficulty": "medium",
+      "prompt": "SEBI was set up in 1988 and got statutory powers in:",
+      "options": [
+        "1992",
+        "1988",
+        "1991",
+        "1995",
+        "2000"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "SEBI was constituted in 1988 and became a statutory body under the SEBI Act, 1992."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-218",
+      "subtype": "capital-market",
+      "difficulty": "medium",
+      "prompt": "An American Depository Receipt (ADR) allows a foreign company's shares to be traded in:",
+      "options": [
+        "The United Kingdom",
+        "The United States",
+        "Luxembourg",
+        "Singapore",
+        "Japan"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "ADRs are issued and traded in the US; GDRs are traded in other international markets such as London and Luxembourg."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-219",
+      "subtype": "payment-systems",
+      "difficulty": "medium",
+      "prompt": "The National Automated Clearing House (NACH) of NPCI replaced which earlier system for bulk and repetitive payments?",
+      "options": [
+        "RTGS",
+        "SWIFT",
+        "Electronic Clearing Service (ECS)",
+        "Cheque Truncation System",
+        "IMPS"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "NACH replaced ECS for bulk credits (salary, pension, dividend) and debits (EMIs, SIPs)."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-220",
+      "subtype": "payment-systems",
+      "difficulty": "medium",
+      "prompt": "When RBI first permitted linking of credit cards to UPI in 2022, which credit cards were allowed?",
+      "options": [
+        "Visa credit cards",
+        "RuPay credit cards",
+        "Mastercard credit cards",
+        "American Express credit cards",
+        "Any credit card"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "In June 2022 RBI allowed credit cards to be linked to UPI, beginning with RuPay credit cards."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-221",
+      "subtype": "payment-systems",
+      "difficulty": "medium",
+      "prompt": "The machine used by Business Correspondents to provide basic banking services such as cash withdrawal through Aadhaar authentication is called:",
+      "options": [
+        "White label ATM",
+        "Cash recycler",
+        "Passbook printer",
+        "Kiosk ATM",
+        "Micro ATM"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Micro ATMs are hand-held POS devices used by BC agents for AePS and card transactions."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-222",
+      "subtype": "schemes",
+      "difficulty": "medium",
+      "prompt": "Under Pradhan Mantri Mudra Yojana, the \"Shishu\" category covers loans of up to:",
+      "options": [
+        "Rs 50,000",
+        "Rs 10,000",
+        "Rs 1 lakh",
+        "Rs 5 lakh",
+        "Rs 25,000"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Shishu covers loans up to Rs 50,000; Kishore Rs 50,000 to 5 lakh; Tarun Rs 5 to 10 lakh."
+        ]
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-223",
+      "subtype": "schemes",
+      "difficulty": "medium",
+      "prompt": "The annual premium under Pradhan Mantri Suraksha Bima Yojana (PMSBY) is:",
+      "options": [
+        "Rs 12",
+        "Rs 436",
+        "Rs 330",
+        "Rs 20",
+        "Rs 100"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "PMSBY accident cover costs Rs 20 a year (revised from Rs 12 in 2022)."
+        ],
+        "trap": "Rs 436 is the PMJJBY premium."
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-224",
+      "subtype": "schemes",
+      "difficulty": "medium",
+      "prompt": "Stand-Up India provides bank loans between Rs 10 lakh and Rs 1 crore to:",
+      "options": [
+        "SC/ST and women entrepreneurs for greenfield enterprises",
+        "Only farmers for crop production",
+        "Street vendors",
+        "Students for higher education",
+        "Ex-servicemen"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Stand-Up India (5 April 2016) supports at least one SC/ST and one woman borrower per bank branch."
+        ]
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-225",
+      "subtype": "schemes",
+      "difficulty": "medium",
+      "prompt": "The Kisan Credit Card scheme was introduced in 1998 on the recommendation of:",
+      "options": [
+        "Narasimham Committee",
+        "R.V. Gupta Committee",
+        "Raghuram Rajan Committee",
+        "Nachiket Mor Committee",
+        "Tandon Committee"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "KCC was introduced in August 1998 based on the R.V. Gupta Committee report."
+        ]
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-226",
+      "subtype": "cooperative-banks",
+      "difficulty": "medium",
+      "prompt": "The short-term rural cooperative credit structure in most states is three-tier. Which tier works at the village level?",
+      "options": [
+        "District Central Cooperative Banks",
+        "State Cooperative Banks",
+        "Urban Cooperative Banks",
+        "Primary Agricultural Credit Societies (PACS)",
+        "Regional Rural Banks"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The three tiers: State Cooperative Bank (state), District Central Cooperative Bank (district), PACS (village)."
+        ]
+      },
+      "tags": [
+        "ga:cooperative"
+      ]
+    },
+    {
+      "key": "ba-227",
+      "subtype": "forex",
+      "difficulty": "medium",
+      "prompt": "FEMA, which governs foreign exchange in India, replaced which earlier law?",
+      "options": [
+        "PMLA, 2002",
+        "RBI Act, 1934",
+        "FERA, 1973",
+        "Customs Act, 1962",
+        "SARFAESI Act, 2002"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The Foreign Exchange Management Act, 1999 replaced the Foreign Exchange Regulation Act, 1973."
+        ]
+      },
+      "tags": [
+        "ga:forex"
+      ]
+    },
+    {
+      "key": "ba-228",
+      "subtype": "international",
+      "difficulty": "medium",
+      "prompt": "The Asian Infrastructure Investment Bank (AIIB) is headquartered in:",
+      "options": [
+        "Beijing",
+        "Shanghai",
+        "Manila",
+        "Singapore",
+        "Tokyo"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "AIIB is headquartered in Beijing."
+        ],
+        "trap": "Shanghai hosts the New Development Bank and Manila hosts ADB."
+      },
+      "tags": [
+        "ga:international"
+      ]
+    },
+    {
+      "key": "ba-229",
+      "subtype": "npa-recovery",
+      "difficulty": "hard",
+      "prompt": "Under Section 13(2) of the SARFAESI Act, a secured creditor must give the defaulting borrower a notice to repay within:",
+      "options": [
+        "30 days",
+        "15 days",
+        "90 days",
+        "180 days",
+        "60 days"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Section 13(2) requires a 60-day demand notice before the lender can take possession of the secured asset under Section 13(4)."
+        ],
+        "trap": "90 days is the NPA overdue norm, not the notice period."
+      },
+      "tags": [
+        "ga:sarfaesi"
+      ]
+    },
+    {
+      "key": "ba-230",
+      "subtype": "npa-recovery",
+      "difficulty": "hard",
+      "prompt": "Under the IBC, 2016, the corporate insolvency resolution process (including extensions and litigation) must be completed within an outer limit of:",
+      "options": [
+        "330 days",
+        "180 days",
+        "270 days",
+        "90 days",
+        "365 days"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "CIRP is to be completed in 180 days, extendable by 90 days, with an overall outer limit of 330 days including litigation (2019 amendment)."
+        ],
+        "trap": "180 days is the normal period, not the outer limit."
+      },
+      "tags": [
+        "ga:ibc"
+      ]
+    },
+    {
+      "key": "ba-231",
+      "subtype": "npa-recovery",
+      "difficulty": "hard",
+      "prompt": "Since 2018, the minimum amount of debt for which a bank can approach a Debts Recovery Tribunal is:",
+      "options": [
+        "Rs 10 lakh",
+        "Rs 1 lakh",
+        "Rs 20 lakh",
+        "Rs 50 lakh",
+        "Rs 1 crore"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The pecuniary limit for filing before DRTs was raised from Rs 10 lakh to Rs 20 lakh in September 2018."
+        ]
+      },
+      "tags": [
+        "ga:drt"
+      ]
+    },
+    {
+      "key": "ba-232",
+      "subtype": "npa-recovery",
+      "difficulty": "hard",
+      "prompt": "In the CAMELS rating system used for bank supervision, \"S\" stands for:",
+      "options": [
+        "Solvency",
+        "Sensitivity to market risk",
+        "Systems and controls",
+        "Size of the bank",
+        "Supervisory compliance"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "CAMELS = Capital adequacy, Asset quality, Management, Earnings, Liquidity, Sensitivity to market risk."
+        ]
+      },
+      "tags": [
+        "ga:supervision"
+      ]
+    },
+    {
+      "key": "ba-233",
+      "subtype": "npa-recovery",
+      "difficulty": "hard",
+      "prompt": "CRILC, set up by RBI in 2014, collects information on borrowers with aggregate exposure of:",
+      "options": [
+        "Rs 1 crore and above",
+        "Rs 50 lakh and above",
+        "Rs 5 crore and above",
+        "Rs 100 crore and above",
+        "Rs 25 crore and above"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The Central Repository of Information on Large Credits captures exposures of Rs 5 crore and above."
+        ]
+      },
+      "tags": [
+        "ga:credit"
+      ]
+    },
+    {
+      "key": "ba-234",
+      "subtype": "basel",
+      "difficulty": "hard",
+      "prompt": "Which of the following is part of Tier 2 capital of a bank?",
+      "options": [
+        "Paid-up equity capital",
+        "Statutory reserves",
+        "Subordinated debt",
+        "Share premium",
+        "Disclosed free reserves"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Tier 2 (supplementary) capital includes subordinated debt, general provisions and (discounted) revaluation reserves; equity and disclosed reserves are Tier 1."
+        ]
+      },
+      "tags": [
+        "ga:basel"
+      ]
+    },
+    {
+      "key": "ba-235",
+      "subtype": "kyc-aml",
+      "difficulty": "hard",
+      "prompt": "The Prevention of Money Laundering Act, 2002 came into force on:",
+      "options": [
+        "1 April 2002",
+        "1 January 2003",
+        "26 January 2002",
+        "1 July 2017",
+        "1 July 2005"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "PMLA was enacted in 2003 (Act of 2002) and came into force on 1 July 2005."
+        ]
+      },
+      "tags": [
+        "ga:aml"
+      ]
+    },
+    {
+      "key": "ba-236",
+      "subtype": "kyc-aml",
+      "difficulty": "hard",
+      "prompt": "FIU-IND (Financial Intelligence Unit-India) functions under:",
+      "options": [
+        "Reserve Bank of India",
+        "Ministry of Home Affairs",
+        "Department of Financial Services",
+        "Department of Revenue, Ministry of Finance",
+        "SEBI"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "FIU-IND, set up in 2004, is an independent body reporting to the Economic Intelligence Council and is administratively under the Department of Revenue."
+        ]
+      },
+      "tags": [
+        "ga:aml"
+      ]
+    },
+    {
+      "key": "ba-237",
+      "subtype": "kyc-aml",
+      "difficulty": "hard",
+      "prompt": "Under PMLA rules, banks must report all cash transactions (or a series of integrally connected cash transactions in a month) of value more than:",
+      "options": [
+        "Rs 2 lakh",
+        "Rs 10 lakh",
+        "Rs 50,000",
+        "Rs 5 lakh",
+        "Rs 1 crore"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Cash Transaction Reports (CTRs) cover cash transactions above Rs 10 lakh or integrally connected series exceeding it within a month."
+        ]
+      },
+      "tags": [
+        "ga:aml"
+      ]
+    },
+    {
+      "key": "ba-238",
+      "subtype": "kyc-aml",
+      "difficulty": "hard",
+      "prompt": "The Central KYC Records Registry (CKYCR) is managed by:",
+      "options": [
+        "UIDAI",
+        "NPCI",
+        "CERSAI",
+        "RBI",
+        "CIBIL"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "CKYCR is operated by the Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI)."
+        ]
+      },
+      "tags": [
+        "ga:kyc"
+      ]
+    },
+    {
+      "key": "ba-239",
+      "subtype": "digital-fraud",
+      "difficulty": "hard",
+      "prompt": "Under RBI's customer protection framework (2017), a customer has zero liability for an unauthorised electronic transaction (third-party breach) if it is reported to the bank within:",
+      "options": [
+        "7 working days",
+        "24 hours",
+        "3 working days",
+        "10 working days",
+        "30 days"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Reporting within 3 working days gives zero liability; 4-7 working days gives limited liability; beyond that, as per the bank's board policy."
+        ]
+      },
+      "tags": [
+        "ga:fraud"
+      ]
+    },
+    {
+      "key": "ba-240",
+      "subtype": "digital-fraud",
+      "difficulty": "hard",
+      "prompt": "Under RBI's Turn Around Time framework for failed transactions (2019), if a failed ATM withdrawal is not reversed within T+5 days, the bank must pay compensation of:",
+      "options": [
+        "Rs 50 per day of delay",
+        "Rs 500 flat",
+        "Rs 25 per day of delay",
+        "Rs 100 per day of delay",
+        "Rs 1,000 flat"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The harmonised TAT framework requires auto-reversal by T+5 days and Rs 100 per day compensation for delay beyond that."
+        ]
+      },
+      "tags": [
+        "ga:fraud"
+      ]
+    },
+    {
+      "key": "ba-241",
+      "subtype": "digital-fraud",
+      "difficulty": "hard",
+      "prompt": "RBI's card-on-file tokenisation (CoFT) norms, under which merchants cannot store card details, came into effect from:",
+      "options": [
+        "1 January 2021",
+        "1 October 2022",
+        "1 April 2023",
+        "1 July 2020",
+        "15 August 2022"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "From 1 October 2022, merchants had to replace stored card data with tokens."
+        ]
+      },
+      "tags": [
+        "ga:cards"
+      ]
+    },
+    {
+      "key": "ba-242",
+      "subtype": "digital-fraud",
+      "difficulty": "hard",
+      "prompt": "\"Sachet\", a portal for filing complaints about illegal deposit-taking and unauthorised collection of money, is run by:",
+      "options": [
+        "SEBI",
+        "Reserve Bank of India",
+        "Ministry of Home Affairs",
+        "NPCI",
+        "CBI"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Sachet (sachet.rbi.org.in) is RBI's portal for complaints about illegal money-pooling and unregulated deposit schemes."
+        ]
+      },
+      "tags": [
+        "ga:fraud"
+      ]
+    },
+    {
+      "key": "ba-243",
+      "subtype": "accounts",
+      "difficulty": "hard",
+      "prompt": "Unclaimed deposits that remain inoperative for 10 years are transferred by banks to:",
+      "options": [
+        "Consolidated Fund of India",
+        "DICGC",
+        "Investor Education and Protection Fund",
+        "Depositor Education and Awareness (DEA) Fund",
+        "Prime Minister's National Relief Fund"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Under Section 26A of the Banking Regulation Act, unclaimed deposits of 10 years go to the DEA Fund set up by RBI in 2014."
+        ],
+        "trap": "IEPF receives unclaimed dividends and shares of companies, not bank deposits."
+      },
+      "tags": [
+        "ga:accounts"
+      ]
+    },
+    {
+      "key": "ba-244",
+      "subtype": "accounts",
+      "difficulty": "hard",
+      "prompt": "UDGAM, launched by RBI in 2023, is a portal that helps the public to:",
+      "options": [
+        "File complaints against banks",
+        "Apply for a home loan",
+        "Check their CIBIL score",
+        "Search their unclaimed deposits across multiple banks",
+        "Register for the e-Rupee"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "UDGAM (Unclaimed Deposits - Gateway to Access inforMation) is a centralised web portal for searching unclaimed deposits."
+        ]
+      },
+      "tags": [
+        "ga:accounts"
+      ]
+    },
+    {
+      "key": "ba-245",
+      "subtype": "accounts",
+      "difficulty": "hard",
+      "prompt": "When a customer keeps valuables in a bank locker, the relationship between the bank and the customer is that of:",
+      "options": [
+        "Debtor and creditor",
+        "Bailor and bailee",
+        "Trustee and beneficiary",
+        "Principal and agent",
+        "Lessor and lessee"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "In safe deposit lockers, the bank lets out space: lessor-lessee. In deposits it is debtor-creditor; in safe custody of sealed articles it is bailee-bailor."
+        ]
+      },
+      "tags": [
+        "ga:banker-customer"
+      ]
+    },
+    {
+      "key": "ba-246",
+      "subtype": "cheques",
+      "difficulty": "hard",
+      "prompt": "Under the NI Act, a \"holder in due course\" is defined in:",
+      "options": [
+        "Section 8",
+        "Section 9",
+        "Section 13",
+        "Section 138",
+        "Section 87"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Section 9 defines holder in due course; Section 8 defines a holder."
+        ],
+        "trap": "Section 8 is the plain \"holder\"."
+      },
+      "tags": [
+        "ga:negotiable-instruments"
+      ]
+    },
+    {
+      "key": "ba-247",
+      "subtype": "cheques",
+      "difficulty": "hard",
+      "prompt": "An endorsement in which the endorser signs only his name on the back of an order cheque, without naming an endorsee, is a:",
+      "options": [
+        "Special endorsement",
+        "Blank (general) endorsement, making the cheque payable to bearer",
+        "Restrictive endorsement",
+        "Sans recourse endorsement",
+        "Conditional endorsement"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "A blank endorsement specifies no endorsee and converts the instrument into one payable to bearer."
+        ]
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-248",
+      "subtype": "cheques",
+      "difficulty": "hard",
+      "prompt": "A garnishee order received by a bank is:",
+      "options": [
+        "An RBI instruction to freeze an NPA account",
+        "A customer's instruction to stop payment",
+        "A court order attaching the money of a judgment debtor held by the bank",
+        "A notice from the income-tax department for TDS",
+        "A demand notice under SARFAESI"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "A garnishee order (Order 21, CPC) directs the bank to hold the debtor's funds for the judgment creditor."
+        ]
+      },
+      "tags": [
+        "ga:cheques"
+      ]
+    },
+    {
+      "key": "ba-249",
+      "subtype": "payment-systems",
+      "difficulty": "hard",
+      "prompt": "Under \"One Nation One Grid\", RBI asked banks to bring all branches under the Cheque Truncation System by:",
+      "options": [
+        "March 2019",
+        "December 2019",
+        "September 2021",
+        "March 2023",
+        "January 2018"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "RBI directed that CTS be extended to all bank branches across the country by end-September 2021."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-250",
+      "subtype": "payment-systems",
+      "difficulty": "hard",
+      "prompt": "India's UPI was linked with Singapore's PayNow for cross-border remittances in:",
+      "options": [
+        "April 2016",
+        "August 2021",
+        "November 2019",
+        "February 2023",
+        "June 2025"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The UPI-PayNow linkage was launched on 21 February 2023."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-251",
+      "subtype": "payment-systems",
+      "difficulty": "hard",
+      "prompt": "The first White Label ATM in India, \"Indicash\", was launched in 2013 by:",
+      "options": [
+        "Tata Communications Payment Solutions",
+        "State Bank of India",
+        "NPCI",
+        "Euronet",
+        "India Post"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "White label ATMs are owned and run by non-bank entities; Indicash by Tata Communications was the first (2013)."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-252",
+      "subtype": "payment-systems",
+      "difficulty": "hard",
+      "prompt": "In a \"brown label ATM\":",
+      "options": [
+        "The ATM is owned and run by a non-bank under RBI authorisation",
+        "Only deposits can be made",
+        "The hardware and lease are owned by a service provider, while cash management and network connectivity are provided by a sponsor bank",
+        "It is installed only in rural areas by RRBs",
+        "It dispenses only foreign currency"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Brown label ATMs are outsourced by a bank: the vendor owns the machine, the bank brands it and handles cash and connectivity."
+        ],
+        "trap": "Non-bank ownership and operation describes a white label ATM."
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-253",
+      "subtype": "payment-systems",
+      "difficulty": "hard",
+      "prompt": "A Legal Entity Identifier (LEI) is a code of how many characters?",
+      "options": [
+        "11",
+        "12",
+        "16",
+        "20",
+        "9"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "LEI is a 20-character alphanumeric code; RBI requires it for RTGS and NEFT payments of Rs 50 crore and above by entities."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-254",
+      "subtype": "money-market",
+      "difficulty": "hard",
+      "prompt": "The Collateralised Borrowing and Lending Obligation (CBLO) segment was replaced in November 2018 by:",
+      "options": [
+        "Call money market",
+        "Market repo",
+        "Commercial paper",
+        "Tri-party repo (TREPS)",
+        "Ways and Means Advances"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "CCIL discontinued CBLO and launched TREPS (Tri-party Repo Dealing and Settlement) in November 2018."
+        ]
+      },
+      "tags": [
+        "ga:money-market"
+      ]
+    },
+    {
+      "key": "ba-255",
+      "subtype": "money-market",
+      "difficulty": "hard",
+      "prompt": "Ways and Means Advances (WMA) given by RBI are meant to:",
+      "options": [
+        "Fund long-term infrastructure projects",
+        "Recapitalise public sector banks",
+        "Meet temporary mismatches in the receipts and payments of the government",
+        "Lend to banks overnight",
+        "Buy foreign exchange"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "WMA are temporary advances by RBI to the Centre and states to bridge short-term cash mismatches."
+        ]
+      },
+      "tags": [
+        "ga:money-market"
+      ]
+    },
+    {
+      "key": "ba-256",
+      "subtype": "capital-market",
+      "difficulty": "hard",
+      "prompt": "Masala bonds are:",
+      "options": [
+        "Dollar bonds issued in India",
+        "Bonds issued only by spice exporters",
+        "Gold-backed bonds issued by RBI",
+        "Tax-free bonds of state governments",
+        "Rupee-denominated bonds issued outside India"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Masala bonds are rupee-denominated bonds sold abroad, so the currency risk is borne by the investor; IFC issued the first one in 2014."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-257",
+      "subtype": "capital-market",
+      "difficulty": "hard",
+      "prompt": "India's equity markets moved fully to T+1 settlement in:",
+      "options": [
+        "April 2016",
+        "October 2020",
+        "January 2023",
+        "July 2024",
+        "March 2022"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The phased transition to T+1 settlement for all stocks was completed on 27 January 2023."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-258",
+      "subtype": "capital-market",
+      "difficulty": "hard",
+      "prompt": "The \"green shoe option\" in a public issue refers to:",
+      "options": [
+        "Issue of shares to environmental funds",
+        "A discount for retail investors",
+        "A lock-in on promoter shares",
+        "An over-allotment option to stabilise the post-listing share price",
+        "Bonus shares issued after listing"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The green shoe option lets the issuer over-allot shares (usually up to 15%) and use the money to support the price after listing."
+        ]
+      },
+      "tags": [
+        "ga:capital-market"
+      ]
+    },
+    {
+      "key": "ba-259",
+      "subtype": "insurance-pension",
+      "difficulty": "hard",
+      "prompt": "General insurance business in India was nationalised by the General Insurance Business (Nationalisation) Act of:",
+      "options": [
+        "1956",
+        "1972",
+        "1969",
+        "1980",
+        "1999"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "GIBNA 1972 nationalised general insurance (effective 1 January 1973); life insurance was nationalised in 1956."
+        ]
+      },
+      "tags": [
+        "ga:insurance"
+      ]
+    },
+    {
+      "key": "ba-260",
+      "subtype": "insurance-pension",
+      "difficulty": "hard",
+      "prompt": "Which committee (1993) recommended opening up the insurance sector to private players?",
+      "options": [
+        "Narasimham Committee",
+        "Tandon Committee",
+        "Chakravarty Committee",
+        "Malhotra Committee",
+        "Rangarajan Committee"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The R.N. Malhotra Committee recommended insurance reforms, leading to the IRDA Act, 1999."
+        ]
+      },
+      "tags": [
+        "ga:insurance"
+      ]
+    },
+    {
+      "key": "ba-261",
+      "subtype": "insurance-pension",
+      "difficulty": "hard",
+      "prompt": "The National Pension System was first made mandatory for new Central Government employees (except armed forces) joining on or after:",
+      "options": [
+        "1 April 2009",
+        "1 June 2015",
+        "1 April 2025",
+        "1 January 2004",
+        "1 January 2000"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "NPS applied to new central government recruits from 1 January 2004; it was opened to all citizens in 2009."
+        ],
+        "trap": "1 April 2025 is the start of the Unified Pension Scheme."
+      },
+      "tags": [
+        "ga:pension"
+      ]
+    },
+    {
+      "key": "ba-262",
+      "subtype": "committees",
+      "difficulty": "hard",
+      "prompt": "The Tandon Committee (1974) is associated with:",
+      "options": [
+        "Insurance sector reforms",
+        "Inflation targeting",
+        "Payments banks",
+        "Bank nationalisation",
+        "Working capital finance by banks"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The P.L. Tandon Committee framed norms for bank lending for working capital (Maximum Permissible Bank Finance)."
+        ]
+      },
+      "tags": [
+        "ga:committees"
+      ]
+    },
+    {
+      "key": "ba-263",
+      "subtype": "committees",
+      "difficulty": "hard",
+      "prompt": "The RBI committee chaired by Urjit Patel (2014) recommended:",
+      "options": [
+        "Setting up small finance banks",
+        "Merger of SBI associates",
+        "Reviewing the economic capital framework of RBI",
+        "Customer service in banks",
+        "Flexible inflation targeting with CPI as the nominal anchor"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "The Expert Committee to Revise and Strengthen the Monetary Policy Framework (Urjit Patel) recommended CPI-based inflation targeting."
+        ],
+        "trap": "The economic capital framework review was by the Bimal Jalan Committee (2019)."
+      },
+      "tags": [
+        "ga:committees"
+      ]
+    },
+    {
+      "key": "ba-264",
+      "subtype": "committees",
+      "difficulty": "hard",
+      "prompt": "The Bimal Jalan Committee (2019) was set up to review:",
+      "options": [
+        "The economic capital framework of the RBI",
+        "Bank nationalisation",
+        "Priority sector lending",
+        "Payments banks",
+        "The Banking Ombudsman Scheme"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "It recommended the RBI's surplus distribution and reserve (contingent risk buffer) policy."
+        ]
+      },
+      "tags": [
+        "ga:committees"
+      ]
+    },
+    {
+      "key": "ba-265",
+      "subtype": "currency",
+      "difficulty": "hard",
+      "prompt": "Which of the following note printing presses is owned by the RBI through its subsidiary BRBNMPL?",
+      "options": [
+        "Nashik",
+        "Dewas",
+        "Noida",
+        "Salboni",
+        "Hyderabad"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "BRBNMPL presses are at Mysuru and Salboni; Nashik and Dewas presses belong to SPMCIL (Government of India)."
+        ],
+        "trap": "Noida and Hyderabad have government mints for coins."
+      },
+      "tags": [
+        "ga:currency"
+      ]
+    },
+    {
+      "key": "ba-266",
+      "subtype": "monetary-aggregates",
+      "difficulty": "hard",
+      "prompt": "Broad money (M3) is equal to:",
+      "options": [
+        "M1 plus post office savings deposits",
+        "Currency with the public only",
+        "Reserve money plus demand deposits",
+        "M2 plus total post office deposits",
+        "M1 plus time deposits with banks"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "M1 = currency with public + demand deposits + other deposits with RBI; M3 = M1 + time deposits of banks."
+        ],
+        "trap": "Adding post office savings to M1 gives M2."
+      },
+      "tags": [
+        "ga:money-supply"
+      ]
+    },
+    {
+      "key": "ba-267",
+      "subtype": "forex",
+      "difficulty": "hard",
+      "prompt": "Under the Liberalised Remittance Scheme, a resident individual can remit up to how much per financial year?",
+      "options": [
+        "USD 2,50,000",
+        "USD 1,00,000",
+        "USD 25,000",
+        "USD 5,00,000",
+        "USD 1,25,000"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "The LRS limit has been USD 2,50,000 per financial year since 2015."
+        ]
+      },
+      "tags": [
+        "ga:forex"
+      ]
+    },
+    {
+      "key": "ba-268",
+      "subtype": "msme-finance",
+      "difficulty": "hard",
+      "prompt": "TReDS, an electronic platform regulated by RBI, is used for:",
+      "options": [
+        "Trading government securities",
+        "Discounting trade receivables of MSMEs",
+        "Settling RTGS transactions",
+        "Filing complaints against banks",
+        "Registering MSMEs"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "TReDS (Trade Receivables Discounting System) lets MSMEs sell invoices raised on large buyers to financiers."
+        ],
+        "trap": "MSME registration is on the Udyam portal."
+      },
+      "tags": [
+        "ga:msme"
+      ]
+    },
+    {
+      "key": "ba-269",
+      "subtype": "cheques",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about the \"Not Negotiable\" crossing on a cheque:\nI. It makes the cheque non-transferable.\nII. A transferee gets no better title than the transferor.\nIII. It can be used only along with a crossing.\nWhich of the above is/are correct?",
+      "options": [
+        "Only I",
+        "Only I and II",
+        "Only III",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "A \"not negotiable\" crossing does not stop transfer; it only removes the \"holder in due course\" protection, so the transferee gets no better title (II). It is valid only with a crossing (III)."
+        ],
+        "trap": "I is the common trap: \"not negotiable\" does not mean \"not transferable\"."
+      },
+      "tags": [
+        "ga:negotiable-instruments"
+      ]
+    },
+    {
+      "key": "ba-270",
+      "subtype": "cheques",
+      "difficulty": "extreme",
+      "prompt": "Which of the following statements is/are correct?\nI. A cheque is always payable on demand.\nII. A bill of exchange can be drawn on any person, but a cheque must be drawn on a specified banker.\nIII. A promissory note can be made payable to bearer on demand by any person.\nSelect the correct answer.",
+      "options": [
+        "Only I and II",
+        "Only I",
+        "Only II and III",
+        "Only III",
+        "All I, II and III"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "A cheque is a bill drawn on a banker and payable on demand (I, II). Section 31 of the RBI Act bars anyone other than RBI (and the Centre as provided) from issuing a bill or note payable to bearer on demand, so III is wrong."
+        ],
+        "trap": "III: only the RBI can issue promissory notes payable to bearer on demand."
+      },
+      "tags": [
+        "ga:negotiable-instruments"
+      ]
+    },
+    {
+      "key": "ba-271",
+      "subtype": "npa-recovery",
+      "difficulty": "extreme",
+      "prompt": "Which of the following combinations of Special Mention Account (SMA) categories and days overdue is correctly matched?\nI. SMA-0: 1 to 30 days\nII. SMA-1: 31 to 60 days\nIII. SMA-2: 61 to 90 days",
+      "options": [
+        "Only I",
+        "All I, II and III",
+        "Only I and II",
+        "Only II and III",
+        "Only III"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "RBI classifies stress before NPA as SMA-0 (1-30 days), SMA-1 (31-60 days) and SMA-2 (61-90 days); beyond 90 days the account is NPA."
+        ]
+      },
+      "tags": [
+        "ga:npa"
+      ]
+    },
+    {
+      "key": "ba-272",
+      "subtype": "npa-recovery",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about the National Asset Reconstruction Company Ltd (NARCL):\nI. Public sector banks hold the majority stake in it.\nII. India Debt Resolution Company Ltd (IDRCL) was set up alongside it to manage and resolve the assets.\nIII. It is regulated by SEBI as an alternative investment fund.\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Only I and II",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "NARCL is majority-owned by public sector banks and works with IDRCL, which handles resolution. Like other ARCs it is registered with RBI under SARFAESI, not SEBI."
+        ],
+        "trap": "ARCs are RBI-regulated; SEBI regulates AIFs."
+      },
+      "tags": [
+        "ga:npa"
+      ]
+    },
+    {
+      "key": "ba-273",
+      "subtype": "npa-recovery",
+      "difficulty": "extreme",
+      "prompt": "Which statement about the Insolvency and Bankruptcy Code, 2016 is NOT correct?",
+      "options": [
+        "Operational creditors can file an application to start CIRP",
+        "The adjudicating authority for corporate insolvency is the NCLT",
+        "The corporate debtor itself can initiate CIRP",
+        "The Insolvency and Bankruptcy Board of India regulates insolvency professionals",
+        "The corporate insolvency resolution process can be started only by financial creditors"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Under Sections 7, 9 and 10, financial creditors, operational creditors and the corporate debtor can all initiate CIRP before the NCLT; IBBI regulates insolvency professionals."
+        ],
+        "trap": "Section 9 lets operational creditors file too."
+      },
+      "tags": [
+        "ga:ibc"
+      ]
+    },
+    {
+      "key": "ba-274",
+      "subtype": "basel",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about the Leverage Ratio under Basel III:\nI. It is Tier 1 capital divided by total exposure.\nII. It is a risk-based measure that uses risk weights.\nIII. RBI prescribes a higher minimum for D-SIBs than for other banks.\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Only I and III",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Leverage ratio = Tier 1 capital / total exposure, a non-risk-based backstop (so II is wrong). RBI prescribes 4% for D-SIBs and 3.5% for other banks."
+        ],
+        "trap": "II is the trap: the leverage ratio deliberately ignores risk weights."
+      },
+      "tags": [
+        "ga:basel"
+      ]
+    },
+    {
+      "key": "ba-275",
+      "subtype": "basel",
+      "difficulty": "extreme",
+      "prompt": "Which of the following pairs about Basel III liquidity standards is correctly matched?\nI. Liquidity Coverage Ratio - stock of high quality liquid assets to cover 30 days of stressed net cash outflows\nII. Net Stable Funding Ratio - available stable funding over a one-year horizon\nIII. Both ratios must be at least 100%",
+      "options": [
+        "Only I",
+        "All I, II and III",
+        "Only I and II",
+        "Only II and III",
+        "Only I and III"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "LCR covers a 30-day stress period, NSFR looks at a one-year horizon, and both must be at least 100%."
+        ]
+      },
+      "tags": [
+        "ga:basel"
+      ]
+    },
+    {
+      "key": "ba-276",
+      "subtype": "kyc-aml",
+      "difficulty": "extreme",
+      "prompt": "Under RBI's KYC norms, how often must periodic KYC updation be done for high-risk and medium-risk customers respectively?",
+      "options": [
+        "Once every 2 years and once every 8 years",
+        "Once every year and once every 5 years",
+        "Once every 2 years and once every 10 years",
+        "Once every 5 years and once every 10 years",
+        "Once every 8 years and once every 10 years"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Periodic updation: high risk every 2 years, medium risk every 8 years, low risk every 10 years."
+        ],
+        "trap": "2 and 10 mixes high-risk with the low-risk interval."
+      },
+      "tags": [
+        "ga:kyc"
+      ]
+    },
+    {
+      "key": "ba-277",
+      "subtype": "kyc-aml",
+      "difficulty": "extreme",
+      "prompt": "Which of the following is/are Officially Valid Documents (OVDs) for KYC under RBI's Master Direction?\nI. Passport\nII. PAN card\nIII. Job card issued by NREGA signed by a State Government officer",
+      "options": [
+        "Only I",
+        "Only I and II",
+        "Only I and III",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "OVDs: passport, driving licence, proof of possession of Aadhaar, voter ID, NREGA job card, and NPR letter. PAN is mandatory separately but is not an OVD (it has no address)."
+        ],
+        "trap": "PAN is required in KYC but is not an OVD."
+      },
+      "tags": [
+        "ga:kyc"
+      ]
+    },
+    {
+      "key": "ba-278",
+      "subtype": "digital-fraud",
+      "difficulty": "extreme",
+      "prompt": "Under RBI's 2017 framework on customer liability in unauthorised electronic banking transactions, which is/are correct?\nI. Zero liability applies where the fraud is due to contributory negligence of the bank, regardless of when it is reported.\nII. Where the loss is due to the customer's negligence (e.g. sharing OTP), the customer bears the entire loss until it is reported to the bank.\nIII. The burden of proving customer liability lies on the customer.\nSelect the correct answer.",
+      "options": [
+        "Only I and II",
+        "Only I",
+        "Only II",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Bank negligence means zero customer liability irrespective of reporting (I); customer negligence means the customer bears loss until reporting (II). The burden of proving customer liability lies on the bank, so III is wrong."
+        ],
+        "trap": "III reverses the burden of proof."
+      },
+      "tags": [
+        "ga:fraud"
+      ]
+    },
+    {
+      "key": "ba-279",
+      "subtype": "digital-fraud",
+      "difficulty": "extreme",
+      "prompt": "Which statement about card tokenisation in India is correct?",
+      "options": [
+        "Tokenisation is compulsory and done without the customer's consent",
+        "Merchants may store the full card number if they also store the token",
+        "A token, once created, works for all merchants",
+        "The customer's explicit consent with additional factor of authentication is needed to create a token",
+        "Tokenisation applies only to debit cards"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "Token creation needs explicit customer consent with AFA; a token is unique to the card and the merchant (token requestor), and merchants cannot store actual card data."
+        ],
+        "trap": "Tokens are merchant-specific, not universal."
+      },
+      "tags": [
+        "ga:cards"
+      ]
+    },
+    {
+      "key": "ba-280",
+      "subtype": "payment-systems",
+      "difficulty": "extreme",
+      "prompt": "Which of the following is NOT needed for a customer to withdraw cash using AePS at a Business Correspondent?",
+      "options": [
+        "Aadhaar number",
+        "Name of the bank (IIN)",
+        "Fingerprint or iris biometric",
+        "ATM PIN or OTP",
+        "Aadhaar linked with the bank account"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "AePS needs Aadhaar number, bank IIN and biometric authentication, with Aadhaar seeded to the account; no card, PIN or OTP is used."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-281",
+      "subtype": "payment-systems",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about NEFT and RTGS:\nI. NEFT settles in half-hourly batches, while RTGS settles each transaction individually in real time.\nII. RTGS has no maximum limit but a minimum of Rs 2 lakh.\nIII. NEFT has a minimum transaction limit of Rs 1 lakh.\nWhich is/are correct?",
+      "options": [
+        "Only I and II",
+        "Only I",
+        "Only II",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "NEFT is deferred net settlement in half-hourly batches with no minimum or maximum limit; RTGS is real-time gross settlement with a Rs 2 lakh minimum and no upper limit."
+        ],
+        "trap": "III is wrong: NEFT has no minimum amount."
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-282",
+      "subtype": "payment-systems",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about India's Central Bank Digital Currency (e-Rupee):\nI. The wholesale pilot started before the retail pilot.\nII. It is a liability of the RBI.\nIII. Holdings of e-Rupee earn interest like a savings account.\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Only I and II",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Wholesale pilot began 1 November 2022 and retail on 1 December 2022; like cash, the e-Rupee is RBI's liability and pays no interest."
+        ],
+        "trap": "III: CBDC, like currency notes, is non-interest bearing."
+      },
+      "tags": [
+        "ga:cbdc"
+      ]
+    },
+    {
+      "key": "ba-283",
+      "subtype": "payment-systems",
+      "difficulty": "extreme",
+      "prompt": "Which of the following systems is NOT operated by NPCI or its subsidiaries?",
+      "options": [
+        "NETC FASTag",
+        "RTGS",
+        "Bharat BillPay",
+        "AePS",
+        "NACH"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "RTGS (like NEFT) is owned and operated by the RBI; FASTag (NETC), BBPS (through NBBL), AePS and NACH are NPCI systems."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-284",
+      "subtype": "payment-systems",
+      "difficulty": "extreme",
+      "prompt": "Bharat BillPay is operated by which NPCI subsidiary?",
+      "options": [
+        "NPCI International Payments Ltd (NIPL)",
+        "Bharat Payments Ltd",
+        "NBBL Payments Bank",
+        "NPCI Bharat BillPay Ltd (NBBL)",
+        "Indian Payments Corporation"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "BBPS was moved to a wholly owned NPCI subsidiary, NPCI Bharat BillPay Ltd (NBBL); NIPL handles international expansion of UPI and RuPay."
+        ],
+        "trap": "NIPL is the international arm, not the bill-payment one."
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-285",
+      "subtype": "payment-systems",
+      "difficulty": "extreme",
+      "prompt": "Which statement about the Legal Entity Identifier (LEI) is correct as per RBI norms?",
+      "options": [
+        "Entities must quote LEI for RTGS and NEFT transactions of Rs 50 crore and above",
+        "LEI is mandatory for all UPI transactions",
+        "LEI is a 12-digit number issued by UIDAI",
+        "Individuals must quote LEI to open a savings account",
+        "LEI is issued by SEBI to listed companies only"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "LEI, a 20-character global code, is required for single payment transactions of Rs 50 crore and above by entities through RTGS/NEFT."
+        ]
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
+    },
+    {
+      "key": "ba-286",
+      "subtype": "accounts",
+      "difficulty": "extreme",
+      "prompt": "Match the banker-customer relationship correctly:\nI. Savings deposit - debtor and creditor\nII. Safe custody of sealed valuables - bailee and bailor\nIII. Collection of a cheque - principal and agent (bank as principal)\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only I and II",
+        "Only II",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "In deposits the bank is debtor; in safe custody it is bailee. In collecting a cheque the bank acts as the customer's agent, so the customer is the principal — III states it the wrong way round."
+        ],
+        "trap": "III reverses the roles."
+      },
+      "tags": [
+        "ga:banker-customer"
+      ]
+    },
+    {
+      "key": "ba-287",
+      "subtype": "accounts",
+      "difficulty": "extreme",
+      "prompt": "As per RBI norms, a savings or current account is treated as \"inoperative\" if there are no customer-induced transactions for over:",
+      "options": [
+        "Two years",
+        "One year",
+        "Six months",
+        "Three years",
+        "Ten years"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Accounts with no customer-induced transactions for over two years are inoperative; deposits unclaimed for 10 years move to the DEA Fund."
+        ],
+        "trap": "Ten years is the threshold for transfer to the DEA Fund, not for inoperative status."
+      },
+      "tags": [
+        "ga:accounts"
+      ]
+    },
+    {
+      "key": "ba-288",
+      "subtype": "deposit-insurance",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about DICGC:\nI. It is a wholly owned subsidiary of the RBI.\nII. Under the 2021 amendment, depositors of a bank under restrictions get interim payment within 90 days.\nIII. The premium for deposit insurance is paid by the depositor.\nWhich is/are correct?",
+      "options": [
+        "Only I and II",
+        "Only I",
+        "Only II",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "DICGC is wholly owned by RBI, and the DICGC (Amendment) Act 2021 provides payout within 90 days. The premium is borne by the insured bank, not the depositor."
+        ],
+        "trap": "III: banks pay the premium and cannot pass it on to depositors."
+      },
+      "tags": [
+        "ga:dicgc"
+      ]
+    },
+    {
+      "key": "ba-289",
+      "subtype": "deposit-insurance",
+      "difficulty": "extreme",
+      "prompt": "Which of the following is covered by DICGC deposit insurance?",
+      "options": [
+        "Deposits of State governments",
+        "Inter-bank deposits",
+        "Deposits of foreign governments",
+        "Deposits received outside India",
+        "Deposits in a Regional Rural Bank"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "All commercial banks including RRBs, local area banks and small finance banks, and cooperative banks are insured; government, inter-bank, foreign-government and outside-India deposits are excluded."
+        ]
+      },
+      "tags": [
+        "ga:dicgc"
+      ]
+    },
+    {
+      "key": "ba-290",
+      "subtype": "priority-sector",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about Priority Sector Lending Certificates (PSLCs):\nI. They were introduced by RBI in 2016.\nII. The underlying loans and credit risk are transferred to the buyer.\nIII. There are four types: PSLC-Agriculture, PSLC-Small and Marginal Farmers, PSLC-Micro Enterprises and PSLC-General.\nWhich is/are correct?",
+      "options": [
+        "Only I and III",
+        "Only I",
+        "Only II",
+        "Only I and II",
+        "All I, II and III"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "PSLCs (April 2016) let banks trade PSL achievement; there is no transfer of credit risk or underlying assets. There are four kinds of PSLCs."
+        ],
+        "trap": "II: only the priority-sector \"achievement\" is sold, not the loan."
+      },
+      "tags": [
+        "ga:psl"
+      ]
+    },
+    {
+      "key": "ba-291",
+      "subtype": "microfinance",
+      "difficulty": "extreme",
+      "prompt": "Under RBI's 2022 regulatory framework for microfinance loans, a microfinance loan is a collateral-free loan to a household with annual income of up to:",
+      "options": [
+        "Rs 1.25 lakh",
+        "Rs 2 lakh",
+        "Rs 1.6 lakh",
+        "Rs 3 lakh",
+        "Rs 5 lakh"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "The Master Direction of March 2022 defines microfinance loans as collateral-free loans to households with annual income up to Rs 3,00,000, uniformly for all regulated entities."
+        ],
+        "trap": "Rs 1.25 lakh / 2 lakh were the older NBFC-MFI rural/urban limits."
+      },
+      "tags": [
+        "ga:microfinance"
+      ]
+    },
+    {
+      "key": "ba-292",
+      "subtype": "microfinance",
+      "difficulty": "extreme",
+      "prompt": "Consider the following:\nI. The SHG-Bank Linkage Programme was launched by NABARD in 1992.\nII. The National Strategy for Financial Inclusion covered 2019-2024.\nIII. The Business Correspondent model was permitted by RBI in 2006.\nWhich is/are correct?",
+      "options": [
+        "All I, II and III",
+        "Only I",
+        "Only I and II",
+        "Only II and III",
+        "Only I and III"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "NABARD launched SHG-BLP as a pilot in 1992; RBI released the NSFI for 2019-24; RBI allowed banks to use BCs and BFs in January 2006."
+        ]
+      },
+      "tags": [
+        "ga:financial-inclusion"
+      ]
+    },
+    {
+      "key": "ba-293",
+      "subtype": "cooperative-banks",
+      "difficulty": "extreme",
+      "prompt": "Which statement about cooperative credit institutions is correct?",
+      "options": [
+        "Urban cooperative banks are regulated only by the State Registrar of Cooperative Societies",
+        "PACS are licensed by RBI as banks",
+        "District Central Cooperative Banks are not covered by deposit insurance",
+        "State Cooperative Banks are supervised by SEBI",
+        "Primary Agricultural Credit Societies are not regulated by the RBI under the Banking Regulation Act"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "PACS fall outside the Banking Regulation Act and are not banks; UCBs and StCBs/DCCBs are under dual control of RBI and the RCS, and are covered by DICGC."
+        ]
+      },
+      "tags": [
+        "ga:cooperative"
+      ]
+    },
+    {
+      "key": "ba-294",
+      "subtype": "insurance-pension",
+      "difficulty": "extreme",
+      "prompt": "Which principle of insurance does NOT apply to a life insurance contract?",
+      "options": [
+        "Utmost good faith",
+        "Indemnity",
+        "Insurable interest",
+        "Proximate cause",
+        "Premium payment"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "Life cannot be valued in money, so life policies are contracts of assurance paying a fixed sum, not of indemnity; indemnity (and hence subrogation and contribution) applies to general insurance."
+        ]
+      },
+      "tags": [
+        "ga:insurance"
+      ]
+    },
+    {
+      "key": "ba-295",
+      "subtype": "schemes",
+      "difficulty": "extreme",
+      "prompt": "Consider the age eligibility of social security schemes:\nI. PMSBY: 18 to 70 years\nII. PMJJBY: 18 to 50 years (cover up to 55)\nIII. Atal Pension Yojana: 18 to 40 years\nWhich is/are correctly matched?",
+      "options": [
+        "Only I",
+        "Only I and II",
+        "Only II and III",
+        "All I, II and III",
+        "Only I and III"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "PMSBY 18-70, PMJJBY 18-50 with cover till 55, APY 18-40 with pension from age 60."
+        ]
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-296",
+      "subtype": "schemes",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about Sovereign Gold Bonds as designed under the scheme launched in 2015:\nI. They are issued by RBI on behalf of the Government of India.\nII. They carry a fixed interest rate of 2.5% per annum.\nIII. They have a tenure of 8 years with an exit option after the 5th year.\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only I and II",
+        "Only II and III",
+        "All I, II and III",
+        "Only I and III"
+      ],
+      "answerIndex": 3,
+      "solution": {
+        "steps": [
+          "SGBs are government securities issued by RBI on behalf of GoI, pay 2.5% a year on the issue price and run 8 years, with early redemption allowed after the 5th year."
+        ]
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-297",
+      "subtype": "schemes",
+      "difficulty": "extreme",
+      "prompt": "Which statement about Sukanya Samriddhi Yojana is correct?",
+      "options": [
+        "It was launched under Jan Dhan Yojana in 2014",
+        "The maximum deposit is Rs 2 lakh per year",
+        "An account can be opened for a girl child below 10 years of age",
+        "It can be opened for any child below 18",
+        "The minimum annual deposit is Rs 1,000"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "SSY (22 January 2015, under Beti Bachao Beti Padhao) is for a girl below 10, with deposits of Rs 250 to Rs 1.5 lakh a year."
+        ]
+      },
+      "tags": [
+        "ga:schemes"
+      ]
+    },
+    {
+      "key": "ba-298",
+      "subtype": "committees",
+      "difficulty": "extreme",
+      "prompt": "Match the committees with their subjects:\nI. Chakravarty Committee - review of the working of the monetary system\nII. Damodaran Committee - customer service in banks\nIII. Nachiket Mor Committee - financial services for small businesses and low-income households\nWhich is/are correctly matched?",
+      "options": [
+        "All I, II and III",
+        "Only I",
+        "Only I and II",
+        "Only II and III",
+        "Only I and III"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Sukhamoy Chakravarty (1985) reviewed the monetary system; M. Damodaran (2011) customer service; Nachiket Mor (2013) comprehensive financial services, recommending payments banks."
+        ]
+      },
+      "tags": [
+        "ga:committees"
+      ]
+    },
+    {
+      "key": "ba-299",
+      "subtype": "committees",
+      "difficulty": "extreme",
+      "prompt": "Which pair of Narasimham Committees and their focus is correct?",
+      "options": [
+        "Narasimham I (1991) - insurance; Narasimham II (1998) - capital markets",
+        "Narasimham I (1985) - monetary system; Narasimham II (1991) - RRBs",
+        "Narasimham I (1991) - financial system; Narasimham II (1998) - banking sector reforms",
+        "Narasimham I (1998) - financial system; Narasimham II (2008) - payments",
+        "Narasimham I (1969) - nationalisation; Narasimham II (1980) - second nationalisation"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "The first Narasimham Committee (1991) reviewed the financial system; the second (1998) dealt with banking sector reforms."
+        ]
+      },
+      "tags": [
+        "ga:committees"
+      ]
+    },
+    {
+      "key": "ba-300",
+      "subtype": "currency",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about Indian currency:\nI. The Rs 2,000 note was withdrawn from circulation in May 2023 but remains legal tender.\nII. Coins are minted by the Government of India at Mumbai, Hyderabad, Kolkata and Noida.\nIII. The Rs 1 note is issued by the RBI.\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Only I and II",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "RBI announced withdrawal of Rs 2,000 notes on 19 May 2023 but they remain legal tender; the four mints are at Mumbai, Hyderabad, Kolkata and Noida. The Rs 1 note is issued by the Government of India and signed by the Finance Secretary."
+        ],
+        "trap": "III: the Rs 1 note is a government issue."
+      },
+      "tags": [
+        "ga:currency"
+      ]
+    },
+    {
+      "key": "ba-301",
+      "subtype": "monetary-aggregates",
+      "difficulty": "extreme",
+      "prompt": "Which of the following is NOT a component of Reserve Money (M0)?",
+      "options": [
+        "Demand deposits of the public with commercial banks",
+        "Currency in circulation",
+        "Bankers' deposits with RBI",
+        "Other deposits with RBI",
+        "None of these is excluded; all are components"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "M0 = currency in circulation + bankers' deposits with RBI + other deposits with RBI. Public demand deposits with banks are part of M1, not M0."
+        ]
+      },
+      "tags": [
+        "ga:money-supply"
+      ]
+    },
+    {
+      "key": "ba-302",
+      "subtype": "forex",
+      "difficulty": "extreme",
+      "prompt": "Consider the following:\nI. A Nostro account is an Indian bank's account with a bank abroad, usually in foreign currency.\nII. A Vostro account is a foreign bank's account with an Indian bank, in rupees.\nIII. Special Rupee Vostro Accounts were allowed by RBI in 2022 for settling international trade in INR.\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only I and II",
+        "All I, II and III",
+        "Only II and III",
+        "Only I and III"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "Nostro = \"our account with you\"; Vostro = \"your account with us\". RBI's July 2022 framework allowed SRVAs for invoicing and settling trade in rupees."
+        ]
+      },
+      "tags": [
+        "ga:forex"
+      ]
+    },
+    {
+      "key": "ba-303",
+      "subtype": "forex",
+      "difficulty": "extreme",
+      "prompt": "India accepted current account convertibility of the rupee (IMF Article VIII obligations) in:",
+      "options": [
+        "July 1991",
+        "March 1993",
+        "August 1994",
+        "April 1999",
+        "June 2000"
+      ],
+      "answerIndex": 2,
+      "solution": {
+        "steps": [
+          "India moved to full current account convertibility in August 1994; capital account convertibility remains partial."
+        ],
+        "trap": "March 1993 was the shift to a market-determined (unified) exchange rate."
+      },
+      "tags": [
+        "ga:forex"
+      ]
+    },
+    {
+      "key": "ba-304",
+      "subtype": "international",
+      "difficulty": "extreme",
+      "prompt": "The currencies in the IMF's Special Drawing Rights (SDR) basket are:",
+      "options": [
+        "US dollar, euro, Japanese yen, pound sterling and Swiss franc",
+        "US dollar, euro, Indian rupee, yen and pound sterling",
+        "US dollar, euro, renminbi, yen and Canadian dollar",
+        "US dollar, euro, yen, pound sterling and Russian rouble",
+        "US dollar, euro, Chinese renminbi, Japanese yen and pound sterling"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Since October 2016, the SDR basket has five currencies: USD, EUR, CNY, JPY and GBP."
+        ]
+      },
+      "tags": [
+        "ga:international"
+      ]
+    },
+    {
+      "key": "ba-305",
+      "subtype": "international",
+      "difficulty": "extreme",
+      "prompt": "Which of the following is NOT one of the five institutions of the World Bank Group?",
+      "options": [
+        "International Development Association",
+        "Bank for International Settlements",
+        "International Finance Corporation",
+        "Multilateral Investment Guarantee Agency",
+        "International Centre for Settlement of Investment Disputes"
+      ],
+      "answerIndex": 1,
+      "solution": {
+        "steps": [
+          "The World Bank Group = IBRD, IDA, IFC, MIGA and ICSID. BIS (Basel) is the central banks' bank, separate from the group."
+        ]
+      },
+      "tags": [
+        "ga:international"
+      ]
+    },
+    {
+      "key": "ba-306",
+      "subtype": "msme-finance",
+      "difficulty": "extreme",
+      "prompt": "Consider the following:\nI. Udyam Registration for MSMEs started on 1 July 2020.\nII. CGTMSE was set up by the Government of India and SIDBI.\nIII. MUDRA Ltd is a subsidiary of NABARD.\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Only II and III",
+        "All I, II and III",
+        "Only I and II"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "Udyam registration began 1 July 2020; CGTMSE (2000) was set up by GoI and SIDBI; MUDRA is a subsidiary of SIDBI, not NABARD."
+        ],
+        "trap": "III: MUDRA belongs to SIDBI."
+      },
+      "tags": [
+        "ga:msme"
+      ]
+    },
+    {
+      "key": "ba-307",
+      "subtype": "digital-banking",
+      "difficulty": "extreme",
+      "prompt": "Under RBI's Digital Lending guidelines (2022), which is/are correct?\nI. Loans must be disbursed directly into the borrower's bank account, not through a third party's pool account.\nII. A Key Fact Statement must be given to the borrower before the loan contract is executed.\nIII. Lending service providers may automatically raise the credit limit without the borrower's explicit consent.\nSelect the correct answer.",
+      "options": [
+        "Only I and II",
+        "Only I",
+        "Only II",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "answerIndex": 0,
+      "solution": {
+        "steps": [
+          "Disbursals and repayments must flow directly between the borrower's and lender's accounts, and a KFS must be provided upfront. Automatic increase of credit limits without explicit consent is prohibited."
+        ],
+        "trap": "III is expressly barred."
+      },
+      "tags": [
+        "ga:digital-lending"
+      ]
+    },
+    {
+      "key": "ba-308",
+      "subtype": "payment-systems",
+      "difficulty": "extreme",
+      "prompt": "Consider the following about UPI 123PAY and UPI Lite:\nI. UPI 123PAY lets feature-phone users make UPI payments without internet, e.g. through IVR or missed call.\nII. UPI Lite is meant for small-value payments from an on-device wallet without UPI PIN for each payment.\nIII. Both were launched by RBI and are operated by the RBI.\nWhich is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Only II and III",
+        "All I, II and III",
+        "Only I and II"
+      ],
+      "answerIndex": 4,
+      "solution": {
+        "steps": [
+          "UPI 123PAY (2022) serves feature phones through IVR, missed call, app-based and proximity-sound options; UPI Lite allows small payments from an on-device balance without PIN entry each time. Both are NPCI products, so III is wrong."
+        ],
+        "trap": "III: UPI and its variants are run by NPCI, not by RBI."
+      },
+      "tags": [
+        "ga:payment-systems"
+      ]
     }
   ]
 }
